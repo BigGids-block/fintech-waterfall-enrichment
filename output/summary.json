@@ -1,0 +1,62 @@
+{
+  "Single provider (atlas)": {
+    "contacts": 999,
+    "verified_emails": 273,
+    "coverage": 0.2732732732732733,
+    "risky_catch_all": 38,
+    "phones": 13,
+    "total_cost": 42.79,
+    "email_cost": 38.37,
+    "phone_cost": 4.42,
+    "cost_per_verified_email": 0.1406,
+    "cost_per_phone": 0.34,
+    "avg_attempts": 1.1,
+    "cache_hits": 45,
+    "suppressed": 27
+  },
+  "Call every provider": {
+    "contacts": 999,
+    "verified_emails": 706,
+    "coverage": 0.7067067067067067,
+    "risky_catch_all": 92,
+    "phones": 40,
+    "total_cost": 192.12,
+    "email_cost": 172.35,
+    "phone_cost": 19.77,
+    "cost_per_verified_email": 0.2441,
+    "cost_per_phone": 0.4942,
+    "avg_attempts": 6.3,
+    "cache_hits": 45,
+    "suppressed": 26
+  },
+  "Fixed waterfall": {
+    "contacts": 999,
+    "verified_emails": 706,
+    "coverage": 0.7067067067067067,
+    "risky_catch_all": 91,
+    "phones": 40,
+    "total_cost": 118.72,
+    "email_cost": 101.41,
+    "phone_cost": 17.31,
+    "cost_per_verified_email": 0.1436,
+    "cost_per_phone": 0.4327,
+    "avg_attempts": 3.26,
+    "cache_hits": 45,
+    "suppressed": 34
+  },
+  "Optimised waterfall": {
+    "contacts": 999,
+    "verified_emails": 706,
+    "coverage": 0.7067067067067067,
+    "risky_catch_all": 91,
+    "phones": 40,
+    "total_cost": 80.81,
+    "email_cost": 65.86,
+    "phone_cost": 14.95,
+    "cost_per_verified_email": 0.0933,
+    "cost_per_phone": 0.3737,
+    "avg_attempts": 3.62,
+    "cache_hits": 45,
+    "suppressed": 34
+  }
+}

@@ -1,0 +1,1249 @@
+contact_id,first_name,last_name,title,company,domain,hq,segment,account_id,tier,_true_email,_true_phone,_visibility,_catch_all
+C00743,Lucas,Hernandez,VP Growth,Novarail8,novarail8.example,LatAm,Crypto on/off-ramp,ACC0372,C,lucas.hernandez@novarail8.example,+523549543321,1.0,0
+C01202,Zainab,Okafor,Head of Risk & Fraud,Fluxfi6,fluxfi6.example,Nigeria,Cross-border payments,ACC0536,C,zainab.okafor@fluxfi6.example,+2349174280061,0.608,0
+C01028,Jonas,Novak,Head of Partnerships,Mintbase4,mintbase4.example,EU,Merchant acquiring,ACC0514,B,jonas.novak@mintbase4.example,+498963018474,0.399,1
+C00641,Kwame,Mensah,Payments Operations Lead,Lumengrid8,lumengrid8.example,Ghana,Remittance,ACC0321,D,kwame.mensah@lumengrid8.example,+233340755860,1.0,0
+C01009,Lukas,Schmidt,Head of Partnerships,Fluxlabs9,fluxlabs9.example,EU,Cross-border payments,ACC0505,B,lukas.schmidt@fluxlabs9.example,+494466136165,0.439,0
+C01007,Lerato,Dlamini,Head of Compliance,Coralgrid4,coralgrid4.example,South Africa,Remittance,ACC0504,C,lerato.dlamini@coralgrid4.example,+27475753409,0.652,0
+C00290,Lucas,Rodriguez,MLRO,Orbitstack5,orbitstack5.example,LatAm,Merchant acquiring,ACC0145,D,lucas.rodriguez@orbitstack5.example,+524753312551,1.0,0
+C00324,Kamau,Kariuki,Head of Risk & Fraud,Ledgerstack,ledgerstack.example,Kenya,Merchant acquiring,ACC0162,D,kamau.kariuki@ledgerstack.example,+254077025819,0.377,0
+C01025,Mariana,Costa,Head of Risk & Fraud,Lumengrid6,lumengrid6.example,LatAm,BaaS / infra,ACC0513,D,mariana.costa@lumengrid6.example,+527142347377,1.0,0
+C01019,Emma,Dubois,Head of Compliance,Fluxhub9,fluxhub9.example,EU,BaaS / infra,ACC0510,B,emma.dubois@fluxhub9.example,+496562819802,0.723,0
+C00976,Wanjiru,Kiptoo,Head of Compliance,Swiftgrid6,swiftgrid6.example,Kenya,Remittance,ACC0488,D,wanjiru.kiptoo@swiftgrid6.example,+254306372206,0.406,0
+C00683,Otieno,Wambui,MLRO,Payly2,payly2.example,Kenya,Merchant acquiring,ACC0342,C,otieno.wambui@payly2.example,+254509237048,0.39,0
+C00374,Sofia,Miller,VP Growth,Lumenflow7,lumenflow7.example,US,Crypto on/off-ramp,ACC0187,D,sofia.miller@lumenflow7.example,+18897539403,0.355,0
+C00124,Priya,Brown,Head of Partnerships,Coralbase8,coralbase8.example,UK,Crypto on/off-ramp,ACC0062,C,priya.brown@coralbase8.example,+44363711667,0.799,0
+C01018,Emma,Novak,COO,Peakflow4,peakflow4.example,EU,BaaS / infra,ACC0509,D,emma.novak@peakflow4.example,+498115439102,0.964,0
+C00436,Kwame,Boateng,COO,Vaulthub,vaulthub.example,Ghana,Remittance,ACC0218,A,kwame.boateng@vaulthub.example,+233964324852,0.936,0
+C00017,James,Williams,VP Growth,Ledgerly,ledgerly.example,US,Crypto on/off-ramp,ACC0009,D,james.williams@ledgerly.example,+19246845681,0.406,0
+C00970,Kwame,Mensah,MLRO,Kitestack4,kitestack4.example,Ghana,Crypto on/off-ramp,ACC0485,C,kwame.mensah@kitestack4.example,+233985799514,1.0,0
+C00849,Lukas,Müller,Head of Risk & Fraud,Paystack4,paystack4.example,EU,BaaS / infra,ACC0425,D,lukas.muller@paystack4.example,+496611931845,0.442,0
+C00214,Lerato,Nkosi,MLRO,Mintio,mintio.example,South Africa,Cross-border payments,ACC0107,B,lerato.nkosi@mintio.example,+27612119178,0.803,0
+C00521,Amelia,Taylor,MLRO,Vaultgrid7,vaultgrid7.example,UK,Remittance,ACC0261,D,amelia.taylor@vaultgrid7.example,+44906507532,0.786,0
+C00663,Sipho,van der Merwe,Head of Risk & Fraud,Minthub2,minthub2.example,South Africa,Remittance,ACC0332,D,sipho.vandermerwe@minthub2.example,+27638660554,0.702,1
+C00349,Priya,Jones,Head of Compliance,Lumenio,lumenio.example,UK,Merchant acquiring,ACC0175,D,priya.jones@lumenio.example,+44402335953,0.431,0
+C00764,Wanjiru,Kariuki,MLRO,Vaultwire,vaultwire.example,Kenya,Merchant acquiring,ACC0382,D,wanjiru.kariuki@vaultwire.example,+254524380279,0.289,0
+C00689,Amaka,Adeyemi,Head of Compliance,Kitefi4,kitefi4.example,Nigeria,BaaS / infra,ACC0345,B,amaka.adeyemi@kitefi4.example,+2349126995097,0.948,0
+C00677,Emily,Williams,VP Growth,Ledgerpay4,ledgerpay4.example,US,Crypto on/off-ramp,ACC0339,D,emily.williams@ledgerpay4.example,+19475830318,0.603,0
+C01247,David,Johnson,Payments Operations Lead,Peakhub,peakhub.example,US,Cross-border payments,ACC0073,D,david.johnson@peakhub.example,+11737378599,0.208,0
+C01102,Mwangi,Mutua,Head of Compliance,Orbitflow8,orbitflow8.example,Kenya,Neobank,ACC0551,B,mwangi.mutua@orbitflow8.example,+254148548060,0.683,0
+C00180,Kwame,Appiah,MLRO,Coralfi,coralfi.example,Ghana,Merchant acquiring,ACC0090,D,kwame.appiah@coralfi.example,+233635015351,0.567,0
+C00843,Ama,Mensah,Head of Partnerships,Coralflow,coralflow.example,Ghana,Crypto on/off-ramp,ACC0422,D,ama.mensah@coralflow.example,+233203261974,0.956,0
+C00627,Jonas,Jansen,Head of Compliance,Paypay,paypay.example,EU,Remittance,ACC0314,D,jonas.jansen@paypay.example,+490189672227,0.557,0
+C00511,Kwame,Asante,COO,Swiftflow3,swiftflow3.example,Ghana,Neobank,ACC0256,C,kwame.asante@swiftflow3.example,+233653835305,0.778,0
+C00605,Amelia,Taylor,COO,Vaultrail7,vaultrail7.example,UK,Crypto on/off-ramp,ACC0303,C,amelia.taylor@vaultrail7.example,+44860620108,1.0,0
+C01084,Thabo,Nkosi,Head of Partnerships,Payio7,payio7.example,South Africa,Cross-border payments,ACC0542,C,thabo.nkosi@payio7.example,+27216071021,0.817,1
+C00766,Ama,Appiah,Head of Compliance,Lumenpay4,lumenpay4.example,Ghana,Cross-border payments,ACC0383,D,ama.appiah@lumenpay4.example,+233014516819,0.896,0
+C00965,Sofie,Dubois,Chief Compliance Officer,Payly8,payly8.example,EU,BaaS / infra,ACC0483,C,sofie.dubois@payly8.example,+496368896432,0.963,0
+C00162,Pieter,Dlamini,Head of Risk & Fraud,Peakflow3,peakflow3.example,South Africa,Crypto on/off-ramp,ACC0081,C,pieter.dlamini@peakflow3.example,+27082595141,0.803,0
+C00525,Michael,Johnson,Chief Compliance Officer,Ledgerflow,ledgerflow.example,US,Crypto on/off-ramp,ACC0263,D,michael.johnson@ledgerflow.example,+19130044942,0.932,0
+C00288,Sofia,Johnson,VP Growth,Coralio,coralio.example,US,Cross-border payments,ACC0144,C,sofia.johnson@coralio.example,+13422020305,0.985,0
+C00085,Efua,Mensah,VP Growth,Paystack,paystack.example,Ghana,BaaS / infra,ACC0043,D,efua.mensah@paystack.example,+233216248906,0.54,0
+C00782,Sofia,Davis,VP Growth,Mintlabs5,mintlabs5.example,US,Merchant acquiring,ACC0391,D,sofia.davis@mintlabs5.example,+15036997449,0.318,0
+C01012,Kofi,Owusu,Payments Operations Lead,Fluxly2,fluxly2.example,Ghana,Cross-border payments,ACC0506,D,kofi.owusu@fluxly2.example,+233207228825,0.998,0
+C00889,Priya,Smith,COO,Payly6,payly6.example,UK,BaaS / infra,ACC0445,C,priya.smith@payly6.example,+44662960721,0.663,0
+C00812,James,Johnson,Payments Operations Lead,Mintpay5,mintpay5.example,US,BaaS / infra,ACC0406,D,james.johnson@mintpay5.example,+11570883344,0.693,0
+C00255,Zanele,Mokoena,MLRO,Paygrid3,paygrid3.example,South Africa,Neobank,ACC0128,C,zanele.mokoena@paygrid3.example,+27573776380,0.757,0
+C00862,Yaw,Mensah,Chief Compliance Officer,Kitestack,kitestack.example,Ghana,Remittance,ACC0431,C,yaw.mensah@kitestack.example,+233467194376,0.318,0
+C00294,Kofi,Asante,COO,Bridgefi9,bridgefi9.example,Ghana,BaaS / infra,ACC0147,C,kofi.asante@bridgefi9.example,+233996555319,0.682,0
+C00657,Priya,Jones,VP Growth,Novawire2,novawire2.example,UK,Crypto on/off-ramp,ACC0329,B,priya.jones@novawire2.example,+44021528793,0.923,0
+C00845,Emeka,Okonkwo,Head of Risk & Fraud,Kitebase6,kitebase6.example,Nigeria,Remittance,ACC0423,B,emeka.okonkwo@kitebase6.example,+2340159503926,0.443,0
+C00672,Naledi,Dlamini,Head of Partnerships,Ledgerbase9,ledgerbase9.example,South Africa,Neobank,ACC0336,B,naledi.dlamini@ledgerbase9.example,+27641156945,0.746,0
+C00654,Zainab,Eze,Head of Compliance,Arcly5,arcly5.example,Nigeria,Merchant acquiring,ACC0327,C,zainab.eze@arcly5.example,+2343137823928,0.679,0
+C00506,Priya,Brown,Head of Risk & Fraud,Bridgerail6,bridgerail6.example,UK,Remittance,ACC0253,C,priya.brown@bridgerail6.example,+44365909207,0.796,0
+C01177,James,Chen,Head of Risk & Fraud,Mintly5,mintly5.example,US,Merchant acquiring,ACC0589,A,james.chen@mintly5.example,+17738607754,0.931,0
+C00157,Chidi,Adeyemi,Head of Compliance,Mintly,mintly.example,Nigeria,Crypto on/off-ramp,ACC0079,D,chidi.adeyemi@mintly.example,+2340547801637,0.566,0
+C01248,Achieng,Wambui,Head of Compliance,Lumenlabs2,lumenlabs2.example,Kenya,Cross-border payments,ACC0298,D,achieng.wambui@lumenlabs2.example,+254581976017,0.483,0
+C00281,Zanele,van der Merwe,Head of Risk & Fraud,Peakrail,peakrail.example,South Africa,Neobank,ACC0141,D,zanele.vandermerwe@peakrail.example,+27412449955,0.369,0
+C01192,Sipho,Dlamini,MLRO,Lumenio8,lumenio8.example,South Africa,Crypto on/off-ramp,ACC0596,C,sipho.dlamini@lumenio8.example,+27020855965,0.673,0
+C01187,Sipho,Mokoena,VP Growth,Bridgegrid7,bridgegrid7.example,South Africa,Cross-border payments,ACC0594,B,sipho.mokoena@bridgegrid7.example,+27013616119,0.549,0
+C00516,Lerato,Mokoena,Head of Partnerships,Ledgerpay,ledgerpay.example,South Africa,Neobank,ACC0258,D,lerato.mokoena@ledgerpay.example,+27755958233,1.0,1
+C01054,Priya,Jones,Head of Risk & Fraud,Orbitrail5,orbitrail5.example,UK,Crypto on/off-ramp,ACC0527,D,priya.jones@orbitrail5.example,+44908425499,0.967,0
+C00434,Kemi,Okafor,Chief Compliance Officer,Bridgebase6,bridgebase6.example,Nigeria,BaaS / infra,ACC0217,D,kemi.okafor@bridgebase6.example,+2348634104137,1.0,0
+C00941,Kamau,Odhiambo,VP Growth,Orbitflow2,orbitflow2.example,Kenya,Neobank,ACC0471,A,kamau.odhiambo@orbitflow2.example,+254614798350,0.74,0
+C00244,Tunde,Adebayo,Head of Risk & Fraud,Arcbase8,arcbase8.example,Nigeria,Merchant acquiring,ACC0122,D,tunde.adebayo@arcbase8.example,+2340999967619,0.765,0
+C00008,Jonas,Dubois,COO,Novaio,novaio.example,EU,Merchant acquiring,ACC0004,C,jonas.dubois@novaio.example,+496555277819,0.622,0
+C00712,Valentina,Costa,Head of Partnerships,Kiteflow9,kiteflow9.example,LatAm,Remittance,ACC0356,A,valentina.costa@kiteflow9.example,+526340583004,1.0,0
+C00100,Jonas,Rossi,COO,Vaultly,vaultly.example,EU,Neobank,ACC0050,C,jonas.rossi@vaultly.example,+497553849531,0.842,0
+C00327,Jonas,Schmidt,MLRO,Kitefi9,kitefi9.example,EU,Remittance,ACC0164,D,jonas.schmidt@kitefi9.example,+495703380474,0.491,0
+C00353,Valentina,Gonzalez,Payments Operations Lead,Swiftbase,swiftbase.example,LatAm,Cross-border payments,ACC0177,B,valentina.gonzalez@swiftbase.example,+528080581702,0.906,0
+C01099,Aisha,Johnson,Head of Compliance,Vaultgrid4,vaultgrid4.example,US,Cross-border payments,ACC0550,D,aisha.johnson@vaultgrid4.example,+16733253545,0.705,0
+C00295,Achieng,Kiptoo,COO,Swiftfi3,swiftfi3.example,Kenya,Merchant acquiring,ACC0148,B,achieng.kiptoo@swiftfi3.example,+254116675173,0.755,0
+C01101,Achieng,Wambui,COO,Orbitflow8,orbitflow8.example,Kenya,Neobank,ACC0551,B,achieng.wambui@orbitflow8.example,+254004516796,0.846,0
+C00931,Aisha,Johnson,Head of Risk & Fraud,Mintwire,mintwire.example,US,Remittance,ACC0466,D,aisha.johnson@mintwire.example,+12014672117,0.977,0
+C00713,Valentina,Hernandez,Payments Operations Lead,Kitely6,kitely6.example,LatAm,BaaS / infra,ACC0357,C,valentina.hernandez@kitely6.example,+526647600219,0.46,0
+C01214,Priya,Jones,VP Growth,Novawire2,novawire2.example,UK,Crypto on/off-ramp,ACC0329,B,priya.jones@novawire2.example,+44021528793,0.923,0
+C00455,Mwangi,Mutua,Head of Risk & Fraud,Orbitrail,orbitrail.example,Kenya,Neobank,ACC0228,A,mwangi.mutua@orbitrail.example,+254638605668,0.939,0
+C01042,David,Williams,Chief Compliance Officer,Paypay9,paypay9.example,US,Cross-border payments,ACC0521,D,david.williams@paypay9.example,+10702138799,0.839,0
+C01105,Pieter,Nkosi,Head of Compliance,Ledgerstack7,ledgerstack7.example,South Africa,Remittance,ACC0553,C,pieter.nkosi@ledgerstack7.example,+27262435455,0.889,0
+C00640,Segun,Okonkwo,Chief Compliance Officer,Coralbase2,coralbase2.example,Nigeria,Crypto on/off-ramp,ACC0320,D,segun.okonkwo@coralbase2.example,+2345819507595,0.272,0
+C00912,Oliver,Patel,Payments Operations Lead,Kiteio,kiteio.example,UK,Remittance,ACC0456,D,oliver.patel@kiteio.example,+44133660231,0.971,0
+C00645,Akosua,Asante,Payments Operations Lead,Ledgerbase4,ledgerbase4.example,Ghana,Crypto on/off-ramp,ACC0323,B,akosua.asante@ledgerbase4.example,+233220089401,0.56,0
+C00922,Priya,Smith,Head of Risk & Fraud,Bridgelabs9,bridgelabs9.example,UK,Merchant acquiring,ACC0461,D,priya.smith@bridgelabs9.example,+44194483391,0.696,0
+C00581,Emily,Williams,Head of Risk & Fraud,Ledgerio,ledgerio.example,US,Cross-border payments,ACC0291,C,emily.williams@ledgerio.example,+15353407208,0.833,0
+C00183,Harry,Patel,VP Growth,Peaklabs,peaklabs.example,UK,Neobank,ACC0092,A,harry.patel@peaklabs.example,+44174719531,0.952,0
+C01113,Amelia,Brown,Head of Risk & Fraud,Kitebase7,kitebase7.example,UK,Merchant acquiring,ACC0557,D,amelia.brown@kitebase7.example,+44497294611,1.0,0
+C00221,Yaw,Mensah,VP Growth,Kitefi8,kitefi8.example,Ghana,Merchant acquiring,ACC0111,B,yaw.mensah@kitefi8.example,+233430312829,0.721,0
+C01052,Njeri,Kariuki,VP Growth,Vaultlabs4,vaultlabs4.example,Kenya,Cross-border payments,ACC0526,D,njeri.kariuki@vaultlabs4.example,+254474518970,0.764,0
+C01116,Jonas,Rossi,COO,Novaly7,novaly7.example,EU,Remittance,ACC0558,C,jonas.rossi@novaly7.example,+499487005749,0.581,0
+C00296,Otieno,Wambui,Head of Partnerships,Swiftfi3,swiftfi3.example,Kenya,Merchant acquiring,ACC0148,B,otieno.wambui@swiftfi3.example,+254160712513,0.975,0
+C00205,Lucas,Hernandez,Head of Risk & Fraud,Ledgerrail6,ledgerrail6.example,LatAm,Merchant acquiring,ACC0103,C,lucas.hernandez@ledgerrail6.example,+524313020279,0.614,0
+C00218,Zainab,Okonkwo,VP Growth,Swifthub4,swifthub4.example,Nigeria,Cross-border payments,ACC0109,C,zainab.okonkwo@swifthub4.example,+2345029939399,0.592,0
+C00964,Priya,Smith,Head of Partnerships,Swiftlabs,swiftlabs.example,UK,Crypto on/off-ramp,ACC0482,C,priya.smith@swiftlabs.example,+44869558762,0.687,0
+C01196,Efua,Mensah,Head of Compliance,Coralhub7,coralhub7.example,Ghana,BaaS / infra,ACC0598,C,efua.mensah@coralhub7.example,+233453268642,1.0,0
+C00382,Aisha,Chen,MLRO,Orbitfi,orbitfi.example,US,Remittance,ACC0191,D,aisha.chen@orbitfi.example,+17172952862,0.995,0
+C00787,Njeri,Odhiambo,Head of Risk & Fraud,Arcstack3,arcstack3.example,Kenya,Neobank,ACC0394,D,njeri.odhiambo@arcstack3.example,+254526103113,1.0,0
+C00410,Lerato,Dlamini,COO,Lumenlabs9,lumenlabs9.example,South Africa,Cross-border payments,ACC0205,C,lerato.dlamini@lumenlabs9.example,+27027594626,0.638,0
+C00444,Kofi,Boateng,Chief Compliance Officer,Arcstack,arcstack.example,Ghana,Cross-border payments,ACC0222,A,kofi.boateng@arcstack.example,+233253589377,0.902,0
+C00145,David,Johnson,Payments Operations Lead,Peakhub,peakhub.example,US,Cross-border payments,ACC0073,D,david.johnson@peakhub.example,+11737378599,0.208,0
+C00266,Oliver,Jones,Chief Compliance Officer,Fluxio2,fluxio2.example,UK,Cross-border payments,ACC0133,C,oliver.jones@fluxio2.example,+44222168875,0.884,0
+C00311,Achieng,Kariuki,Head of Partnerships,Bridgelabs,bridgelabs.example,Kenya,BaaS / infra,ACC0156,B,achieng.kariuki@bridgelabs.example,+254977526898,0.682,0
+C00792,Michael,Johnson,MLRO,Bridgebase4,bridgebase4.example,US,Cross-border payments,ACC0396,A,michael.johnson@bridgebase4.example,+10784743760,0.851,0
+C00001,Funmi,Okonkwo,Head of Risk & Fraud,Fluxrail,fluxrail.example,Nigeria,Crypto on/off-ramp,ACC0001,C,funmi.okonkwo@fluxrail.example,+2349993433383,0.449,0
+C00745,David,Williams,COO,Novawire7,novawire7.example,US,Crypto on/off-ramp,ACC0373,C,david.williams@novawire7.example,+11125052397,0.634,0
+C00156,Michael,Garcia,Chief Compliance Officer,Kiteflow,kiteflow.example,US,Neobank,ACC0078,B,michael.garcia@kiteflow.example,+19634704258,0.802,0
+C00658,Oliver,Taylor,Chief Compliance Officer,Novawire2,novawire2.example,UK,Crypto on/off-ramp,ACC0329,B,oliver.taylor@novawire2.example,+44298930506,0.764,0
+C01218,George,Jones,COO,Swiftly,swiftly.example,UK,Merchant acquiring,ACC0061,B,george.jones@swiftly.example,+44051438710,0.967,1
+C00351,Michael,Chen,Chief Compliance Officer,Lumenbase6,lumenbase6.example,US,Neobank,ACC0176,D,michael.chen@lumenbase6.example,+12388619115,0.999,0
+C01058,Sipho,Dlamini,Head of Compliance,Arcrail8,arcrail8.example,South Africa,Crypto on/off-ramp,ACC0529,C,sipho.dlamini@arcrail8.example,+27200717821,0.781,0
+C00328,Sofie,Rossi,Chief Compliance Officer,Kitefi9,kitefi9.example,EU,Remittance,ACC0164,D,sofie.rossi@kitefi9.example,+496481845468,0.83,0
+C00458,Michael,Garcia,VP Growth,Payfi9,payfi9.example,US,BaaS / infra,ACC0229,D,michael.garcia@payfi9.example,+14837578916,0.773,0
+C00920,Mariana,Hernandez,MLRO,Mintpay8,mintpay8.example,LatAm,BaaS / infra,ACC0460,D,mariana.hernandez@mintpay8.example,+524337855772,1.0,1
+C00014,Tunde,Balogun,Head of Compliance,Peakio,peakio.example,Nigeria,Remittance,ACC0007,B,tunde.balogun@peakio.example,+2343221549817,0.865,0
+C00966,Emma,Novak,MLRO,Payly8,payly8.example,EU,BaaS / infra,ACC0483,C,emma.novak@payly8.example,+490583641128,1.0,0
+C00722,Njeri,Mutua,Head of Risk & Fraud,Vaulthub9,vaulthub9.example,Kenya,Cross-border payments,ACC0361,B,njeri.mutua@vaulthub9.example,+254724221496,0.878,0
+C00544,Diego,Silva,Head of Risk & Fraud,Paybase3,paybase3.example,LatAm,Merchant acquiring,ACC0272,C,diego.silva@paybase3.example,+527514109973,0.766,0
+C00959,Mwangi,Mutua,Head of Partnerships,Bridgestack9,bridgestack9.example,Kenya,Neobank,ACC0480,D,mwangi.mutua@bridgestack9.example,+254723376009,0.721,0
+C00146,James,Garcia,Head of Risk & Fraud,Peakhub,peakhub.example,US,Cross-border payments,ACC0073,D,james.garcia@peakhub.example,+15288124332,0.747,0
+C01093,Kwame,Owusu,VP Growth,Bridgehub2,bridgehub2.example,Ghana,Cross-border payments,ACC0547,A,kwame.owusu@bridgehub2.example,+233206951034,0.92,0
+C01014,Ama,Appiah,Chief Compliance Officer,Vaultio6,vaultio6.example,Ghana,Neobank,ACC0507,C,ama.appiah@vaultio6.example,+233976242632,0.772,0
+C00831,Lukas,Müller,Head of Compliance,Vaultrail2,vaultrail2.example,EU,Neobank,ACC0416,B,lukas.muller@vaultrail2.example,+497916999467,0.437,0
+C00343,Sipho,Botha,Head of Risk & Fraud,Lumenstack3,lumenstack3.example,South Africa,Crypto on/off-ramp,ACC0172,D,sipho.botha@lumenstack3.example,+27643647488,0.534,0
+C01121,Sofia,Davis,Payments Operations Lead,Paywire3,paywire3.example,US,Cross-border payments,ACC0561,D,sofia.davis@paywire3.example,+10146444789,0.445,0
+C00287,Sofia,Williams,COO,Coralio,coralio.example,US,Cross-border payments,ACC0144,C,sofia.williams@coralio.example,+19373946741,1.0,0
+C00292,Mariana,Silva,Head of Partnerships,Bridgeio5,bridgeio5.example,LatAm,BaaS / infra,ACC0146,B,mariana.silva@bridgeio5.example,+529325506067,0.296,0
+C01110,Sofie,Novak,COO,Vaultio5,vaultio5.example,EU,Cross-border payments,ACC0555,B,sofie.novak@vaultio5.example,+496314832907,1.0,0
+C00633,Sipho,Dlamini,VP Growth,Coralbase9,coralbase9.example,South Africa,Remittance,ACC0317,C,sipho.dlamini@coralbase9.example,+27737562123,0.582,0
+C00510,Yaw,Boateng,Head of Compliance,Orbitbase7,orbitbase7.example,Ghana,Cross-border payments,ACC0255,C,yaw.boateng@orbitbase7.example,+233092204340,0.867,0
+C01188,Naledi,van der Merwe,Head of Partnerships,Bridgegrid7,bridgegrid7.example,South Africa,Cross-border payments,ACC0594,B,naledi.vandermerwe@bridgegrid7.example,+27499067394,0.752,0
+C00171,Mateo,Schmidt,COO,Fluxflow4,fluxflow4.example,EU,Cross-border payments,ACC0086,B,mateo.schmidt@fluxflow4.example,+493464470395,0.805,0
+C00972,Kwame,Appiah,COO,Orbitrail7,orbitrail7.example,Ghana,BaaS / infra,ACC0486,C,kwame.appiah@orbitrail7.example,+233288480382,1.0,0
+C00751,Ifeanyi,Nwosu,Head of Partnerships,Archub2,archub2.example,Nigeria,Merchant acquiring,ACC0376,C,ifeanyi.nwosu@archub2.example,+2345333185394,0.753,0
+C00216,Oliver,Taylor,Head of Compliance,Lumenpay,lumenpay.example,UK,Cross-border payments,ACC0108,D,oliver.taylor@lumenpay.example,+44162059532,0.721,0
+C01173,Achieng,Mutua,VP Growth,Lumenly7,lumenly7.example,Kenya,Remittance,ACC0587,C,achieng.mutua@lumenly7.example,+254489275875,0.88,0
+C00706,Lerato,Mokoena,Head of Compliance,Bridgebase8,bridgebase8.example,South Africa,Merchant acquiring,ACC0353,B,lerato.mokoena@bridgebase8.example,+27146896026,0.884,0
+C00824,Otieno,Kiptoo,Head of Compliance,Vaultstack,vaultstack.example,Kenya,Neobank,ACC0412,D,otieno.kiptoo@vaultstack.example,+254323636990,0.758,0
+C00711,Lucas,Rodriguez,VP Growth,Kiteflow9,kiteflow9.example,LatAm,Remittance,ACC0356,A,lucas.rodriguez@kiteflow9.example,+528982568579,0.703,0
+C00886,Amaka,Okafor,Chief Compliance Officer,Payfi7,payfi7.example,Nigeria,Cross-border payments,ACC0443,D,amaka.okafor@payfi7.example,+2342456110402,0.372,0
+C01038,Kofi,Boateng,Chief Compliance Officer,Coralhub9,coralhub9.example,Ghana,BaaS / infra,ACC0519,B,kofi.boateng@coralhub9.example,+233498322055,0.612,1
+C00404,Lukas,Rossi,Head of Partnerships,Lumengrid,lumengrid.example,EU,BaaS / infra,ACC0202,D,lukas.rossi@lumengrid.example,+494740033454,0.595,0
+C00480,Amaka,Balogun,VP Growth,Kitelabs5,kitelabs5.example,Nigeria,Remittance,ACC0240,C,amaka.balogun@kitelabs5.example,+2342916858516,0.826,0
+C00603,Efua,Owusu,Head of Partnerships,Ledgerwire4,ledgerwire4.example,Ghana,Cross-border payments,ACC0302,D,efua.owusu@ledgerwire4.example,+233755338521,0.714,0
+C00546,Priya,Brown,Chief Compliance Officer,Bridgestack,bridgestack.example,UK,BaaS / infra,ACC0273,C,priya.brown@bridgestack.example,+44789431685,0.948,0
+C00951,Mariana,Costa,Chief Compliance Officer,Bridgegrid,bridgegrid.example,LatAm,Merchant acquiring,ACC0476,C,mariana.costa@bridgegrid.example,+520623112442,0.991,0
+C00473,Camila,Costa,VP Growth,Coralwire7,coralwire7.example,LatAm,Merchant acquiring,ACC0237,B,camila.costa@coralwire7.example,+521917556199,0.391,0
+C01209,Lukas,Schmidt,Chief Compliance Officer,Minthub,minthub.example,EU,Cross-border payments,ACC0139,D,lukas.schmidt@minthub.example,+497079878584,0.528,1
+C00943,Lucas,Hernandez,Head of Compliance,Paypay5,paypay5.example,LatAm,BaaS / infra,ACC0472,C,lucas.hernandez@paypay5.example,+522876485107,0.551,0
+C00971,Efua,Appiah,Payments Operations Lead,Orbitrail7,orbitrail7.example,Ghana,BaaS / infra,ACC0486,C,efua.appiah@orbitrail7.example,+233857632259,1.0,0
+C00701,Emily,Davis,Head of Risk & Fraud,Lumenpay5,lumenpay5.example,US,Merchant acquiring,ACC0351,B,emily.davis@lumenpay5.example,+18134052097,0.848,0
+C00775,David,Davis,Head of Partnerships,Bridgehub6,bridgehub6.example,US,Crypto on/off-ramp,ACC0388,D,david.davis@bridgehub6.example,+17552437953,0.653,0
+C00543,Valentina,Silva,Head of Partnerships,Paybase3,paybase3.example,LatAm,Merchant acquiring,ACC0272,C,valentina.silva@paybase3.example,+520975409817,0.828,0
+C00984,Efua,Appiah,Payments Operations Lead,Kitelabs6,kitelabs6.example,Ghana,Crypto on/off-ramp,ACC0492,D,efua.appiah@kitelabs6.example,+233821951283,0.509,0
+C00477,Clara,Müller,COO,Peakfi,peakfi.example,EU,Neobank,ACC0239,D,clara.muller@peakfi.example,+499337267277,0.829,0
+C00051,Harry,Jones,Payments Operations Lead,Lumenwire,lumenwire.example,UK,Cross-border payments,ACC0026,B,harry.jones@lumenwire.example,+44769550931,0.867,0
+C00084,Ama,Appiah,COO,Payflow,payflow.example,Ghana,Merchant acquiring,ACC0042,D,ama.appiah@payflow.example,+233281721822,0.339,0
+C00398,Priya,Patel,COO,Mintlabs4,mintlabs4.example,UK,Neobank,ACC0199,B,priya.patel@mintlabs4.example,+44018280393,0.359,0
+C00108,Ama,Asante,VP Growth,Arcpay7,arcpay7.example,Ghana,BaaS / infra,ACC0054,C,ama.asante@arcpay7.example,+233068255116,1.0,0
+C00850,Emma,Novak,Head of Compliance,Paystack4,paystack4.example,EU,BaaS / infra,ACC0425,D,emma.novak@paystack4.example,+498291764657,0.901,0
+C00302,Efua,Appiah,Chief Compliance Officer,Payrail,payrail.example,Ghana,Neobank,ACC0151,D,efua.appiah@payrail.example,+233644435171,0.311,0
+C00939,Sofia,Miller,Chief Compliance Officer,Novagrid2,novagrid2.example,US,Neobank,ACC0470,D,sofia.miller@novagrid2.example,+13803646861,0.771,1
+C00136,Priya,Patel,Head of Risk & Fraud,Peakio9,peakio9.example,UK,Crypto on/off-ramp,ACC0068,D,priya.patel@peakio9.example,+44070904539,0.938,1
+C01158,Lukas,Jansen,VP Growth,Novapay6,novapay6.example,EU,Merchant acquiring,ACC0579,C,lukas.jansen@novapay6.example,+496186999330,0.638,0
+C00917,Harry,Khan,Head of Compliance,Fluxbase6,fluxbase6.example,UK,Remittance,ACC0459,D,harry.khan@fluxbase6.example,+44115842446,0.855,0
+C00078,Sofia,Miller,Head of Risk & Fraud,Ledgerbase7,ledgerbase7.example,US,Cross-border payments,ACC0039,A,sofia.miller@ledgerbase7.example,+19744093065,0.724,0
+C00206,Santiago,Gonzalez,Payments Operations Lead,Ledgerrail6,ledgerrail6.example,LatAm,Merchant acquiring,ACC0103,C,santiago.gonzalez@ledgerrail6.example,+523533428713,0.859,0
+C00326,Oliver,Taylor,Head of Compliance,Kiteflow4,kiteflow4.example,UK,Neobank,ACC0163,C,oliver.taylor@kiteflow4.example,+44459774618,0.759,0
+C00555,Emma,Novak,Payments Operations Lead,Mintflow9,mintflow9.example,EU,Remittance,ACC0278,D,emma.novak@mintflow9.example,+498403869393,0.776,0
+C00495,Naledi,Dlamini,Chief Compliance Officer,Kitehub,kitehub.example,South Africa,BaaS / infra,ACC0248,C,naledi.dlamini@kitehub.example,+27668093281,0.582,0
+C00114,Pieter,van der Merwe,Payments Operations Lead,Lumenrail5,lumenrail5.example,South Africa,Remittance,ACC0057,C,pieter.vandermerwe@lumenrail5.example,+27529996689,0.72,1
+C00067,James,Davis,Head of Compliance,Ledgerlabs,ledgerlabs.example,US,Remittance,ACC0034,C,james.davis@ledgerlabs.example,+16158302519,0.526,0
+C00117,Wanjiru,Odhiambo,Head of Risk & Fraud,Fluxhub,fluxhub.example,Kenya,Crypto on/off-ramp,ACC0059,D,wanjiru.odhiambo@fluxhub.example,+254039604381,0.724,0
+C00786,Santiago,Silva,Head of Compliance,Arcwire9,arcwire9.example,LatAm,Merchant acquiring,ACC0393,B,santiago.silva@arcwire9.example,+524312297523,0.371,0
+C00197,Sofia,Johnson,COO,Vaultbase,vaultbase.example,US,BaaS / infra,ACC0099,A,sofia.johnson@vaultbase.example,+17099929550,0.161,0
+C00726,Achieng,Kariuki,Chief Compliance Officer,Ledgerio3,ledgerio3.example,Kenya,Merchant acquiring,ACC0363,D,achieng.kariuki@ledgerio3.example,+254701265501,0.95,0
+C01186,Ifeanyi,Balogun,Head of Partnerships,Paywire5,paywire5.example,Nigeria,Remittance,ACC0593,D,ifeanyi.balogun@paywire5.example,+2342769886752,0.971,0
+C01221,Emeka,Adeyemi,COO,Lumenstack5,lumenstack5.example,Nigeria,Merchant acquiring,ACC0435,D,emeka.adeyemi@lumenstack5.example,+2344942285253,1.0,0
+C00757,Santiago,Gonzalez,Head of Partnerships,Bridgelabs8,bridgelabs8.example,LatAm,Cross-border payments,ACC0379,D,santiago.gonzalez@bridgelabs8.example,+521758055576,1.0,0
+C00479,Ngozi,Bello,Head of Compliance,Kitelabs5,kitelabs5.example,Nigeria,Remittance,ACC0240,C,ngozi.bello@kitelabs5.example,+2347675606965,0.788,0
+C00686,Lerato,Botha,VP Growth,Peakpay5,peakpay5.example,South Africa,Remittance,ACC0343,C,lerato.botha@peakpay5.example,+27551063542,0.526,0
+C00412,Priya,Jones,Payments Operations Lead,Swiftflow6,swiftflow6.example,UK,Neobank,ACC0206,B,priya.jones@swiftflow6.example,+44876624978,0.787,1
+C00857,Sofie,Jansen,Head of Risk & Fraud,Kiterail9,kiterail9.example,EU,Crypto on/off-ramp,ACC0429,D,sofie.jansen@kiterail9.example,+499863161049,0.574,0
+C00818,Emeka,Okonkwo,MLRO,Orbitwire3,orbitwire3.example,Nigeria,Merchant acquiring,ACC0409,B,emeka.okonkwo@orbitwire3.example,+2343905028778,0.303,0
+C00661,Ama,Owusu,Head of Compliance,Novastack5,novastack5.example,Ghana,Merchant acquiring,ACC0331,D,ama.owusu@novastack5.example,+233410092141,0.716,0
+C01040,Emma,Dubois,Head of Partnerships,Swiftlabs4,swiftlabs4.example,EU,Crypto on/off-ramp,ACC0520,C,emma.dubois@swiftlabs4.example,+492555059831,0.475,0
+C00175,Sofia,Johnson,Payments Operations Lead,Coralrail,coralrail.example,US,Remittance,ACC0088,D,sofia.johnson@coralrail.example,+10241727299,0.765,0
+C00375,Tunde,Bello,Head of Compliance,Lumenio2,lumenio2.example,Nigeria,Neobank,ACC0188,D,tunde.bello@lumenio2.example,+2346484768621,0.9,0
+C00020,Mariana,Rodriguez,VP Growth,Fluxflow,fluxflow.example,LatAm,BaaS / infra,ACC0010,B,mariana.rodriguez@fluxflow.example,+529804535471,0.889,0
+C00648,Ifeanyi,Eze,VP Growth,Peakstack8,peakstack8.example,Nigeria,Remittance,ACC0324,B,ifeanyi.eze@peakstack8.example,+2340347589087,0.927,0
+C01198,Mateo,Dubois,COO,Novagrid7,novagrid7.example,EU,BaaS / infra,ACC0599,B,mateo.dubois@novagrid7.example,+499627311485,0.693,0
+C00884,Valentina,Rodriguez,Payments Operations Lead,Orbitbase2,orbitbase2.example,LatAm,Crypto on/off-ramp,ACC0442,B,valentina.rodriguez@orbitbase2.example,+527139840594,0.705,0
+C00416,Mwangi,Odhiambo,Head of Partnerships,Mintrail9,mintrail9.example,Kenya,BaaS / infra,ACC0208,A,mwangi.odhiambo@mintrail9.example,+254311541796,0.429,0
+C00338,Sofia,Johnson,Head of Compliance,Ledgerly7,ledgerly7.example,US,Neobank,ACC0169,C,sofia.johnson@ledgerly7.example,+11098431281,0.564,0
+C00997,Kwame,Mensah,VP Growth,Bridgestack4,bridgestack4.example,Ghana,Cross-border payments,ACC0499,A,kwame.mensah@bridgestack4.example,+233035863327,0.924,0
+C00407,Ama,Appiah,Head of Risk & Fraud,Peaklabs9,peaklabs9.example,Ghana,Merchant acquiring,ACC0204,A,ama.appiah@peaklabs9.example,+233660987824,0.374,0
+C00282,Thabo,Botha,Head of Compliance,Peakrail,peakrail.example,South Africa,Neobank,ACC0141,D,thabo.botha@peakrail.example,+27451810895,0.509,0
+C00810,Diego,Silva,Chief Compliance Officer,Novapay,novapay.example,LatAm,Cross-border payments,ACC0405,C,diego.silva@novapay.example,+523045098003,0.431,0
+C00801,Sofie,Jansen,Head of Risk & Fraud,Paywire9,paywire9.example,EU,BaaS / infra,ACC0401,D,sofie.jansen@paywire9.example,+496200280948,0.909,0
+C00728,Valentina,Rodriguez,COO,Ledgerio6,ledgerio6.example,LatAm,BaaS / infra,ACC0364,A,valentina.rodriguez@ledgerio6.example,+522623221216,0.724,0
+C01036,Efua,Boateng,Head of Risk & Fraud,Lumenlabs7,lumenlabs7.example,Ghana,BaaS / infra,ACC0518,D,efua.boateng@lumenlabs7.example,+233987355608,1.0,0
+C00513,Harry,Khan,Chief Compliance Officer,Kiterail,kiterail.example,UK,Remittance,ACC0257,A,harry.khan@kiterail.example,+44924896090,0.361,0
+C00439,Kamau,Kariuki,VP Growth,Ledgerrail3,ledgerrail3.example,Kenya,Remittance,ACC0220,D,kamau.kariuki@ledgerrail3.example,+254040260865,0.716,0
+C00101,Amaka,Eze,Chief Compliance Officer,Arcly,arcly.example,Nigeria,Merchant acquiring,ACC0051,B,amaka.eze@arcly.example,+2344520120692,0.917,1
+C00570,Emily,Garcia,Head of Partnerships,Kitehub4,kitehub4.example,US,BaaS / infra,ACC0285,C,emily.garcia@kitehub4.example,+12382446411,0.271,0
+C00089,Diego,Rodriguez,VP Growth,Ledgerbase5,ledgerbase5.example,LatAm,BaaS / infra,ACC0045,C,diego.rodriguez@ledgerbase5.example,+529905271850,0.876,0
+C01201,Mwangi,Odhiambo,Payments Operations Lead,Fluxpay7,fluxpay7.example,Kenya,Remittance,ACC0484,D,mwangi.odhiambo@fluxpay7.example,+254326742487,1.0,0
+C00524,Harry,Brown,MLRO,Payhub3,payhub3.example,UK,Remittance,ACC0262,A,harry.brown@payhub3.example,+44384701913,0.714,0
+C00957,Thabo,Dlamini,Head of Risk & Fraud,Payfi5,payfi5.example,South Africa,BaaS / infra,ACC0479,D,thabo.dlamini@payfi5.example,+27570122892,1.0,0
+C00736,David,Williams,COO,Payflow4,payflow4.example,US,Merchant acquiring,ACC0368,C,david.williams@payflow4.example,+11393300448,1.0,0
+C00173,Mariana,Costa,MLRO,Orbitbase,orbitbase.example,LatAm,Neobank,ACC0087,D,mariana.costa@orbitbase.example,+522512818126,0.92,0
+C00826,Sofie,Jansen,Payments Operations Lead,Kitehub2,kitehub2.example,EU,Remittance,ACC0413,A,sofie.jansen@kitehub2.example,+493330541081,0.515,0
+C00087,Zainab,Nwosu,Chief Compliance Officer,Mintflow,mintflow.example,Nigeria,Cross-border payments,ACC0044,D,zainab.nwosu@mintflow.example,+2346571048028,0.383,1
+C00371,Oliver,Patel,MLRO,Orbitflow4,orbitflow4.example,UK,BaaS / infra,ACC0186,D,oliver.patel@orbitflow4.example,+44545143221,0.865,0
+C00557,Njeri,Kariuki,Chief Compliance Officer,Ledgerlabs3,ledgerlabs3.example,Kenya,Remittance,ACC0279,A,njeri.kariuki@ledgerlabs3.example,+254550063020,1.0,0
+C00763,Njeri,Mutua,VP Growth,Vaultwire,vaultwire.example,Kenya,Merchant acquiring,ACC0382,D,njeri.mutua@vaultwire.example,+254350100235,0.459,0
+C00026,Yaw,Appiah,Head of Partnerships,Swiftfi,swiftfi.example,Ghana,Merchant acquiring,ACC0013,C,yaw.appiah@swiftfi.example,+233477661918,0.721,1
+C00492,Emily,Johnson,Payments Operations Lead,Bridgely9,bridgely9.example,US,Crypto on/off-ramp,ACC0246,A,emily.johnson@bridgely9.example,+11494931316,0.911,1
+C00515,Naledi,Nkosi,Head of Compliance,Ledgerpay,ledgerpay.example,South Africa,Neobank,ACC0258,D,naledi.nkosi@ledgerpay.example,+27089241601,0.863,1
+C00054,Emma,Rossi,Payments Operations Lead,Novafi,novafi.example,EU,Merchant acquiring,ACC0027,D,emma.rossi@novafi.example,+495979456458,0.847,1
+C00213,Thabo,Mokoena,COO,Mintio,mintio.example,South Africa,Cross-border payments,ACC0107,B,thabo.mokoena@mintio.example,+27316787019,0.66,0
+C00924,Tunde,Adeyemi,Head of Compliance,Swiftio3,swiftio3.example,Nigeria,BaaS / infra,ACC0462,C,tunde.adeyemi@swiftio3.example,+2342941334368,0.808,0
+C01033,Camila,Costa,COO,Novastack2,novastack2.example,LatAm,Remittance,ACC0517,B,camila.costa@novastack2.example,+522993149013,0.498,0
+C00321,Njeri,Mutua,Head of Risk & Fraud,Bridgelabs5,bridgelabs5.example,Kenya,Merchant acquiring,ACC0161,C,njeri.mutua@bridgelabs5.example,+254417117013,0.874,0
+C00873,Zanele,Dlamini,Head of Compliance,Minthub6,minthub6.example,South Africa,Cross-border payments,ACC0437,D,zanele.dlamini@minthub6.example,+27771311992,0.943,0
+C00426,Clara,Schmidt,VP Growth,Mintfi2,mintfi2.example,EU,Merchant acquiring,ACC0213,C,clara.schmidt@mintfi2.example,+491850769159,0.948,0
+C00188,Wanjiru,Kiptoo,Head of Compliance,Ledgerly9,ledgerly9.example,Kenya,Crypto on/off-ramp,ACC0094,D,wanjiru.kiptoo@ledgerly9.example,+254972609294,0.52,0
+C00961,Aisha,Johnson,Payments Operations Lead,Payrail4,payrail4.example,US,Remittance,ACC0481,A,aisha.johnson@payrail4.example,+16528637302,0.824,0
+C00234,Mwangi,Kiptoo,VP Growth,Orbitgrid4,orbitgrid4.example,Kenya,Neobank,ACC0117,A,mwangi.kiptoo@orbitgrid4.example,+254683012183,0.742,0
+C00494,Lucas,Silva,Head of Risk & Fraud,Archub8,archub8.example,LatAm,Remittance,ACC0247,B,lucas.silva@archub8.example,+523358748333,0.832,0
+C00926,Harry,Smith,Head of Risk & Fraud,Peakstack2,peakstack2.example,UK,Remittance,ACC0463,D,harry.smith@peakstack2.example,+44772216774,1.0,0
+C00839,Ama,Appiah,VP Growth,Orbitrail8,orbitrail8.example,Ghana,Merchant acquiring,ACC0420,D,ama.appiah@orbitrail8.example,+233550311315,0.889,1
+C00519,Kwame,Mensah,Head of Compliance,Novastack9,novastack9.example,Ghana,BaaS / infra,ACC0260,A,kwame.mensah@novastack9.example,+233404271193,0.232,0
+C01178,Michael,Miller,Head of Partnerships,Mintly5,mintly5.example,US,Merchant acquiring,ACC0589,A,michael.miller@mintly5.example,+11889910471,0.436,0
+C00935,Njeri,Wambui,Payments Operations Lead,Orbitfi8,orbitfi8.example,Kenya,Cross-border payments,ACC0468,D,njeri.wambui@orbitfi8.example,+254187239329,0.366,0
+C00788,Njeri,Kariuki,MLRO,Arcstack3,arcstack3.example,Kenya,Neobank,ACC0394,D,njeri.kariuki@arcstack3.example,+254837153369,1.0,0
+C00540,Isla,Smith,Head of Risk & Fraud,Arcio4,arcio4.example,UK,Cross-border payments,ACC0270,D,isla.smith@arcio4.example,+44839177573,0.546,0
+C00501,Emeka,Bello,Head of Risk & Fraud,Orbitflow6,orbitflow6.example,Nigeria,Neobank,ACC0251,D,emeka.bello@orbitflow6.example,+2348857972734,0.843,1
+C00576,Kofi,Boateng,Head of Partnerships,Arcstack9,arcstack9.example,Ghana,Remittance,ACC0288,B,kofi.boateng@arcstack9.example,+233736215943,0.311,0
+C00109,Ama,Boateng,Chief Compliance Officer,Mintfi,mintfi.example,Ghana,Merchant acquiring,ACC0055,B,ama.boateng@mintfi.example,+233222503323,0.995,0
+C00461,Oliver,Khan,Payments Operations Lead,Paywire6,paywire6.example,UK,Crypto on/off-ramp,ACC0231,B,oliver.khan@paywire6.example,+44782040767,0.48,0
+C01029,Pieter,Nkosi,MLRO,Arcwire2,arcwire2.example,South Africa,BaaS / infra,ACC0515,D,pieter.nkosi@arcwire2.example,+27523137828,0.657,0
+C00534,Pieter,van der Merwe,Payments Operations Lead,Vaulthub6,vaulthub6.example,South Africa,BaaS / infra,ACC0267,B,pieter.vandermerwe@vaulthub6.example,+27522878309,0.662,0
+C00005,Kwame,Boateng,COO,Paygrid,paygrid.example,Ghana,Crypto on/off-ramp,ACC0003,C,kwame.boateng@paygrid.example,+233994784753,0.804,0
+C01122,James,Miller,MLRO,Paywire3,paywire3.example,US,Cross-border payments,ACC0561,D,james.miller@paywire3.example,+17578733433,0.834,0
+C00331,Mateo,Dubois,Payments Operations Lead,Bridgeio9,bridgeio9.example,EU,BaaS / infra,ACC0166,D,mateo.dubois@bridgeio9.example,+492901209384,0.697,0
+C00910,Segun,Eze,MLRO,Mintrail8,mintrail8.example,Nigeria,Crypto on/off-ramp,ACC0455,D,segun.eze@mintrail8.example,+2344499504936,0.531,0
+C00684,Njeri,Odhiambo,Head of Risk & Fraud,Payly2,payly2.example,Kenya,Merchant acquiring,ACC0342,C,njeri.odhiambo@payly2.example,+254101431345,0.552,0
+C00953,Harry,Taylor,VP Growth,Paygrid7,paygrid7.example,UK,Remittance,ACC0477,D,harry.taylor@paygrid7.example,+44641931886,0.594,0
+C00655,Funmi,Adebayo,Chief Compliance Officer,Coralio5,coralio5.example,Nigeria,Remittance,ACC0328,B,funmi.adebayo@coralio5.example,+2341583847546,1.0,0
+C00527,Pieter,Nkosi,COO,Ledgerhub,ledgerhub.example,South Africa,Crypto on/off-ramp,ACC0264,C,pieter.nkosi@ledgerhub.example,+27880543952,0.733,0
+C00222,Yaw,Owusu,Head of Risk & Fraud,Kitefi8,kitefi8.example,Ghana,Merchant acquiring,ACC0111,B,yaw.owusu@kitefi8.example,+233878834194,0.886,0
+C00872,Diego,Hernandez,Payments Operations Lead,Orbitlabs,orbitlabs.example,LatAm,Crypto on/off-ramp,ACC0436,D,diego.hernandez@orbitlabs.example,+525052851932,0.621,0
+C00986,Emeka,Balogun,MLRO,Ledgerbase2,ledgerbase2.example,Nigeria,Cross-border payments,ACC0493,B,emeka.balogun@ledgerbase2.example,+2340447566690,0.676,0
+C00755,Pieter,Botha,Payments Operations Lead,Vaultlabs,vaultlabs.example,South Africa,Crypto on/off-ramp,ACC0378,D,pieter.botha@vaultlabs.example,+27739873935,0.274,0
+C00373,Michael,Miller,VP Growth,Lumenflow7,lumenflow7.example,US,Crypto on/off-ramp,ACC0187,D,michael.miller@lumenflow7.example,+12764792360,0.986,0
+C00347,Wanjiru,Wambui,COO,Novalabs2,novalabs2.example,Kenya,BaaS / infra,ACC0174,C,wanjiru.wambui@novalabs2.example,+254463025636,1.0,0
+C01213,George,Taylor,Head of Compliance,Fluxfi,fluxfi.example,UK,Crypto on/off-ramp,ACC0067,B,george.taylor@fluxfi.example,+44456010482,0.911,1
+C00130,Sofie,Schmidt,MLRO,Payio2,payio2.example,EU,Neobank,ACC0065,B,sofie.schmidt@payio2.example,+493439976343,0.73,1
+C00209,Valentina,Hernandez,VP Growth,Swiftfi4,swiftfi4.example,LatAm,Neobank,ACC0105,B,valentina.hernandez@swiftfi4.example,+523174381856,0.4,0
+C00403,Jonas,Müller,Head of Compliance,Lumengrid,lumengrid.example,EU,BaaS / infra,ACC0202,D,jonas.muller@lumengrid.example,+490088767976,1.0,0
+C00013,Funmi,Adebayo,VP Growth,Peakio,peakio.example,Nigeria,Remittance,ACC0007,B,funmi.adebayo@peakio.example,+2346926252482,0.954,0
+C00463,Jonas,Rossi,Head of Compliance,Vaultly4,vaultly4.example,EU,Remittance,ACC0232,B,jonas.rossi@vaultly4.example,+499998208919,0.59,0
+C01083,Sipho,Botha,COO,Payio7,payio7.example,South Africa,Cross-border payments,ACC0542,C,sipho.botha@payio7.example,+27096185030,0.411,1
+C00435,Yaw,Boateng,Chief Compliance Officer,Vaulthub,vaulthub.example,Ghana,Remittance,ACC0218,A,yaw.boateng@vaulthub.example,+233070152236,0.816,0
+C00285,Otieno,Odhiambo,Chief Compliance Officer,Lumenbase,lumenbase.example,Kenya,Cross-border payments,ACC0143,C,otieno.odhiambo@lumenbase.example,+254069214387,0.309,0
+C00038,Wanjiru,Odhiambo,MLRO,Bridgeio,bridgeio.example,Kenya,Merchant acquiring,ACC0019,D,wanjiru.odhiambo@bridgeio.example,+254298939204,0.402,0
+C00888,Michael,Miller,VP Growth,Peakgrid,peakgrid.example,US,Remittance,ACC0444,C,michael.miller@peakgrid.example,+15158922243,0.716,0
+C00759,Wanjiru,Kariuki,Chief Compliance Officer,Fluxstack4,fluxstack4.example,Kenya,Merchant acquiring,ACC0380,B,wanjiru.kariuki@fluxstack4.example,+254973579165,0.985,1
+C01069,Priya,Jones,Head of Partnerships,Arcfi7,arcfi7.example,UK,BaaS / infra,ACC0535,C,priya.jones@arcfi7.example,+44029292026,0.93,1
+C00649,Mateo,Müller,VP Growth,Vaulthub4,vaulthub4.example,EU,Remittance,ACC0325,D,mateo.muller@vaulthub4.example,+491693749623,0.961,0
+C00707,Segun,Nwosu,COO,Mintlabs2,mintlabs2.example,Nigeria,Remittance,ACC0354,C,segun.nwosu@mintlabs2.example,+2346988156605,0.618,1
+C00741,Amaka,Bello,Head of Compliance,Coralrail8,coralrail8.example,Nigeria,Crypto on/off-ramp,ACC0371,C,amaka.bello@coralrail8.example,+2349063547792,0.698,0
+C00596,Achieng,Wambui,Head of Compliance,Lumenlabs2,lumenlabs2.example,Kenya,Cross-border payments,ACC0298,D,achieng.wambui@lumenlabs2.example,+254581976017,0.483,0
+C01082,Mateo,Jansen,Head of Risk & Fraud,Swiftpay3,swiftpay3.example,EU,Merchant acquiring,ACC0541,B,mateo.jansen@swiftpay3.example,+492619307257,1.0,0
+C01002,Mateo,Dubois,Head of Compliance,Peakio3,peakio3.example,EU,Merchant acquiring,ACC0501,A,mateo.dubois@peakio3.example,+490563865289,0.533,0
+C00313,Jonas,Dubois,Payments Operations Lead,Arcio8,arcio8.example,EU,Remittance,ACC0157,D,jonas.dubois@arcio8.example,+497571760776,0.388,0
+C00694,Ama,Boateng,MLRO,Bridgebase3,bridgebase3.example,Ghana,Remittance,ACC0347,B,ama.boateng@bridgebase3.example,+233802006675,0.779,0
+C00083,Kwame,Boateng,MLRO,Payflow,payflow.example,Ghana,Merchant acquiring,ACC0042,D,kwame.boateng@payflow.example,+233193218844,0.592,0
+C00569,James,Davis,Head of Partnerships,Kitehub4,kitehub4.example,US,BaaS / infra,ACC0285,C,james.davis@kitehub4.example,+11379521630,0.475,0
+C01189,Kofi,Asante,Chief Compliance Officer,Arcio9,arcio9.example,Ghana,Cross-border payments,ACC0595,C,kofi.asante@arcio9.example,+233424911093,0.791,0
+C00692,Kwame,Appiah,Head of Partnerships,Lumengrid7,lumengrid7.example,Ghana,BaaS / infra,ACC0346,A,kwame.appiah@lumengrid7.example,+233595808281,0.356,0
+C00152,Valentina,Hernandez,MLRO,Mintlabs,mintlabs.example,LatAm,Neobank,ACC0076,D,valentina.hernandez@mintlabs.example,+526318212866,0.51,0
+C00119,Priya,Jones,COO,Swiftflow4,swiftflow4.example,UK,BaaS / infra,ACC0060,D,priya.jones@swiftflow4.example,+44961214464,0.426,0
+C00231,Efua,Asante,VP Growth,Peakwire,peakwire.example,Ghana,BaaS / infra,ACC0116,C,efua.asante@peakwire.example,+233327743901,0.91,0
+C00750,Kofi,Appiah,Chief Compliance Officer,Swiftpay,swiftpay.example,Ghana,Neobank,ACC0375,D,kofi.appiah@swiftpay.example,+233541120298,0.64,0
+C00532,Diego,Rodriguez,Head of Compliance,Kitely2,kitely2.example,LatAm,BaaS / infra,ACC0266,C,diego.rodriguez@kitely2.example,+523733260864,0.984,0
+C00923,Ifeanyi,Adebayo,COO,Swiftio3,swiftio3.example,Nigeria,BaaS / infra,ACC0462,C,ifeanyi.adebayo@swiftio3.example,+2340082215415,1.0,0
+C01126,Akosua,Asante,Head of Partnerships,Lumenrail9,lumenrail9.example,Ghana,Cross-border payments,ACC0563,C,akosua.asante@lumenrail9.example,+233445557144,0.586,0
+C00242,Mwangi,Kiptoo,Head of Partnerships,Lumenwire2,lumenwire2.example,Kenya,Merchant acquiring,ACC0121,D,mwangi.kiptoo@lumenwire2.example,+254778453463,0.923,1
+C00314,Sofie,Jansen,Head of Partnerships,Arcio8,arcio8.example,EU,Remittance,ACC0157,D,sofie.jansen@arcio8.example,+498490037849,0.463,0
+C00955,Priya,Patel,Head of Risk & Fraud,Vaultwire7,vaultwire7.example,UK,Neobank,ACC0478,D,priya.patel@vaultwire7.example,+44679152600,1.0,0
+C00611,Pieter,Dlamini,Head of Compliance,Lumenrail8,lumenrail8.example,South Africa,BaaS / infra,ACC0306,C,pieter.dlamini@lumenrail8.example,+27318233857,0.701,0
+C00796,Segun,Okonkwo,VP Growth,Kitebase,kitebase.example,Nigeria,Merchant acquiring,ACC0398,B,segun.okonkwo@kitebase.example,+2349420966510,0.89,0
+C00885,Emeka,Okafor,Head of Partnerships,Payfi7,payfi7.example,Nigeria,Cross-border payments,ACC0443,D,emeka.okafor@payfi7.example,+2347727316632,0.641,0
+C00447,Camila,Hernandez,Chief Compliance Officer,Novahub,novahub.example,LatAm,Cross-border payments,ACC0224,C,camila.hernandez@novahub.example,+521094584248,0.596,0
+C00780,Pieter,Dlamini,MLRO,Mintrail3,mintrail3.example,South Africa,Remittance,ACC0390,D,pieter.dlamini@mintrail3.example,+27250398480,1.0,0
+C00607,Kofi,Appiah,Head of Risk & Fraud,Kitehub6,kitehub6.example,Ghana,BaaS / infra,ACC0304,B,kofi.appiah@kitehub6.example,+233364007687,0.995,0
+C00731,Njeri,Odhiambo,Head of Risk & Fraud,Kitely8,kitely8.example,Kenya,Neobank,ACC0366,B,njeri.odhiambo@kitely8.example,+254597095453,0.406,0
+C01167,Funmi,Adebayo,Chief Compliance Officer,Mintlabs7,mintlabs7.example,Nigeria,Cross-border payments,ACC0584,A,funmi.adebayo@mintlabs7.example,+2348615468648,0.798,0
+C00580,George,Khan,Chief Compliance Officer,Ledgerhub8,ledgerhub8.example,UK,Neobank,ACC0290,D,george.khan@ledgerhub8.example,+44949155528,0.706,0
+C00653,Zainab,Adeyemi,Head of Compliance,Arcly5,arcly5.example,Nigeria,Merchant acquiring,ACC0327,C,zainab.adeyemi@arcly5.example,+2342775934466,0.587,0
+C00514,Isla,Jones,Head of Partnerships,Kiterail,kiterail.example,UK,Remittance,ACC0257,A,isla.jones@kiterail.example,+44113087306,0.607,0
+C01016,Ifeanyi,Balogun,Payments Operations Lead,Kitewire,kitewire.example,Nigeria,BaaS / infra,ACC0508,D,ifeanyi.balogun@kitewire.example,+2340990264395,1.0,0
+C00268,Akosua,Mensah,MLRO,Bridgebase,bridgebase.example,Ghana,Crypto on/off-ramp,ACC0134,D,akosua.mensah@bridgebase.example,+233728514181,0.846,0
+C00306,Mwangi,Odhiambo,MLRO,Fluxwire,fluxwire.example,Kenya,Crypto on/off-ramp,ACC0153,C,mwangi.odhiambo@fluxwire.example,+254468618878,1.0,0
+C00442,Isla,Patel,Payments Operations Lead,Vaultio,vaultio.example,UK,Crypto on/off-ramp,ACC0221,C,isla.patel@vaultio.example,+44023442055,0.69,0
+C00310,Priya,Khan,MLRO,Novaly9,novaly9.example,UK,Merchant acquiring,ACC0155,D,priya.khan@novaly9.example,+44179674875,0.932,1
+C00335,Mariana,Gonzalez,Head of Risk & Fraud,Lumenflow,lumenflow.example,LatAm,Crypto on/off-ramp,ACC0168,C,mariana.gonzalez@lumenflow.example,+525881488531,0.55,0
+C00947,Zanele,Mokoena,Chief Compliance Officer,Corallabs8,corallabs8.example,South Africa,Cross-border payments,ACC0474,C,zanele.mokoena@corallabs8.example,+27281788275,0.712,0
+C00830,Mateo,Schmidt,VP Growth,Paylabs7,paylabs7.example,EU,Remittance,ACC0415,A,mateo.schmidt@paylabs7.example,+496211807303,1.0,0
+C00140,Emily,Williams,Chief Compliance Officer,Orbitio,orbitio.example,US,Cross-border payments,ACC0070,D,emily.williams@orbitio.example,+10743805350,0.764,0
+C00142,George,Jones,COO,Orbitgrid9,orbitgrid9.example,UK,Neobank,ACC0071,D,george.jones@orbitgrid9.example,+44789834044,1.0,0
+C00937,Ifeanyi,Nwosu,VP Growth,Lumengrid5,lumengrid5.example,Nigeria,Crypto on/off-ramp,ACC0469,D,ifeanyi.nwosu@lumengrid5.example,+2340472744738,0.666,0
+C01013,Yaw,Asante,Head of Risk & Fraud,Vaultio6,vaultio6.example,Ghana,Neobank,ACC0507,C,yaw.asante@vaultio6.example,+233362187953,1.0,0
+C01048,Sipho,Mokoena,Head of Risk & Fraud,Swiftio8,swiftio8.example,South Africa,BaaS / infra,ACC0524,D,sipho.mokoena@swiftio8.example,+27454406433,0.598,0
+C00903,Harry,Taylor,Head of Compliance,Kitehub5,kitehub5.example,UK,Crypto on/off-ramp,ACC0452,D,harry.taylor@kitehub5.example,+44795351150,1.0,0
+C00769,Valentina,Hernandez,COO,Coralstack,coralstack.example,LatAm,Neobank,ACC0385,C,valentina.hernandez@coralstack.example,+523246635634,0.565,0
+C00034,Jonas,Dubois,Head of Partnerships,Mintstack,mintstack.example,EU,Crypto on/off-ramp,ACC0017,D,jonas.dubois@mintstack.example,+499124332480,0.584,0
+C00195,Amelia,Patel,COO,Mintrail,mintrail.example,UK,Neobank,ACC0098,D,amelia.patel@mintrail.example,+44781206332,0.416,0
+C00429,Aisha,Chen,Head of Compliance,Vaultflow,vaultflow.example,US,Remittance,ACC0215,D,aisha.chen@vaultflow.example,+18733363386,0.57,0
+C00573,Njeri,Odhiambo,Chief Compliance Officer,Lumenio6,lumenio6.example,Kenya,Neobank,ACC0287,C,njeri.odhiambo@lumenio6.example,+254789139047,0.902,0
+C00629,Mateo,Müller,Chief Compliance Officer,Orbitrail2,orbitrail2.example,EU,Cross-border payments,ACC0315,C,mateo.muller@orbitrail2.example,+498180037019,1.0,0
+C00482,David,Davis,Head of Partnerships,Kitegrid,kitegrid.example,US,BaaS / infra,ACC0241,C,david.davis@kitegrid.example,+14284329159,0.627,0
+C00619,Kwame,Mensah,MLRO,Swifthub2,swifthub2.example,Ghana,BaaS / infra,ACC0310,D,kwame.mensah@swifthub2.example,+233230218629,0.584,0
+C00464,Clara,Novak,Chief Compliance Officer,Vaultly4,vaultly4.example,EU,Remittance,ACC0232,B,clara.novak@vaultly4.example,+496849319152,0.993,0
+C00772,Aisha,Miller,VP Growth,Bridgewire9,bridgewire9.example,US,BaaS / infra,ACC0386,C,aisha.miller@bridgewire9.example,+14923723548,0.859,0
+C00647,Chidi,Balogun,Payments Operations Lead,Peakstack8,peakstack8.example,Nigeria,Remittance,ACC0324,B,chidi.balogun@peakstack8.example,+2345667754064,1.0,0
+C01000,James,Miller,VP Growth,Kitebase5,kitebase5.example,US,Remittance,ACC0500,C,james.miller@kitebase5.example,+11975334244,0.459,0
+C00025,Kwame,Appiah,Head of Partnerships,Swiftfi,swiftfi.example,Ghana,Merchant acquiring,ACC0013,C,kwame.appiah@swiftfi.example,+233258243950,0.849,1
+C00430,Michael,Chen,Head of Partnerships,Vaultflow,vaultflow.example,US,Remittance,ACC0215,D,michael.chen@vaultflow.example,+19356504267,0.457,0
+C00029,James,Chen,COO,Arcbase,arcbase.example,US,Neobank,ACC0015,A,james.chen@arcbase.example,+10434052177,0.971,0
+C00485,Harry,Patel,COO,Orbitio3,orbitio3.example,UK,Merchant acquiring,ACC0243,D,harry.patel@orbitio3.example,+44559499242,0.52,1
+C00861,Akosua,Asante,COO,Kitestack,kitestack.example,Ghana,Remittance,ACC0431,C,akosua.asante@kitestack.example,+233979800706,1.0,0
+C00942,Achieng,Odhiambo,MLRO,Orbitflow2,orbitflow2.example,Kenya,Neobank,ACC0471,A,achieng.odhiambo@orbitflow2.example,+254054451984,0.971,0
+C00708,Amaka,Adeyemi,MLRO,Mintlabs2,mintlabs2.example,Nigeria,Remittance,ACC0354,C,amaka.adeyemi@mintlabs2.example,+2344606927929,0.483,1
+C00547,George,Patel,Head of Risk & Fraud,Vaultrail6,vaultrail6.example,UK,Neobank,ACC0274,D,george.patel@vaultrail6.example,+44580181068,0.241,0
+C00390,Lukas,Schmidt,Payments Operations Lead,Arcgrid5,arcgrid5.example,EU,BaaS / infra,ACC0195,D,lukas.schmidt@arcgrid5.example,+496400733552,0.708,1
+C00748,Zanele,Mokoena,VP Growth,Arcflow8,arcflow8.example,South Africa,Remittance,ACC0374,A,zanele.mokoena@arcflow8.example,+27252393552,0.814,0
+C00631,Sofie,Dubois,Head of Partnerships,Coralgrid2,coralgrid2.example,EU,Remittance,ACC0316,B,sofie.dubois@coralgrid2.example,+499958246618,0.325,1
+C00577,Wanjiru,Odhiambo,VP Growth,Swifthub9,swifthub9.example,Kenya,Cross-border payments,ACC0289,D,wanjiru.odhiambo@swifthub9.example,+254625254807,1.0,0
+C00411,Priya,Taylor,COO,Swiftflow6,swiftflow6.example,UK,Neobank,ACC0206,B,priya.taylor@swiftflow6.example,+44968715016,1.0,1
+C00118,Mwangi,Kiptoo,Chief Compliance Officer,Fluxhub,fluxhub.example,Kenya,Crypto on/off-ramp,ACC0059,D,mwangi.kiptoo@fluxhub.example,+254337423442,0.254,0
+C00821,Tunde,Okonkwo,VP Growth,Swiftstack5,swiftstack5.example,Nigeria,Crypto on/off-ramp,ACC0411,C,tunde.okonkwo@swiftstack5.example,+2347487996124,0.409,0
+C00247,Ngozi,Eze,Head of Partnerships,Kitelabs,kitelabs.example,Nigeria,Cross-border payments,ACC0124,D,ngozi.eze@kitelabs.example,+2346211246563,0.936,0
+C01106,Lerato,van der Merwe,Head of Risk & Fraud,Ledgerstack7,ledgerstack7.example,South Africa,Remittance,ACC0553,C,lerato.vandermerwe@ledgerstack7.example,+27187569301,0.494,0
+C00055,Njeri,Kariuki,MLRO,Payhub,payhub.example,Kenya,Merchant acquiring,ACC0028,D,njeri.kariuki@payhub.example,+254114178702,0.818,0
+C00241,Otieno,Kariuki,Head of Risk & Fraud,Lumenwire2,lumenwire2.example,Kenya,Merchant acquiring,ACC0121,D,otieno.kariuki@lumenwire2.example,+254025758716,1.0,1
+C00887,Emily,Garcia,Head of Compliance,Peakgrid,peakgrid.example,US,Remittance,ACC0444,C,emily.garcia@peakgrid.example,+14480197163,0.445,0
+C00879,Priya,Taylor,VP Growth,Vaultgrid6,vaultgrid6.example,UK,Cross-border payments,ACC0440,B,priya.taylor@vaultgrid6.example,+44762319010,0.23,1
+C00604,Ama,Mensah,COO,Ledgerwire4,ledgerwire4.example,Ghana,Cross-border payments,ACC0302,D,ama.mensah@ledgerwire4.example,+233048031907,0.664,0
+C00847,Thabo,van der Merwe,VP Growth,Swiftgrid4,swiftgrid4.example,South Africa,BaaS / infra,ACC0424,C,thabo.vandermerwe@swiftgrid4.example,+27982284168,0.454,0
+C00488,Harry,Brown,VP Growth,Mintio2,mintio2.example,UK,BaaS / infra,ACC0244,B,harry.brown@mintio2.example,+44734318846,0.692,1
+C00212,Achieng,Mutua,Head of Risk & Fraud,Archub,archub.example,Kenya,Remittance,ACC0106,C,achieng.mutua@archub.example,+254344981989,0.969,0
+C00021,Thabo,Botha,Payments Operations Lead,Arcpay,arcpay.example,South Africa,Neobank,ACC0011,C,thabo.botha@arcpay.example,+27484835988,0.341,1
+C00074,Isla,Smith,COO,Ledgerbase,ledgerbase.example,UK,Cross-border payments,ACC0037,C,isla.smith@ledgerbase.example,+44711385386,0.506,0
+C01149,Lukas,Dubois,VP Growth,Fluxly9,fluxly9.example,EU,BaaS / infra,ACC0575,A,lukas.dubois@fluxly9.example,+493459457620,0.808,0
+C00098,Emeka,Adeyemi,VP Growth,Peakflow2,peakflow2.example,Nigeria,Crypto on/off-ramp,ACC0049,B,emeka.adeyemi@peakflow2.example,+2345028444482,1.0,0
+C00680,Akosua,Owusu,Payments Operations Lead,Peakpay7,peakpay7.example,Ghana,Merchant acquiring,ACC0340,C,akosua.owusu@peakpay7.example,+233660481297,0.674,0
+C00052,Harry,Smith,COO,Lumenwire,lumenwire.example,UK,Cross-border payments,ACC0026,B,harry.smith@lumenwire.example,+44766028447,0.953,0
+C00562,Harry,Patel,Head of Compliance,Ledgerfi2,ledgerfi2.example,UK,Cross-border payments,ACC0281,B,harry.patel@ledgerfi2.example,+44382070304,0.445,0
+C00835,Ifeanyi,Okafor,VP Growth,Swiftbase5,swiftbase5.example,Nigeria,Merchant acquiring,ACC0418,C,ifeanyi.okafor@swiftbase5.example,+2346939666507,0.98,0
+C00397,Amelia,Smith,MLRO,Mintlabs4,mintlabs4.example,UK,Neobank,ACC0199,B,amelia.smith@mintlabs4.example,+44630764651,0.71,0
+C01097,Kemi,Okonkwo,Chief Compliance Officer,Corallabs9,corallabs9.example,Nigeria,Neobank,ACC0549,D,kemi.okonkwo@corallabs9.example,+2341299859022,0.276,0
+C00992,Njeri,Kariuki,Head of Risk & Fraud,Mintwire8,mintwire8.example,Kenya,Merchant acquiring,ACC0496,D,njeri.kariuki@mintwire8.example,+254229545913,0.428,0
+C01046,Mateo,Jansen,VP Growth,Coralstack4,coralstack4.example,EU,Cross-border payments,ACC0523,D,mateo.jansen@coralstack4.example,+491274514101,0.947,0
+C00125,Segun,Okonkwo,Head of Partnerships,Swiftio,swiftio.example,Nigeria,Remittance,ACC0063,C,segun.okonkwo@swiftio.example,+2340813209228,0.938,0
+C00069,Efua,Asante,MLRO,Bridgely,bridgely.example,Ghana,Merchant acquiring,ACC0035,D,efua.asante@bridgely.example,+233176766836,0.785,0
+C01077,Lukas,Schmidt,Head of Compliance,Payrail9,payrail9.example,EU,Merchant acquiring,ACC0539,D,lukas.schmidt@payrail9.example,+497632179999,0.575,0
+C00797,Ngozi,Adebayo,MLRO,Ledgerly8,ledgerly8.example,Nigeria,Neobank,ACC0399,B,ngozi.adebayo@ledgerly8.example,+2348766159690,0.748,0
+C00617,David,Garcia,Head of Partnerships,Vaultfi4,vaultfi4.example,US,Neobank,ACC0309,B,david.garcia@vaultfi4.example,+19724294352,1.0,0
+C01027,Jonas,Novak,MLRO,Mintbase4,mintbase4.example,EU,Merchant acquiring,ACC0514,B,jonas.novak@mintbase4.example,+497452652029,1.0,1
+C00618,James,Davis,Head of Risk & Fraud,Vaultfi4,vaultfi4.example,US,Neobank,ACC0309,B,james.davis@vaultfi4.example,+17907547802,0.457,0
+C01130,Chidi,Adeyemi,COO,Ledgerflow3,ledgerflow3.example,Nigeria,Merchant acquiring,ACC0565,C,chidi.adeyemi@ledgerflow3.example,+2346530574728,0.952,1
+C00232,Kwame,Owusu,Head of Compliance,Peakwire,peakwire.example,Ghana,BaaS / infra,ACC0116,C,kwame.owusu@peakwire.example,+233940537738,0.598,0
+C00765,Akosua,Owusu,COO,Lumenpay4,lumenpay4.example,Ghana,Cross-border payments,ACC0383,D,akosua.owusu@lumenpay4.example,+233349604290,0.739,0
+C00948,Lerato,Nkosi,VP Growth,Corallabs8,corallabs8.example,South Africa,Cross-border payments,ACC0474,C,lerato.nkosi@corallabs8.example,+27080660687,0.997,0
+C00240,Ifeanyi,Adebayo,Chief Compliance Officer,Arcbase9,arcbase9.example,Nigeria,Merchant acquiring,ACC0120,B,ifeanyi.adebayo@arcbase9.example,+2343188391143,0.855,1
+C00958,Naledi,van der Merwe,Head of Partnerships,Payfi5,payfi5.example,South Africa,BaaS / infra,ACC0479,D,naledi.vandermerwe@payfi5.example,+27651620725,0.423,0
+C00044,Diego,Rodriguez,Head of Compliance,Payio,payio.example,LatAm,Remittance,ACC0022,A,diego.rodriguez@payio.example,+528248693415,0.614,1
+C00781,Emily,Davis,VP Growth,Mintlabs5,mintlabs5.example,US,Merchant acquiring,ACC0391,D,emily.davis@mintlabs5.example,+11865090500,1.0,0
+C00425,Mateo,Schmidt,Head of Risk & Fraud,Mintfi2,mintfi2.example,EU,Merchant acquiring,ACC0213,C,mateo.schmidt@mintfi2.example,+496671971073,0.634,0
+C00110,Kofi,Owusu,MLRO,Mintfi,mintfi.example,Ghana,Merchant acquiring,ACC0055,B,kofi.owusu@mintfi.example,+233250145291,0.982,0
+C00531,Lucas,Costa,Head of Compliance,Kitely2,kitely2.example,LatAm,BaaS / infra,ACC0266,C,lucas.costa@kitely2.example,+521665596168,0.904,0
+C01236,Jonas,Dubois,Payments Operations Lead,Arcio8,arcio8.example,EU,Remittance,ACC0157,D,jonas.dubois@arcio8.example,+497571760776,0.388,0
+C00059,Harry,Smith,Head of Risk & Fraud,Swifthub,swifthub.example,UK,Merchant acquiring,ACC0030,C,harry.smith@swifthub.example,+44743696296,0.957,0
+C00975,Otieno,Kiptoo,COO,Swiftgrid6,swiftgrid6.example,Kenya,Remittance,ACC0488,D,otieno.kiptoo@swiftgrid6.example,+254472768555,0.967,0
+C00340,Kwame,Boateng,Head of Compliance,Peakflow7,peakflow7.example,Ghana,Neobank,ACC0170,B,kwame.boateng@peakflow7.example,+233422527877,0.369,0
+C00554,Lukas,Rossi,MLRO,Payio5,payio5.example,EU,BaaS / infra,ACC0277,D,lukas.rossi@payio5.example,+497492689145,1.0,0
+C00073,Isla,Patel,MLRO,Ledgerbase,ledgerbase.example,UK,Cross-border payments,ACC0037,C,isla.patel@ledgerbase.example,+44708125215,0.732,0
+C01183,Camila,Rodriguez,Chief Compliance Officer,Arcly8,arcly8.example,LatAm,Merchant acquiring,ACC0592,B,camila.rodriguez@arcly8.example,+523541706144,1.0,0
+C00838,Harry,Jones,Head of Partnerships,Bridgeio2,bridgeio2.example,UK,BaaS / infra,ACC0419,D,harry.jones@bridgeio2.example,+44271952760,0.778,0
+C00550,Akosua,Mensah,MLRO,Fluxlabs,fluxlabs.example,Ghana,Crypto on/off-ramp,ACC0275,A,akosua.mensah@fluxlabs.example,+233921955291,1.0,0
+C01226,Valentina,Costa,Head of Risk & Fraud,Mintstack9,mintstack9.example,LatAm,Merchant acquiring,ACC0212,A,valentina.costa@mintstack9.example,+520316036618,0.641,0
+C01181,Kemi,Balogun,Head of Partnerships,Ledgerwire3,ledgerwire3.example,Nigeria,Merchant acquiring,ACC0591,D,kemi.balogun@ledgerwire3.example,+2342064857575,0.825,0
+C01096,Kofi,Appiah,Payments Operations Lead,Mintgrid7,mintgrid7.example,Ghana,Neobank,ACC0548,D,kofi.appiah@mintgrid7.example,+233745806949,0.58,0
+C00316,Isla,Jones,Payments Operations Lead,Coralrail4,coralrail4.example,UK,Crypto on/off-ramp,ACC0158,C,isla.jones@coralrail4.example,+44977058843,0.567,0
+C00933,Lucas,Silva,MLRO,Minthub8,minthub8.example,LatAm,BaaS / infra,ACC0467,C,lucas.silva@minthub8.example,+529423816316,1.0,0
+C00625,Ama,Owusu,MLRO,Orbitio6,orbitio6.example,Ghana,Neobank,ACC0313,B,ama.owusu@orbitio6.example,+233784167504,0.528,0
+C00671,Sipho,Nkosi,MLRO,Ledgerbase9,ledgerbase9.example,South Africa,Neobank,ACC0336,B,sipho.nkosi@ledgerbase9.example,+27098901163,1.0,0
+C00855,Otieno,Kariuki,MLRO,Peakrail4,peakrail4.example,Kenya,Cross-border payments,ACC0428,C,otieno.kariuki@peakrail4.example,+254765558466,0.345,0
+C00405,Mariana,Costa,Head of Compliance,Peakio2,peakio2.example,LatAm,Cross-border payments,ACC0203,B,mariana.costa@peakio2.example,+524952685124,1.0,0
+C00151,Diego,Silva,Chief Compliance Officer,Mintlabs,mintlabs.example,LatAm,Neobank,ACC0076,D,diego.silva@mintlabs.example,+521242900362,1.0,0
+C00104,Emma,Müller,MLRO,Swiftflow,swiftflow.example,EU,Crypto on/off-ramp,ACC0052,A,emma.muller@swiftflow.example,+491440602298,0.978,0
+C00738,Efua,Asante,Head of Risk & Fraud,Bridgefi5,bridgefi5.example,Ghana,Merchant acquiring,ACC0369,D,efua.asante@bridgefi5.example,+233892342545,0.745,0
+C00895,Emily,Miller,VP Growth,Peaklabs7,peaklabs7.example,US,Neobank,ACC0448,C,emily.miller@peaklabs7.example,+18224251799,0.941,0
+C00687,David,Chen,Chief Compliance Officer,Peakbase4,peakbase4.example,US,Crypto on/off-ramp,ACC0344,B,david.chen@peakbase4.example,+19462689298,0.615,0
+C00190,Efua,Asante,MLRO,Coralwire,coralwire.example,Ghana,Cross-border payments,ACC0095,C,efua.asante@coralwire.example,+233724881256,0.752,0
+C00599,Emma,Jansen,Head of Risk & Fraud,Coralpay5,coralpay5.example,EU,Neobank,ACC0300,D,emma.jansen@coralpay5.example,+494068541154,0.994,0
+C00760,Otieno,Mutua,MLRO,Fluxstack4,fluxstack4.example,Kenya,Merchant acquiring,ACC0380,B,otieno.mutua@fluxstack4.example,+254573991262,0.77,1
+C00107,Yaw,Boateng,Head of Compliance,Arcpay7,arcpay7.example,Ghana,BaaS / infra,ACC0054,C,yaw.boateng@arcpay7.example,+233243148530,1.0,0
+C01164,Valentina,Gonzalez,COO,Coralhub2,coralhub2.example,LatAm,Merchant acquiring,ACC0582,B,valentina.gonzalez@coralhub2.example,+521076400498,0.671,1
+C00088,Funmi,Okafor,Chief Compliance Officer,Mintflow,mintflow.example,Nigeria,Cross-border payments,ACC0044,D,funmi.okafor@mintflow.example,+2345738870569,0.882,1
+C00673,Ngozi,Okonkwo,MLRO,Bridgelabs4,bridgelabs4.example,Nigeria,Remittance,ACC0337,D,ngozi.okonkwo@bridgelabs4.example,+2340664160620,0.536,0
+C01208,Santiago,Silva,Head of Compliance,Orbitstack5,orbitstack5.example,LatAm,Merchant acquiring,ACC0145,D,santiago.silva@orbitstack5.example,+520526505592,0.298,0
+C00062,Ama,Asante,COO,Arcwire,arcwire.example,Ghana,Remittance,ACC0031,D,ama.asante@arcwire.example,+233065868038,0.956,0
+C00378,Ifeanyi,Okonkwo,Head of Compliance,Fluxfi8,fluxfi8.example,Nigeria,Crypto on/off-ramp,ACC0189,A,ifeanyi.okonkwo@fluxfi8.example,+2344467571894,0.648,0
+C01154,David,Davis,COO,Vaultlabs6,vaultlabs6.example,US,Crypto on/off-ramp,ACC0577,D,david.davis@vaultlabs6.example,+18102197199,0.961,0
+C01103,Lucas,Gonzalez,Head of Partnerships,Lumenbase4,lumenbase4.example,LatAm,Merchant acquiring,ACC0552,D,lucas.gonzalez@lumenbase4.example,+529454451104,0.441,0
+C00042,Zanele,Nkosi,Chief Compliance Officer,Paywire,paywire.example,South Africa,Cross-border payments,ACC0021,C,zanele.nkosi@paywire.example,+27992763660,0.862,0
+C00828,Naledi,Dlamini,Chief Compliance Officer,Archub9,archub9.example,South Africa,Remittance,ACC0414,C,naledi.dlamini@archub9.example,+27411277227,0.249,0
+C00427,Camila,Costa,Head of Risk & Fraud,Fluxio4,fluxio4.example,LatAm,BaaS / infra,ACC0214,D,camila.costa@fluxio4.example,+527175236727,0.681,0
+C00246,Kofi,Appiah,Head of Partnerships,Bridgepay,bridgepay.example,Ghana,Merchant acquiring,ACC0123,C,kofi.appiah@bridgepay.example,+233243160876,0.523,0
+C00113,Naledi,Botha,MLRO,Lumenrail5,lumenrail5.example,South Africa,Remittance,ACC0057,C,naledi.botha@lumenrail5.example,+27702502405,0.721,1
+C00086,Kofi,Appiah,MLRO,Paystack,paystack.example,Ghana,BaaS / infra,ACC0043,D,kofi.appiah@paystack.example,+233657382981,0.797,0
+C00620,Kwame,Appiah,Head of Partnerships,Swifthub2,swifthub2.example,Ghana,BaaS / infra,ACC0310,D,kwame.appiah@swifthub2.example,+233438659713,0.858,0
+C00505,George,Jones,VP Growth,Bridgerail6,bridgerail6.example,UK,Remittance,ACC0253,C,george.jones@bridgerail6.example,+44206601193,0.567,0
+C00858,Clara,Müller,Head of Partnerships,Kiterail9,kiterail9.example,EU,Crypto on/off-ramp,ACC0429,D,clara.muller@kiterail9.example,+493738097185,1.0,0
+C01216,Efua,Owusu,Head of Partnerships,Ledgerwire4,ledgerwire4.example,Ghana,Cross-border payments,ACC0302,D,efua.owusu@ledgerwire4.example,+233755338521,0.714,0
+C00036,Priya,Brown,Payments Operations Lead,Payfi,payfi.example,UK,Remittance,ACC0018,A,priya.brown@payfi.example,+44921963784,1.0,0
+C00583,Naledi,Dlamini,Head of Compliance,Arcgrid3,arcgrid3.example,South Africa,Neobank,ACC0292,D,naledi.dlamini@arcgrid3.example,+27604663945,0.375,0
+C01104,Mariana,Silva,Chief Compliance Officer,Lumenbase4,lumenbase4.example,LatAm,Merchant acquiring,ACC0552,D,mariana.silva@lumenbase4.example,+523663642949,1.0,0
+C00471,Kwame,Appiah,Chief Compliance Officer,Arclabs3,arclabs3.example,Ghana,BaaS / infra,ACC0236,D,kwame.appiah@arclabs3.example,+233278799177,0.304,0
+C00128,Zainab,Adeyemi,VP Growth,Ledgerwire,ledgerwire.example,Nigeria,BaaS / infra,ACC0064,A,zainab.adeyemi@ledgerwire.example,+2343795154038,0.935,0
+C00916,Naledi,Dlamini,MLRO,Novagrid6,novagrid6.example,South Africa,Neobank,ACC0458,D,naledi.dlamini@novagrid6.example,+27867644814,0.884,0
+C00981,Santiago,Silva,COO,Mintio8,mintio8.example,LatAm,Neobank,ACC0491,C,santiago.silva@mintio8.example,+525152213532,0.464,0
+C01112,Kemi,Bello,Payments Operations Lead,Fluxwire4,fluxwire4.example,Nigeria,Crypto on/off-ramp,ACC0556,B,kemi.bello@fluxwire4.example,+2343571553413,0.646,1
+C00419,Segun,Balogun,Payments Operations Lead,Vaultfi9,vaultfi9.example,Nigeria,Cross-border payments,ACC0210,B,segun.balogun@vaultfi9.example,+2346630038749,0.764,0
+C00695,Naledi,van der Merwe,VP Growth,Bridgewire4,bridgewire4.example,South Africa,BaaS / infra,ACC0348,D,naledi.vandermerwe@bridgewire4.example,+27722296754,0.727,0
+C00472,Yaw,Owusu,Chief Compliance Officer,Arclabs3,arclabs3.example,Ghana,BaaS / infra,ACC0236,D,yaw.owusu@arclabs3.example,+233953372172,0.748,0
+C00168,Emma,Rossi,VP Growth,Paygrid4,paygrid4.example,EU,Cross-border payments,ACC0084,D,emma.rossi@paygrid4.example,+496775351239,0.628,0
+C00675,Lucas,Silva,Head of Compliance,Coralgrid6,coralgrid6.example,LatAm,Remittance,ACC0338,B,lucas.silva@coralgrid6.example,+525245946148,0.392,0
+C00881,Sofie,Müller,MLRO,Bridgely7,bridgely7.example,EU,Neobank,ACC0441,C,sofie.muller@bridgely7.example,+492605817496,0.962,0
+C00967,Otieno,Odhiambo,Head of Partnerships,Fluxpay7,fluxpay7.example,Kenya,Remittance,ACC0484,D,otieno.odhiambo@fluxpay7.example,+254080336210,0.454,0
+C00081,Wanjiru,Odhiambo,COO,Payly,payly.example,Kenya,BaaS / infra,ACC0041,D,wanjiru.odhiambo@payly.example,+254638937528,0.564,0
+C01140,Kwame,Boateng,Payments Operations Lead,Fluxgrid,fluxgrid.example,Ghana,Cross-border payments,ACC0570,C,kwame.boateng@fluxgrid.example,+233004964725,0.991,0
+C00360,Emeka,Okonkwo,Payments Operations Lead,Paylabs,paylabs.example,Nigeria,Remittance,ACC0180,D,emeka.okonkwo@paylabs.example,+2341516683055,0.993,0
+C00806,Thabo,van der Merwe,MLRO,Lumenio4,lumenio4.example,South Africa,BaaS / infra,ACC0403,C,thabo.vandermerwe@lumenio4.example,+27513341608,1.0,0
+C00199,Oliver,Smith,Head of Partnerships,Lumenwire8,lumenwire8.example,UK,Neobank,ACC0100,B,oliver.smith@lumenwire8.example,+44505939843,0.721,0
+C00732,Achieng,Mutua,MLRO,Kitely8,kitely8.example,Kenya,Neobank,ACC0366,B,achieng.mutua@kitely8.example,+254390689425,0.882,0
+C00644,Funmi,Nwosu,Head of Risk & Fraud,Peakwire9,peakwire9.example,Nigeria,Remittance,ACC0322,C,funmi.nwosu@peakwire9.example,+2344552551406,0.787,0
+C00235,Sofie,Schmidt,COO,Coralgrid,coralgrid.example,EU,BaaS / infra,ACC0118,B,sofie.schmidt@coralgrid.example,+494076416565,0.525,0
+C00733,Naledi,van der Merwe,MLRO,Ledgerly2,ledgerly2.example,South Africa,Merchant acquiring,ACC0367,A,naledi.vandermerwe@ledgerly2.example,+27845240660,1.0,0
+C01091,Clara,Dubois,Head of Partnerships,Mintbase3,mintbase3.example,EU,Neobank,ACC0546,B,clara.dubois@mintbase3.example,+491237755699,0.838,0
+C00389,Jonas,Müller,COO,Arcgrid5,arcgrid5.example,EU,BaaS / infra,ACC0195,D,jonas.muller@arcgrid5.example,+495357634597,0.641,1
+C00693,Yaw,Appiah,VP Growth,Bridgebase3,bridgebase3.example,Ghana,Remittance,ACC0347,B,yaw.appiah@bridgebase3.example,+233545105446,0.9,0
+C00700,Mariana,Gonzalez,Chief Compliance Officer,Mintpay2,mintpay2.example,LatAm,Neobank,ACC0350,C,mariana.gonzalez@mintpay2.example,+526650424069,0.735,0
+C00258,Kamau,Kariuki,Payments Operations Lead,Kiteflow3,kiteflow3.example,Kenya,Cross-border payments,ACC0129,A,kamau.kariuki@kiteflow3.example,+254500346721,0.606,0
+C00007,Jonas,Rossi,Head of Risk & Fraud,Novaio,novaio.example,EU,Merchant acquiring,ACC0004,C,jonas.rossi@novaio.example,+490619848151,0.434,0
+C00016,Clara,Schmidt,MLRO,Novaflow,novaflow.example,EU,Crypto on/off-ramp,ACC0008,B,clara.schmidt@novaflow.example,+495121671706,0.963,0
+C01169,Yaw,Owusu,Payments Operations Lead,Swiftgrid5,swiftgrid5.example,Ghana,BaaS / infra,ACC0585,A,yaw.owusu@swiftgrid5.example,+233674873281,0.622,0
+C00466,Kofi,Owusu,Head of Compliance,Lumenio9,lumenio9.example,Ghana,Crypto on/off-ramp,ACC0233,D,kofi.owusu@lumenio9.example,+233438698986,0.798,0
+C00409,Thabo,Nkosi,COO,Lumenlabs9,lumenlabs9.example,South Africa,Cross-border payments,ACC0205,C,thabo.nkosi@lumenlabs9.example,+27374889797,0.653,0
+C00424,Santiago,Silva,Head of Compliance,Mintstack9,mintstack9.example,LatAm,Merchant acquiring,ACC0212,A,santiago.silva@mintstack9.example,+522679843932,0.642,0
+C00041,Thabo,Botha,VP Growth,Paywire,paywire.example,South Africa,Cross-border payments,ACC0021,C,thabo.botha@paywire.example,+27441836713,1.0,0
+C00262,Funmi,Adebayo,Payments Operations Lead,Bridgely8,bridgely8.example,Nigeria,Neobank,ACC0131,C,funmi.adebayo@bridgely8.example,+2344775049798,0.402,1
+C00198,David,Garcia,Head of Compliance,Vaultbase,vaultbase.example,US,BaaS / infra,ACC0099,A,david.garcia@vaultbase.example,+19376085509,0.844,0
+C00816,David,Chen,MLRO,Ledgerflow6,ledgerflow6.example,US,Neobank,ACC0408,D,david.chen@ledgerflow6.example,+13375863710,0.802,0
+C01041,Aisha,Davis,Chief Compliance Officer,Paypay9,paypay9.example,US,Cross-border payments,ACC0521,D,aisha.davis@paypay9.example,+12137659931,0.718,0
+C00366,Camila,Hernandez,Head of Compliance,Ledgerbase3,ledgerbase3.example,LatAm,BaaS / infra,ACC0183,C,camila.hernandez@ledgerbase3.example,+529331431582,0.964,0
+C00303,Amaka,Adebayo,MLRO,Bridgewire,bridgewire.example,Nigeria,Neobank,ACC0152,C,amaka.adebayo@bridgewire.example,+2340571381010,1.0,0
+C00047,Achieng,Wambui,VP Growth,Orbitgrid,orbitgrid.example,Kenya,Crypto on/off-ramp,ACC0024,D,achieng.wambui@orbitgrid.example,+254200790413,1.0,1
+C00968,Mwangi,Odhiambo,Payments Operations Lead,Fluxpay7,fluxpay7.example,Kenya,Remittance,ACC0484,D,mwangi.odhiambo@fluxpay7.example,+254326742487,1.0,0
+C00370,Zanele,Nkosi,Payments Operations Lead,Peakpay,peakpay.example,South Africa,Remittance,ACC0185,C,zanele.nkosi@peakpay.example,+27572025071,0.831,1
+C01215,Amelia,Jones,Head of Compliance,Coralrail5,coralrail5.example,UK,Merchant acquiring,ACC0284,A,amelia.jones@coralrail5.example,+44122474816,0.967,0
+C00245,Kwame,Appiah,Chief Compliance Officer,Bridgepay,bridgepay.example,Ghana,Merchant acquiring,ACC0123,C,kwame.appiah@bridgepay.example,+233705733829,0.794,0
+C00186,Wanjiru,Kariuki,Head of Compliance,Fluxhub8,fluxhub8.example,Kenya,Cross-border payments,ACC0093,D,wanjiru.kariuki@fluxhub8.example,+254790050788,0.613,0
+C00454,Efua,Asante,Payments Operations Lead,Ledgergrid,ledgergrid.example,Ghana,Neobank,ACC0227,D,efua.asante@ledgergrid.example,+233268713201,0.496,0
+C00219,Mwangi,Mutua,Payments Operations Lead,Kitefi7,kitefi7.example,Kenya,Remittance,ACC0110,C,mwangi.mutua@kitefi7.example,+254303516284,0.714,0
+C01156,Diego,Hernandez,Head of Partnerships,Kitegrid8,kitegrid8.example,LatAm,Crypto on/off-ramp,ACC0578,C,diego.hernandez@kitegrid8.example,+528077961117,0.831,1
+C00269,Emily,Chen,MLRO,Vaultgrid8,vaultgrid8.example,US,Merchant acquiring,ACC0135,B,emily.chen@vaultgrid8.example,+16664906111,0.724,0
+C00204,Kemi,Balogun,Head of Partnerships,Fluxio,fluxio.example,Nigeria,Crypto on/off-ramp,ACC0102,D,kemi.balogun@fluxio.example,+2348844451653,0.937,0
+C00902,David,Davis,COO,Orbithub,orbithub.example,US,Remittance,ACC0451,A,david.davis@orbithub.example,+17817368271,0.674,1
+C00280,Amaka,Adeyemi,Head of Compliance,Corallabs3,corallabs3.example,Nigeria,Merchant acquiring,ACC0140,C,amaka.adeyemi@corallabs3.example,+2344290748442,1.0,0
+C00112,Emily,Davis,Head of Compliance,Bridgeflow,bridgeflow.example,US,Crypto on/off-ramp,ACC0056,C,emily.davis@bridgeflow.example,+17968042026,1.0,0
+C00877,Emeka,Adeyemi,MLRO,Fluxly3,fluxly3.example,Nigeria,Merchant acquiring,ACC0439,D,emeka.adeyemi@fluxly3.example,+2346823912327,0.784,1
+C01153,David,Davis,VP Growth,Vaultlabs6,vaultlabs6.example,US,Crypto on/off-ramp,ACC0577,D,david.davis@vaultlabs6.example,+13250818713,1.0,0
+C01231,James,Miller,MLRO,Paywire3,paywire3.example,US,Cross-border payments,ACC0561,D,james.miller@paywire3.example,+17578733433,0.834,0
+C00228,Emeka,Adebayo,COO,Kitepay,kitepay.example,Nigeria,Remittance,ACC0114,D,emeka.adebayo@kitepay.example,+2342398554667,0.896,0
+C00876,Jonas,Rossi,Head of Partnerships,Orbitgrid8,orbitgrid8.example,EU,BaaS / infra,ACC0438,D,jonas.rossi@orbitgrid8.example,+493290843842,1.0,1
+C01092,Lukas,Schmidt,Head of Risk & Fraud,Mintbase3,mintbase3.example,EU,Neobank,ACC0546,B,lukas.schmidt@mintbase3.example,+498819724450,0.812,0
+C00793,Lucas,Costa,Chief Compliance Officer,Coralstack3,coralstack3.example,LatAm,Crypto on/off-ramp,ACC0397,C,lucas.costa@coralstack3.example,+524143864885,0.903,0
+C01119,Emma,Jansen,VP Growth,Kitebase9,kitebase9.example,EU,Merchant acquiring,ACC0560,B,emma.jansen@kitebase9.example,+497132876337,0.659,0
+C00834,Camila,Silva,Head of Compliance,Mintflow4,mintflow4.example,LatAm,Crypto on/off-ramp,ACC0417,C,camila.silva@mintflow4.example,+528941095141,0.523,0
+C00530,Naledi,van der Merwe,MLRO,Peakio5,peakio5.example,South Africa,Remittance,ACC0265,D,naledi.vandermerwe@peakio5.example,+27798167304,1.0,0
+C01118,Jonas,Müller,MLRO,Swiftrail5,swiftrail5.example,EU,Cross-border payments,ACC0559,D,jonas.muller@swiftrail5.example,+497432888778,0.731,0
+C00035,Isla,Smith,COO,Payfi,payfi.example,UK,Remittance,ACC0018,A,isla.smith@payfi.example,+44021855708,0.515,0
+C00298,Aisha,Williams,VP Growth,Novastack7,novastack7.example,US,Cross-border payments,ACC0149,C,aisha.williams@novastack7.example,+15981352869,0.929,0
+C00646,Akosua,Asante,Head of Compliance,Ledgerbase4,ledgerbase4.example,Ghana,Crypto on/off-ramp,ACC0323,B,akosua.asante@ledgerbase4.example,+233643285164,1.0,0
+C00111,James,Johnson,Head of Risk & Fraud,Bridgeflow,bridgeflow.example,US,Crypto on/off-ramp,ACC0056,C,james.johnson@bridgeflow.example,+18225914797,0.677,0
+C00800,Emily,Williams,VP Growth,Lumenlabs5,lumenlabs5.example,US,Crypto on/off-ramp,ACC0400,D,emily.williams@lumenlabs5.example,+11848455823,1.0,0
+C00814,Otieno,Wambui,Payments Operations Lead,Swiftrail9,swiftrail9.example,Kenya,Crypto on/off-ramp,ACC0407,C,otieno.wambui@swiftrail9.example,+254398091261,0.934,0
+C01223,Isla,Patel,Payments Operations Lead,Vaultio,vaultio.example,UK,Crypto on/off-ramp,ACC0221,C,isla.patel@vaultio.example,+44023442055,0.69,0
+C00908,Achieng,Odhiambo,COO,Arclabs4,arclabs4.example,Kenya,Remittance,ACC0454,D,achieng.odhiambo@arclabs4.example,+254524987918,1.0,0
+C00767,Camila,Costa,Payments Operations Lead,Mintgrid5,mintgrid5.example,LatAm,Cross-border payments,ACC0384,C,camila.costa@mintgrid5.example,+527681533715,0.736,0
+C00160,Wanjiru,Kiptoo,Payments Operations Lead,Bridgehub,bridgehub.example,Kenya,Remittance,ACC0080,B,wanjiru.kiptoo@bridgehub.example,+254128521951,0.783,0
+C00165,Ama,Owusu,Chief Compliance Officer,Orbitstack,orbitstack.example,Ghana,Crypto on/off-ramp,ACC0083,D,ama.owusu@orbitstack.example,+233729040526,0.358,0
+C01089,Kofi,Appiah,COO,Arcio5,arcio5.example,Ghana,Cross-border payments,ACC0545,D,kofi.appiah@arcio5.example,+233023978841,0.75,0
+C00498,Akosua,Boateng,VP Growth,Paybase4,paybase4.example,Ghana,Merchant acquiring,ACC0249,D,akosua.boateng@paybase4.example,+233549918101,0.801,0
+C00851,Aisha,Chen,Head of Compliance,Coralflow6,coralflow6.example,US,Cross-border payments,ACC0426,D,aisha.chen@coralflow6.example,+11819602109,1.0,0
+C00537,Segun,Adebayo,MLRO,Swiftstack,swiftstack.example,Nigeria,Merchant acquiring,ACC0269,B,segun.adebayo@swiftstack.example,+2347031676413,0.463,1
+C00819,Achieng,Kariuki,VP Growth,Novagrid,novagrid.example,Kenya,Remittance,ACC0410,C,achieng.kariuki@novagrid.example,+254522168302,0.702,0
+C00634,Zanele,Botha,VP Growth,Coralbase9,coralbase9.example,South Africa,Remittance,ACC0317,C,zanele.botha@coralbase9.example,+27599245834,0.989,0
+C00730,Emma,Dubois,Head of Risk & Fraud,Paybase5,paybase5.example,EU,Remittance,ACC0365,B,emma.dubois@paybase5.example,+495249476363,0.958,0
+C00064,Ngozi,Adeyemi,Chief Compliance Officer,Swifthub6,swifthub6.example,Nigeria,Neobank,ACC0032,A,ngozi.adeyemi@swifthub6.example,+2340843764817,0.889,0
+C01020,Jonas,Jansen,Payments Operations Lead,Fluxhub9,fluxhub9.example,EU,BaaS / infra,ACC0510,B,jonas.jansen@fluxhub9.example,+497407532326,0.617,0
+C01061,Naledi,Nkosi,Head of Compliance,Novapay8,novapay8.example,South Africa,Cross-border payments,ACC0531,A,naledi.nkosi@novapay8.example,+27003467244,1.0,0
+C00167,Emma,Novak,Head of Risk & Fraud,Paygrid4,paygrid4.example,EU,Cross-border payments,ACC0084,D,emma.novak@paygrid4.example,+493288529435,1.0,0
+C00669,Emily,Miller,Head of Partnerships,Swifthub7,swifthub7.example,US,Merchant acquiring,ACC0335,D,emily.miller@swifthub7.example,+16019405688,0.854,0
+C00740,Valentina,Hernandez,Chief Compliance Officer,Fluxflow8,fluxflow8.example,LatAm,Neobank,ACC0370,D,valentina.hernandez@fluxflow8.example,+525716207684,0.745,0
+C00456,Wanjiru,Kariuki,Head of Compliance,Orbitrail,orbitrail.example,Kenya,Neobank,ACC0228,A,wanjiru.kariuki@orbitrail.example,+254699847683,0.583,0
+C00301,Akosua,Owusu,Chief Compliance Officer,Payrail,payrail.example,Ghana,Neobank,ACC0151,D,akosua.owusu@payrail.example,+233243590050,0.546,0
+C01151,Efua,Asante,VP Growth,Ledgerrail8,ledgerrail8.example,Ghana,Merchant acquiring,ACC0576,B,efua.asante@ledgerrail8.example,+233463285841,0.856,0
+C00166,Ama,Mensah,Payments Operations Lead,Orbitstack,orbitstack.example,Ghana,Crypto on/off-ramp,ACC0083,D,ama.mensah@orbitstack.example,+233774463162,1.0,0
+C00630,Lukas,Jansen,COO,Orbitrail2,orbitrail2.example,EU,Cross-border payments,ACC0315,C,lukas.jansen@orbitrail2.example,+493456006238,0.518,0
+C00853,Mariana,Silva,Head of Partnerships,Lumenfi6,lumenfi6.example,LatAm,Neobank,ACC0427,B,mariana.silva@lumenfi6.example,+529323404637,0.486,1
+C00668,Jonas,Jansen,COO,Paypay3,paypay3.example,EU,Merchant acquiring,ACC0334,B,jonas.jansen@paypay3.example,+496828970813,0.96,0
+C00023,Sofie,Schmidt,Payments Operations Lead,Arclabs,arclabs.example,EU,Merchant acquiring,ACC0012,D,sofie.schmidt@arclabs.example,+493988818425,0.741,0
+C00682,Oliver,Jones,MLRO,Lumenly,lumenly.example,UK,Remittance,ACC0341,C,oliver.jones@lumenly.example,+44180824717,0.943,0
+C00927,Santiago,Gonzalez,Head of Compliance,Coralgrid3,coralgrid3.example,LatAm,Merchant acquiring,ACC0464,D,santiago.gonzalez@coralgrid3.example,+525399027018,1.0,0
+C01050,Isla,Khan,COO,Payio8,payio8.example,UK,Neobank,ACC0525,D,isla.khan@payio8.example,+44303957741,0.751,0
+C00236,Mateo,Novak,Payments Operations Lead,Coralgrid,coralgrid.example,EU,BaaS / infra,ACC0118,B,mateo.novak@coralgrid.example,+497946035986,0.838,0
+C00372,Amelia,Taylor,COO,Orbitflow4,orbitflow4.example,UK,BaaS / infra,ACC0186,D,amelia.taylor@orbitflow4.example,+44110835256,0.969,0
+C00354,Valentina,Hernandez,Head of Risk & Fraud,Swiftbase,swiftbase.example,LatAm,Cross-border payments,ACC0177,B,valentina.hernandez@swiftbase.example,+522395348300,0.83,0
+C01176,Akosua,Owusu,VP Growth,Vaultio7,vaultio7.example,Ghana,Merchant acquiring,ACC0588,B,akosua.owusu@vaultio7.example,+233241827774,0.479,0
+C00723,Michael,Miller,MLRO,Peakwire2,peakwire2.example,US,Cross-border payments,ACC0362,D,michael.miller@peakwire2.example,+16194009334,0.436,1
+C00121,Priya,Patel,Head of Partnerships,Swiftly,swiftly.example,UK,Merchant acquiring,ACC0061,B,priya.patel@swiftly.example,+44574204155,1.0,1
+C01070,Priya,Smith,Chief Compliance Officer,Arcfi7,arcfi7.example,UK,BaaS / infra,ACC0535,C,priya.smith@arcfi7.example,+44847320290,0.332,1
+C00998,Yaw,Asante,Head of Risk & Fraud,Bridgestack4,bridgestack4.example,Ghana,Cross-border payments,ACC0499,A,yaw.asante@bridgestack4.example,+233495717582,1.0,0
+C00978,Amelia,Patel,Payments Operations Lead,Coralflow8,coralflow8.example,UK,BaaS / infra,ACC0489,C,amelia.patel@coralflow8.example,+44435260412,0.507,0
+C00840,Kofi,Boateng,VP Growth,Orbitrail8,orbitrail8.example,Ghana,Merchant acquiring,ACC0420,D,kofi.boateng@orbitrail8.example,+233867608150,0.641,1
+C00415,Otieno,Kariuki,Chief Compliance Officer,Mintrail9,mintrail9.example,Kenya,BaaS / infra,ACC0208,A,otieno.kariuki@mintrail9.example,+254605471416,0.833,0
+C00637,Ifeanyi,Adeyemi,COO,Lumenrail3,lumenrail3.example,Nigeria,Cross-border payments,ACC0319,C,ifeanyi.adeyemi@lumenrail3.example,+2346297026979,0.668,0
+C00960,Kamau,Wambui,Payments Operations Lead,Bridgestack9,bridgestack9.example,Kenya,Neobank,ACC0480,D,kamau.wambui@bridgestack9.example,+254291326229,1.0,0
+C00538,Ngozi,Nwosu,Head of Risk & Fraud,Swiftstack,swiftstack.example,Nigeria,Merchant acquiring,ACC0269,B,ngozi.nwosu@swiftstack.example,+2342413419245,0.634,1
+C00909,Kemi,Bello,Head of Partnerships,Mintrail8,mintrail8.example,Nigeria,Crypto on/off-ramp,ACC0455,D,kemi.bello@mintrail8.example,+2341655500825,0.743,0
+C00476,Valentina,Hernandez,Payments Operations Lead,Orbitly4,orbitly4.example,LatAm,Remittance,ACC0238,C,valentina.hernandez@orbitly4.example,+526356990268,0.486,0
+C00046,Njeri,Kariuki,Head of Risk & Fraud,Mintgrid,mintgrid.example,Kenya,BaaS / infra,ACC0023,C,njeri.kariuki@mintgrid.example,+254576234876,0.627,0
+C00963,Oliver,Smith,Head of Partnerships,Swiftlabs,swiftlabs.example,UK,Crypto on/off-ramp,ACC0482,C,oliver.smith@swiftlabs.example,+44981541425,0.61,0
+C01200,Michael,Davis,MLRO,Swiftly5,swiftly5.example,US,Crypto on/off-ramp,ACC0600,C,michael.davis@swiftly5.example,+14972673537,0.554,0
+C00210,Valentina,Gonzalez,MLRO,Swiftfi4,swiftfi4.example,LatAm,Neobank,ACC0105,B,valentina.gonzalez@swiftfi4.example,+527830327159,0.534,0
+C01232,Akosua,Asante,MLRO,Bridgeflow2,bridgeflow2.example,Ghana,Cross-border payments,ACC0433,B,akosua.asante@bridgeflow2.example,+233077262034,0.334,0
+C01021,Aisha,Johnson,Payments Operations Lead,Fluxpay4,fluxpay4.example,US,Merchant acquiring,ACC0511,C,aisha.johnson@fluxpay4.example,+15356482809,0.442,0
+C00345,Efua,Mensah,Head of Compliance,Orbitio2,orbitio2.example,Ghana,Remittance,ACC0173,B,efua.mensah@orbitio2.example,+233595599942,1.0,0
+C00348,Mwangi,Kariuki,MLRO,Novalabs2,novalabs2.example,Kenya,BaaS / infra,ACC0174,C,mwangi.kariuki@novalabs2.example,+254625904142,1.0,0
+C00690,Segun,Adeyemi,COO,Kitefi4,kitefi4.example,Nigeria,BaaS / infra,ACC0345,B,segun.adeyemi@kitefi4.example,+2343870496182,0.779,0
+C00319,Diego,Gonzalez,Head of Risk & Fraud,Kitepay4,kitepay4.example,LatAm,Crypto on/off-ramp,ACC0160,D,diego.gonzalez@kitepay4.example,+527950826661,0.994,0
+C00380,Kamau,Kariuki,MLRO,Orbitpay5,orbitpay5.example,Kenya,Neobank,ACC0190,D,kamau.kariuki@orbitpay5.example,+254734250848,0.836,0
+C01206,Oliver,Brown,VP Growth,Ledgerhub8,ledgerhub8.example,UK,Neobank,ACC0290,D,oliver.brown@ledgerhub8.example,+44050108549,0.286,0
+C00865,Kwame,Owusu,VP Growth,Bridgeflow2,bridgeflow2.example,Ghana,Cross-border payments,ACC0433,B,kwame.owusu@bridgeflow2.example,+233785295903,0.569,0
+C01182,Zainab,Okonkwo,VP Growth,Ledgerwire3,ledgerwire3.example,Nigeria,Merchant acquiring,ACC0591,D,zainab.okonkwo@ledgerwire3.example,+2347133700543,0.827,0
+C00545,Isla,Taylor,Head of Partnerships,Bridgestack,bridgestack.example,UK,BaaS / infra,ACC0273,C,isla.taylor@bridgestack.example,+44725726878,0.786,0
+C00878,Ngozi,Adeyemi,COO,Fluxly3,fluxly3.example,Nigeria,Merchant acquiring,ACC0439,D,ngozi.adeyemi@fluxly3.example,+2345091293265,0.904,1
+C00623,Emily,Johnson,Payments Operations Lead,Arcfi,arcfi.example,US,Merchant acquiring,ACC0312,C,emily.johnson@arcfi.example,+12176572509,1.0,0
+C01190,Yaw,Boateng,Head of Partnerships,Arcio9,arcio9.example,Ghana,Cross-border payments,ACC0595,C,yaw.boateng@arcio9.example,+233163860219,0.538,0
+C00337,Aisha,Williams,MLRO,Ledgerly7,ledgerly7.example,US,Neobank,ACC0169,C,aisha.williams@ledgerly7.example,+15216293608,0.727,0
+C00894,Mwangi,Mutua,Head of Compliance,Arcstack5,arcstack5.example,Kenya,Merchant acquiring,ACC0447,D,mwangi.mutua@arcstack5.example,+254324812874,0.652,0
+C01088,Ifeanyi,Nwosu,Head of Partnerships,Arcfi3,arcfi3.example,Nigeria,BaaS / infra,ACC0544,C,ifeanyi.nwosu@arcfi3.example,+2341489023010,0.728,0
+C01194,Lucas,Gonzalez,COO,Fluxly4,fluxly4.example,LatAm,Neobank,ACC0597,D,lucas.gonzalez@fluxly4.example,+526614322103,0.597,1
+C00804,Segun,Okafor,Head of Compliance,Bridgerail8,bridgerail8.example,Nigeria,Neobank,ACC0402,D,segun.okafor@bridgerail8.example,+2345174276292,0.899,0
+C00773,Camila,Silva,Head of Partnerships,Kitepay8,kitepay8.example,LatAm,Neobank,ACC0387,C,camila.silva@kitepay8.example,+526509924315,0.725,1
+C00224,Yaw,Owusu,Head of Partnerships,Orbitly2,orbitly2.example,Ghana,Remittance,ACC0112,B,yaw.owusu@orbitly2.example,+233798584180,0.725,0
+C01078,Jonas,Schmidt,VP Growth,Payrail9,payrail9.example,EU,Merchant acquiring,ACC0539,D,jonas.schmidt@payrail9.example,+499519495213,1.0,0
+C01071,Zainab,Okafor,Head of Risk & Fraud,Fluxfi6,fluxfi6.example,Nigeria,Cross-border payments,ACC0536,C,zainab.okafor@fluxfi6.example,+2349174280061,0.608,0
+C00549,Efua,Appiah,COO,Fluxlabs,fluxlabs.example,Ghana,Crypto on/off-ramp,ACC0275,A,efua.appiah@fluxlabs.example,+233726578721,0.672,0
+C00936,Wanjiru,Wambui,Head of Partnerships,Orbitfi8,orbitfi8.example,Kenya,Cross-border payments,ACC0468,D,wanjiru.wambui@orbitfi8.example,+254218508885,1.0,0
+C01065,Emma,Jansen,Head of Risk & Fraud,Lumenio7,lumenio7.example,EU,BaaS / infra,ACC0533,D,emma.jansen@lumenio7.example,+495756803496,0.528,0
+C00060,Isla,Patel,MLRO,Swifthub,swifthub.example,UK,Merchant acquiring,ACC0030,C,isla.patel@swifthub.example,+44847612504,0.679,0
+C00946,Sofia,Miller,Payments Operations Lead,Peakly9,peakly9.example,US,Cross-border payments,ACC0473,A,sofia.miller@peakly9.example,+17992809099,0.979,0
+C00548,Priya,Patel,COO,Vaultrail6,vaultrail6.example,UK,Neobank,ACC0274,D,priya.patel@vaultrail6.example,+44306132647,0.413,0
+C00478,Jonas,Dubois,COO,Peakfi,peakfi.example,EU,Neobank,ACC0239,D,jonas.dubois@peakfi.example,+491871535701,0.944,0
+C01039,Jonas,Rossi,Head of Compliance,Swiftlabs4,swiftlabs4.example,EU,Crypto on/off-ramp,ACC0520,C,jonas.rossi@swiftlabs4.example,+496673391858,0.708,0
+C00208,Kwame,Owusu,COO,Orbitly3,orbitly3.example,Ghana,Neobank,ACC0104,B,kwame.owusu@orbitly3.example,+233147139640,0.942,0
+C00688,Emily,Johnson,Chief Compliance Officer,Peakbase4,peakbase4.example,US,Crypto on/off-ramp,ACC0344,B,emily.johnson@peakbase4.example,+19631525719,0.81,0
+C00883,Diego,Rodriguez,Head of Risk & Fraud,Orbitbase2,orbitbase2.example,LatAm,Crypto on/off-ramp,ACC0442,B,diego.rodriguez@orbitbase2.example,+529023004571,1.0,0
+C00502,Emeka,Adeyemi,VP Growth,Orbitflow6,orbitflow6.example,Nigeria,Neobank,ACC0251,D,emeka.adeyemi@orbitflow6.example,+2349902131278,0.896,1
+C00358,Efua,Owusu,Head of Partnerships,Payhub2,payhub2.example,Ghana,Neobank,ACC0179,B,efua.owusu@payhub2.example,+233169253778,0.852,0
+C00414,Lukas,Rossi,COO,Peaklabs5,peaklabs5.example,EU,Neobank,ACC0207,B,lukas.rossi@peaklabs5.example,+495800398754,0.937,0
+C00756,Zanele,Nkosi,MLRO,Vaultlabs,vaultlabs.example,South Africa,Crypto on/off-ramp,ACC0378,D,zanele.nkosi@vaultlabs.example,+27019639709,0.432,0
+C00685,Lerato,Nkosi,COO,Peakpay5,peakpay5.example,South Africa,Remittance,ACC0343,C,lerato.nkosi@peakpay5.example,+27042148908,1.0,0
+C00120,Priya,Khan,Head of Compliance,Swiftflow4,swiftflow4.example,UK,BaaS / infra,ACC0060,D,priya.khan@swiftflow4.example,+44666094773,0.554,0
+C00006,Kofi,Asante,Head of Partnerships,Paygrid,paygrid.example,Ghana,Crypto on/off-ramp,ACC0003,C,kofi.asante@paygrid.example,+233395682992,1.0,0
+C01100,Aisha,Miller,COO,Vaultgrid4,vaultgrid4.example,US,Cross-border payments,ACC0550,D,aisha.miller@vaultgrid4.example,+15164125870,0.296,0
+C00361,David,Garcia,MLRO,Bridgerail3,bridgerail3.example,US,Crypto on/off-ramp,ACC0181,D,david.garcia@bridgerail3.example,+11060016844,0.951,0
+C00993,Lucas,Gonzalez,Payments Operations Lead,Lumengrid3,lumengrid3.example,LatAm,Remittance,ACC0497,D,lucas.gonzalez@lumengrid3.example,+521815322023,0.968,1
+C00276,Thabo,van der Merwe,Payments Operations Lead,Vaultly2,vaultly2.example,South Africa,Cross-border payments,ACC0138,C,thabo.vandermerwe@vaultly2.example,+27252661404,1.0,0
+C00509,Kwame,Boateng,COO,Orbitbase7,orbitbase7.example,Ghana,Cross-border payments,ACC0255,C,kwame.boateng@orbitbase7.example,+233520643506,1.0,0
+C01037,Efua,Asante,Chief Compliance Officer,Coralhub9,coralhub9.example,Ghana,BaaS / infra,ACC0519,B,efua.asante@coralhub9.example,+233528393910,0.825,1
+C00238,Clara,Müller,Payments Operations Lead,Payio6,payio6.example,EU,Neobank,ACC0119,B,clara.muller@payio6.example,+498450720871,0.719,0
+C00991,Mwangi,Wambui,Head of Risk & Fraud,Mintwire8,mintwire8.example,Kenya,Merchant acquiring,ACC0496,D,mwangi.wambui@mintwire8.example,+254458306168,0.918,0
+C01098,Kemi,Bello,Head of Risk & Fraud,Corallabs9,corallabs9.example,Nigeria,Neobank,ACC0549,D,kemi.bello@corallabs9.example,+2345565293424,0.727,0
+C00632,Jonas,Jansen,Chief Compliance Officer,Coralgrid2,coralgrid2.example,EU,Remittance,ACC0316,B,jonas.jansen@coralgrid2.example,+491947456307,0.973,1
+C00703,Lucas,Rodriguez,VP Growth,Peakly,peakly.example,LatAm,Crypto on/off-ramp,ACC0352,D,lucas.rodriguez@peakly.example,+524511350341,0.77,0
+C00161,Zanele,Botha,VP Growth,Peakflow3,peakflow3.example,South Africa,Crypto on/off-ramp,ACC0081,C,zanele.botha@peakflow3.example,+27085474673,0.374,0
+C00043,Valentina,Hernandez,VP Growth,Payio,payio.example,LatAm,Remittance,ACC0022,A,valentina.hernandez@payio.example,+526397477727,0.983,1
+C01064,Valentina,Silva,Head of Compliance,Payrail3,payrail3.example,LatAm,Cross-border payments,ACC0532,A,valentina.silva@payrail3.example,+520299679718,0.868,1
+C00364,Chidi,Okonkwo,Payments Operations Lead,Swiftbase4,swiftbase4.example,Nigeria,Merchant acquiring,ACC0182,D,chidi.okonkwo@swiftbase4.example,+2345662476216,0.523,0
+C00184,Harry,Jones,Head of Partnerships,Peaklabs,peaklabs.example,UK,Neobank,ACC0092,A,harry.jones@peaklabs.example,+44619616369,0.733,0
+C00842,Jonas,Jansen,COO,Novaflow9,novaflow9.example,EU,Remittance,ACC0421,D,jonas.jansen@novaflow9.example,+494425029175,0.909,0
+C00164,Achieng,Wambui,Head of Partnerships,Fluxly5,fluxly5.example,Kenya,Neobank,ACC0082,A,achieng.wambui@fluxly5.example,+254300272222,0.303,0
+C00178,Zainab,Balogun,COO,Novafi4,novafi4.example,Nigeria,Neobank,ACC0089,C,zainab.balogun@novafi4.example,+2349315263107,1.0,1
+C00656,Tunde,Eze,VP Growth,Coralio5,coralio5.example,Nigeria,Remittance,ACC0328,B,tunde.eze@coralio5.example,+2342826305858,0.928,0
+C00226,Zainab,Adeyemi,COO,Bridgeio8,bridgeio8.example,Nigeria,Neobank,ACC0113,D,zainab.adeyemi@bridgeio8.example,+2342557419878,0.2,0
+C00771,Michael,Miller,Chief Compliance Officer,Bridgewire9,bridgewire9.example,US,BaaS / infra,ACC0386,C,michael.miller@bridgewire9.example,+13111156572,0.729,0
+C00854,Valentina,Hernandez,Head of Partnerships,Lumenfi6,lumenfi6.example,LatAm,Neobank,ACC0427,B,valentina.hernandez@lumenfi6.example,+528355576440,0.356,1
+C00304,Chidi,Balogun,COO,Bridgewire,bridgewire.example,Nigeria,Neobank,ACC0152,C,chidi.balogun@bridgewire.example,+2346851850906,0.904,0
+C00091,Segun,Balogun,Chief Compliance Officer,Peakflow,peakflow.example,Nigeria,Merchant acquiring,ACC0046,C,segun.balogun@peakflow.example,+2340939807651,0.331,0
+C01074,Camila,Rodriguez,Chief Compliance Officer,Ledgerly4,ledgerly4.example,LatAm,BaaS / infra,ACC0537,A,camila.rodriguez@ledgerly4.example,+527807161798,0.961,0
+C00096,Njeri,Odhiambo,Head of Risk & Fraud,Mintstack5,mintstack5.example,Kenya,Remittance,ACC0048,D,njeri.odhiambo@mintstack5.example,+254820592875,0.884,0
+C01125,Efua,Appiah,Payments Operations Lead,Lumenrail9,lumenrail9.example,Ghana,Cross-border payments,ACC0563,C,efua.appiah@lumenrail9.example,+233609357456,0.831,0
+C00996,Diego,Hernandez,Head of Compliance,Arcwire8,arcwire8.example,LatAm,BaaS / infra,ACC0498,A,diego.hernandez@arcwire8.example,+526217091434,0.736,0
+C00676,Camila,Hernandez,Payments Operations Lead,Coralgrid6,coralgrid6.example,LatAm,Remittance,ACC0338,B,camila.hernandez@coralgrid6.example,+520074991734,0.993,0
+C01022,David,Johnson,Head of Partnerships,Fluxpay4,fluxpay4.example,US,Merchant acquiring,ACC0511,C,david.johnson@fluxpay4.example,+17931433385,0.873,0
+C00045,Wanjiru,Odhiambo,Chief Compliance Officer,Mintgrid,mintgrid.example,Kenya,BaaS / infra,ACC0023,C,wanjiru.odhiambo@mintgrid.example,+254671654804,0.839,0
+C01241,Emily,Williams,COO,Mintbase,mintbase.example,US,BaaS / infra,ACC0432,D,emily.williams@mintbase.example,+17042947980,0.932,1
+C00747,Thabo,Dlamini,Head of Risk & Fraud,Arcflow8,arcflow8.example,South Africa,Remittance,ACC0374,A,thabo.dlamini@arcflow8.example,+27155556822,1.0,0
+C01115,Emma,Müller,Head of Compliance,Novaly7,novaly7.example,EU,Remittance,ACC0558,C,emma.muller@novaly7.example,+491353971278,0.884,0
+C01136,Naledi,Dlamini,VP Growth,Vaultio8,vaultio8.example,South Africa,Remittance,ACC0568,C,naledi.dlamini@vaultio8.example,+27287433260,0.981,0
+C00095,Kamau,Kiptoo,Head of Compliance,Mintstack5,mintstack5.example,Kenya,Remittance,ACC0048,D,kamau.kiptoo@mintstack5.example,+254414633691,0.786,0
+C00704,Diego,Costa,Chief Compliance Officer,Peakly,peakly.example,LatAm,Crypto on/off-ramp,ACC0352,D,diego.costa@peakly.example,+528849041287,0.71,0
+C00039,Sipho,Botha,COO,Kitefi3,kitefi3.example,South Africa,Merchant acquiring,ACC0020,C,sipho.botha@kitefi3.example,+27182643279,0.917,0
+C01005,Kwame,Boateng,Head of Risk & Fraud,Novapay3,novapay3.example,Ghana,Cross-border payments,ACC0503,D,kwame.boateng@novapay3.example,+233278498112,0.722,0
+C00811,Aisha,Johnson,Head of Risk & Fraud,Mintpay5,mintpay5.example,US,BaaS / infra,ACC0406,D,aisha.johnson@mintpay5.example,+17604329250,0.854,0
+C01175,Kofi,Owusu,MLRO,Vaultio7,vaultio7.example,Ghana,Merchant acquiring,ACC0588,B,kofi.owusu@vaultio7.example,+233883078999,0.861,0
+C00829,Jonas,Müller,MLRO,Paylabs7,paylabs7.example,EU,Remittance,ACC0415,A,jonas.muller@paylabs7.example,+492973800844,1.0,0
+C00938,Amaka,Adebayo,Chief Compliance Officer,Lumengrid5,lumengrid5.example,Nigeria,Crypto on/off-ramp,ACC0469,D,amaka.adebayo@lumengrid5.example,+2345754400272,1.0,0
+C01143,Diego,Rodriguez,VP Growth,Novahub8,novahub8.example,LatAm,Cross-border payments,ACC0572,C,diego.rodriguez@novahub8.example,+524438946854,0.892,0
+C01120,Clara,Rossi,Head of Partnerships,Kitebase9,kitebase9.example,EU,Merchant acquiring,ACC0560,B,clara.rossi@kitebase9.example,+496209509394,1.0,0
+C00852,Michael,Chen,Head of Risk & Fraud,Coralflow6,coralflow6.example,US,Cross-border payments,ACC0426,D,michael.chen@coralflow6.example,+13549845547,0.932,0
+C00291,Camila,Rodriguez,Payments Operations Lead,Bridgeio5,bridgeio5.example,LatAm,BaaS / infra,ACC0146,B,camila.rodriguez@bridgeio5.example,+528300910340,0.647,0
+C01024,Akosua,Owusu,Payments Operations Lead,Arcly2,arcly2.example,Ghana,Remittance,ACC0512,C,akosua.owusu@arcly2.example,+233129042781,1.0,0
+C00989,Amelia,Smith,Head of Compliance,Arcly3,arcly3.example,UK,Remittance,ACC0495,A,amelia.smith@arcly3.example,+44907653127,0.33,0
+C01081,Jonas,Jansen,Chief Compliance Officer,Swiftpay3,swiftpay3.example,EU,Merchant acquiring,ACC0541,B,jonas.jansen@swiftpay3.example,+492407888587,0.518,0
+C00220,Njeri,Kiptoo,VP Growth,Kitefi7,kitefi7.example,Kenya,Remittance,ACC0110,C,njeri.kiptoo@kitefi7.example,+254419741409,0.717,0
+C01162,Chidi,Adebayo,Head of Risk & Fraud,Swiftstack4,swiftstack4.example,Nigeria,Merchant acquiring,ACC0581,C,chidi.adebayo@swiftstack4.example,+2348338411651,0.835,0
+C00907,Achieng,Odhiambo,Chief Compliance Officer,Arclabs4,arclabs4.example,Kenya,Remittance,ACC0454,D,achieng.odhiambo@arclabs4.example,+254629184514,0.814,0
+C01063,Santiago,Rodriguez,Head of Risk & Fraud,Payrail3,payrail3.example,LatAm,Cross-border payments,ACC0532,A,santiago.rodriguez@payrail3.example,+526674590381,0.766,1
+C00144,Michael,Johnson,Head of Risk & Fraud,Ledgerrail5,ledgerrail5.example,US,Merchant acquiring,ACC0072,A,michael.johnson@ledgerrail5.example,+18518102617,0.823,0
+C00284,Kemi,Balogun,MLRO,Novastack,novastack.example,Nigeria,Crypto on/off-ramp,ACC0142,B,kemi.balogun@novastack.example,+2340192895399,0.993,1
+C00587,Michael,Garcia,Payments Operations Lead,Arclabs7,arclabs7.example,US,Crypto on/off-ramp,ACC0294,C,michael.garcia@arclabs7.example,+17187628767,0.873,0
+C00307,Harry,Patel,Payments Operations Lead,Coralhub,coralhub.example,UK,Cross-border payments,ACC0154,C,harry.patel@coralhub.example,+44592737016,0.897,1
+C01155,Mariana,Silva,Chief Compliance Officer,Kitegrid8,kitegrid8.example,LatAm,Crypto on/off-ramp,ACC0578,C,mariana.silva@kitegrid8.example,+526632579635,0.791,1
+C00265,Priya,Jones,VP Growth,Fluxio2,fluxio2.example,UK,Cross-border payments,ACC0133,C,priya.jones@fluxio2.example,+44964539868,0.928,0
+C00624,James,Miller,Head of Risk & Fraud,Arcfi,arcfi.example,US,Merchant acquiring,ACC0312,C,james.miller@arcfi.example,+14441777804,0.776,0
+C00559,Michael,Davis,Head of Partnerships,Swiftrail,swiftrail.example,US,Cross-border payments,ACC0280,B,michael.davis@swiftrail.example,+11332438027,0.711,0
+C01166,Amaka,Adebayo,COO,Orbitbase9,orbitbase9.example,Nigeria,Remittance,ACC0583,A,amaka.adebayo@orbitbase9.example,+2340847008766,1.0,0
+C00848,Zanele,Dlamini,Head of Partnerships,Swiftgrid4,swiftgrid4.example,South Africa,BaaS / infra,ACC0424,C,zanele.dlamini@swiftgrid4.example,+27283002723,1.0,0
+C01193,Valentina,Silva,Chief Compliance Officer,Fluxly4,fluxly4.example,LatAm,Neobank,ACC0597,D,valentina.silva@fluxly4.example,+520685229314,0.9,1
+C01222,Aisha,Johnson,COO,Vaultlabs7,vaultlabs7.example,US,BaaS / infra,ACC0530,D,aisha.johnson@vaultlabs7.example,+14288686805,0.914,0
+C00592,Kemi,Okafor,MLRO,Coralfi8,coralfi8.example,Nigeria,BaaS / infra,ACC0296,D,kemi.okafor@coralfi8.example,+2341069548042,0.892,0
+C00334,James,Miller,Chief Compliance Officer,Payrail2,payrail2.example,US,BaaS / infra,ACC0167,B,james.miller@payrail2.example,+10619454844,1.0,0
+C01001,Clara,Müller,Head of Risk & Fraud,Peakio3,peakio3.example,EU,Merchant acquiring,ACC0501,A,clara.muller@peakio3.example,+492992772396,0.835,0
+C01114,Isla,Khan,Head of Partnerships,Kitebase7,kitebase7.example,UK,Merchant acquiring,ACC0557,D,isla.khan@kitebase7.example,+44219496642,0.204,0
+C00418,Camila,Rodriguez,Head of Risk & Fraud,Peakstack,peakstack.example,LatAm,Merchant acquiring,ACC0209,D,camila.rodriguez@peakstack.example,+527094530589,0.782,0
+C00535,Achieng,Kariuki,Head of Partnerships,Novalabs7,novalabs7.example,Kenya,Crypto on/off-ramp,ACC0268,D,achieng.kariuki@novalabs7.example,+254374886721,0.283,0
+C01135,Lerato,Mokoena,Head of Compliance,Vaultio8,vaultio8.example,South Africa,Remittance,ACC0568,C,lerato.mokoena@vaultio8.example,+27094322212,0.715,0
+C01051,Kamau,Odhiambo,VP Growth,Vaultlabs4,vaultlabs4.example,Kenya,Cross-border payments,ACC0526,D,kamau.odhiambo@vaultlabs4.example,+254196241707,0.978,0
+C00028,David,Garcia,Head of Risk & Fraud,Novarail,novarail.example,US,Neobank,ACC0014,D,david.garcia@novarail.example,+16315869236,1.0,0
+C00807,Kofi,Boateng,Head of Compliance,Ledgerio9,ledgerio9.example,Ghana,BaaS / infra,ACC0404,A,kofi.boateng@ledgerio9.example,+233668748377,1.0,0
+C00123,George,Patel,Head of Risk & Fraud,Coralbase8,coralbase8.example,UK,Crypto on/off-ramp,ACC0062,C,george.patel@coralbase8.example,+44395365615,0.358,0
+C01244,Mwangi,Mutua,MLRO,Ledgerly9,ledgerly9.example,Kenya,Crypto on/off-ramp,ACC0094,D,mwangi.mutua@ledgerly9.example,+254564862478,0.949,0
+C00437,Mariana,Hernandez,Chief Compliance Officer,Mintpay,mintpay.example,LatAm,Remittance,ACC0219,C,mariana.hernandez@mintpay.example,+526533577490,0.727,0
+C01067,Diego,Gonzalez,MLRO,Fluxio6,fluxio6.example,LatAm,Cross-border payments,ACC0534,C,diego.gonzalez@fluxio6.example,+527622713254,0.639,0
+C00699,Santiago,Gonzalez,MLRO,Mintpay2,mintpay2.example,LatAm,Neobank,ACC0350,C,santiago.gonzalez@mintpay2.example,+524037518159,0.75,0
+C00408,Kofi,Boateng,Head of Risk & Fraud,Peaklabs9,peaklabs9.example,Ghana,Merchant acquiring,ACC0204,A,kofi.boateng@peaklabs9.example,+233139316472,0.687,0
+C00729,Sofie,Schmidt,COO,Paybase5,paybase5.example,EU,Remittance,ACC0365,B,sofie.schmidt@paybase5.example,+498650130716,1.0,0
+C00225,Segun,Bello,Head of Risk & Fraud,Bridgeio8,bridgeio8.example,Nigeria,Neobank,ACC0113,D,segun.bello@bridgeio8.example,+2342022229834,1.0,0
+C00558,Wanjiru,Wambui,COO,Ledgerlabs3,ledgerlabs3.example,Kenya,Remittance,ACC0279,A,wanjiru.wambui@ledgerlabs3.example,+254902605541,0.844,0
+C00846,Ngozi,Nwosu,Head of Risk & Fraud,Kitebase6,kitebase6.example,Nigeria,Remittance,ACC0423,B,ngozi.nwosu@kitebase6.example,+2341989562921,0.933,0
+C00586,Amelia,Jones,Head of Risk & Fraud,Coralfi9,coralfi9.example,UK,Merchant acquiring,ACC0293,D,amelia.jones@coralfi9.example,+44824342624,0.976,0
+C00561,Isla,Brown,Head of Compliance,Ledgerfi2,ledgerfi2.example,UK,Cross-border payments,ACC0281,B,isla.brown@ledgerfi2.example,+44313260243,0.902,0
+C00115,Sipho,Dlamini,Chief Compliance Officer,Vaultfi,vaultfi.example,South Africa,Neobank,ACC0058,C,sipho.dlamini@vaultfi.example,+27389625410,0.668,0
+C01124,Emeka,Okafor,MLRO,Lumenwire9,lumenwire9.example,Nigeria,Neobank,ACC0562,B,emeka.okafor@lumenwire9.example,+2345512315679,1.0,1
+C00443,Efua,Mensah,Head of Risk & Fraud,Arcstack,arcstack.example,Ghana,Cross-border payments,ACC0222,A,efua.mensah@arcstack.example,+233999487164,0.775,0
+C00159,Mwangi,Wambui,Head of Compliance,Bridgehub,bridgehub.example,Kenya,Remittance,ACC0080,B,mwangi.wambui@bridgehub.example,+254510274487,1.0,0
+C00386,Lerato,Botha,Payments Operations Lead,Orbitflow3,orbitflow3.example,South Africa,Crypto on/off-ramp,ACC0193,C,lerato.botha@orbitflow3.example,+27535497964,0.943,0
+C00906,David,Chen,Head of Risk & Fraud,Orbitrail4,orbitrail4.example,US,Cross-border payments,ACC0453,D,david.chen@orbitrail4.example,+14551645984,0.999,0
+C01034,Valentina,Costa,Head of Risk & Fraud,Novastack2,novastack2.example,LatAm,Remittance,ACC0517,B,valentina.costa@novastack2.example,+521845736816,0.31,0
+C00517,Efua,Asante,MLRO,Vaultly6,vaultly6.example,Ghana,BaaS / infra,ACC0259,D,efua.asante@vaultly6.example,+233108420572,0.952,0
+C00934,Diego,Rodriguez,Head of Compliance,Minthub8,minthub8.example,LatAm,BaaS / infra,ACC0467,C,diego.rodriguez@minthub8.example,+522717424347,0.541,0
+C00040,Thabo,Dlamini,COO,Kitefi3,kitefi3.example,South Africa,Merchant acquiring,ACC0020,C,thabo.dlamini@kitefi3.example,+27922780036,0.752,0
+C00665,Oliver,Khan,Head of Partnerships,Arcstack2,arcstack2.example,UK,Cross-border payments,ACC0333,D,oliver.khan@arcstack2.example,+44555429108,0.718,0
+C00899,Lerato,Botha,COO,Vaultrail4,vaultrail4.example,South Africa,Merchant acquiring,ACC0450,D,lerato.botha@vaultrail4.example,+27873408512,0.613,1
+C00388,Aisha,Miller,MLRO,Ledgerstack8,ledgerstack8.example,US,Remittance,ACC0194,D,aisha.miller@ledgerstack8.example,+12014825203,0.733,0
+C00794,Lucas,Silva,VP Growth,Coralstack3,coralstack3.example,LatAm,Crypto on/off-ramp,ACC0397,C,lucas.silva@coralstack3.example,+523950206858,0.881,0
+C00901,David,Garcia,Head of Compliance,Orbithub,orbithub.example,US,Remittance,ACC0451,A,david.garcia@orbithub.example,+17859734581,0.827,1
+C00202,Emeka,Adebayo,Head of Partnerships,Orbitpay,orbitpay.example,Nigeria,Neobank,ACC0101,C,emeka.adebayo@orbitpay.example,+2345834519917,0.839,0
+C01148,Wanjiru,Wambui,VP Growth,Orbitflow7,orbitflow7.example,Kenya,Remittance,ACC0574,C,wanjiru.wambui@orbitflow7.example,+254130703841,0.38,0
+C00099,Jonas,Rossi,Head of Partnerships,Vaultly,vaultly.example,EU,Neobank,ACC0050,C,jonas.rossi@vaultly.example,+492829182894,0.388,0
+C00628,Emma,Müller,Head of Partnerships,Paypay,paypay.example,EU,Remittance,ACC0314,D,emma.muller@paypay.example,+491996569339,0.459,0
+C01060,Aisha,Johnson,COO,Vaultlabs7,vaultlabs7.example,US,BaaS / infra,ACC0530,D,aisha.johnson@vaultlabs7.example,+14288686805,0.914,0
+C00752,Chidi,Okafor,MLRO,Archub2,archub2.example,Nigeria,Merchant acquiring,ACC0376,C,chidi.okafor@archub2.example,+2347739334219,0.511,0
+C00551,Kamau,Mutua,Payments Operations Lead,Swiftgrid,swiftgrid.example,Kenya,Cross-border payments,ACC0276,B,kamau.mutua@swiftgrid.example,+254337348838,0.225,0
+C00950,Otieno,Odhiambo,Head of Compliance,Ledgerfi9,ledgerfi9.example,Kenya,Merchant acquiring,ACC0475,B,otieno.odhiambo@ledgerfi9.example,+254959353751,0.811,0
+C00602,Sofia,Williams,COO,Lumenstack9,lumenstack9.example,US,Neobank,ACC0301,D,sofia.williams@lumenstack9.example,+10017117151,0.778,0
+C00789,Kemi,Okonkwo,Head of Compliance,Mintfi4,mintfi4.example,Nigeria,BaaS / infra,ACC0395,C,kemi.okonkwo@mintfi4.example,+2341480680308,0.881,0
+C00808,Yaw,Boateng,Head of Risk & Fraud,Ledgerio9,ledgerio9.example,Ghana,BaaS / infra,ACC0404,A,yaw.boateng@ledgerio9.example,+233758355615,0.676,0
+C00761,Kamau,Kariuki,Head of Compliance,Lumenrail4,lumenrail4.example,Kenya,Cross-border payments,ACC0381,B,kamau.kariuki@lumenrail4.example,+254780185538,0.426,0
+C00012,Oliver,Taylor,VP Growth,Fluxly,fluxly.example,UK,Cross-border payments,ACC0006,D,oliver.taylor@fluxly.example,+44603268840,1.0,0
+C00882,Emma,Novak,VP Growth,Bridgely7,bridgely7.example,EU,Neobank,ACC0441,C,emma.novak@bridgely7.example,+494223492601,0.872,0
+C00715,Yaw,Asante,Chief Compliance Officer,Vaultflow3,vaultflow3.example,Ghana,Remittance,ACC0358,B,yaw.asante@vaultflow3.example,+233313145363,0.203,0
+C00448,Diego,Rodriguez,Payments Operations Lead,Novahub,novahub.example,LatAm,Cross-border payments,ACC0224,C,diego.rodriguez@novahub.example,+525151610458,0.645,0
+C00859,Kamau,Kariuki,MLRO,Peakly4,peakly4.example,Kenya,BaaS / infra,ACC0430,D,kamau.kariuki@peakly4.example,+254844436574,1.0,0
+C00227,Kemi,Okonkwo,Chief Compliance Officer,Kitepay,kitepay.example,Nigeria,Remittance,ACC0114,D,kemi.okonkwo@kitepay.example,+2348890375472,0.917,0
+C00024,Emma,Novak,MLRO,Arclabs,arclabs.example,EU,Merchant acquiring,ACC0012,D,emma.novak@arclabs.example,+497062246990,1.0,0
+C00568,Isla,Jones,MLRO,Coralrail5,coralrail5.example,UK,Merchant acquiring,ACC0284,A,isla.jones@coralrail5.example,+44205289598,0.908,0
+C01107,Ama,Owusu,Head of Partnerships,Ledgerpay3,ledgerpay3.example,Ghana,Crypto on/off-ramp,ACC0554,D,ama.owusu@ledgerpay3.example,+233840167229,0.576,1
+C01220,Ifeanyi,Balogun,Head of Risk & Fraud,Ledgerflow3,ledgerflow3.example,Nigeria,Merchant acquiring,ACC0565,C,ifeanyi.balogun@ledgerflow3.example,+2348111600031,0.912,1
+C00613,Lucas,Costa,Head of Compliance,Coralbase4,coralbase4.example,LatAm,Neobank,ACC0307,C,lucas.costa@coralbase4.example,+527348098276,0.816,0
+C00459,Thabo,Botha,Head of Risk & Fraud,Peakbase,peakbase.example,South Africa,Merchant acquiring,ACC0230,D,thabo.botha@peakbase.example,+27730388313,1.0,0
+C01207,Wanjiru,Mutua,Payments Operations Lead,Fluxrail2,fluxrail2.example,Kenya,Remittance,ACC0590,D,wanjiru.mutua@fluxrail2.example,+254130577243,0.798,0
+C00229,Jonas,Novak,Head of Partnerships,Mintrail2,mintrail2.example,EU,Remittance,ACC0115,B,jonas.novak@mintrail2.example,+498323151080,0.956,0
+C01224,Yaw,Boateng,Head of Risk & Fraud,Kitestack4,kitestack4.example,Ghana,Crypto on/off-ramp,ACC0485,C,yaw.boateng@kitestack4.example,+233764473122,0.78,0
+C00129,Clara,Jansen,VP Growth,Payio2,payio2.example,EU,Neobank,ACC0065,B,clara.jansen@payio2.example,+497653906491,0.818,1
+C00841,Clara,Schmidt,Head of Compliance,Novaflow9,novaflow9.example,EU,Remittance,ACC0421,D,clara.schmidt@novaflow9.example,+494017977086,0.748,0
+C00309,Oliver,Patel,Head of Compliance,Novaly9,novaly9.example,UK,Merchant acquiring,ACC0155,D,oliver.patel@novaly9.example,+44507616913,0.717,1
+C00742,Zainab,Okonkwo,Chief Compliance Officer,Coralrail8,coralrail8.example,Nigeria,Crypto on/off-ramp,ACC0371,C,zainab.okonkwo@coralrail8.example,+2349157975084,0.94,0
+C00278,Mateo,Schmidt,COO,Minthub,minthub.example,EU,Cross-border payments,ACC0139,D,mateo.schmidt@minthub.example,+490532967751,0.701,1
+C00297,Sofia,Garcia,VP Growth,Novastack7,novastack7.example,US,Cross-border payments,ACC0149,C,sofia.garcia@novastack7.example,+16490375516,1.0,0
+C00377,Tunde,Eze,Payments Operations Lead,Fluxfi8,fluxfi8.example,Nigeria,Crypto on/off-ramp,ACC0189,A,tunde.eze@fluxfi8.example,+2347408448121,0.565,0
+C00890,Priya,Patel,Head of Partnerships,Payly6,payly6.example,UK,BaaS / infra,ACC0445,C,priya.patel@payly6.example,+44491043850,1.0,0
+C00148,Emily,Williams,MLRO,Orbitly,orbitly.example,US,Remittance,ACC0074,D,emily.williams@orbitly.example,+11423641657,0.185,0
+C01237,Michael,Johnson,MLRO,Lumenlabs,lumenlabs.example,US,Remittance,ACC0075,D,michael.johnson@lumenlabs.example,+10595856299,0.547,0
+C00413,Emma,Müller,MLRO,Peaklabs5,peaklabs5.example,EU,Neobank,ACC0207,B,emma.muller@peaklabs5.example,+499574804270,0.996,0
+C00257,Njeri,Odhiambo,Head of Partnerships,Kiteflow3,kiteflow3.example,Kenya,Cross-border payments,ACC0129,A,njeri.odhiambo@kiteflow3.example,+254253780962,0.941,0
+C00874,Naledi,Nkosi,Head of Partnerships,Minthub6,minthub6.example,South Africa,Cross-border payments,ACC0437,D,naledi.nkosi@minthub6.example,+27055544571,0.882,0
+C00251,Ama,Owusu,Head of Partnerships,Novaly3,novaly3.example,Ghana,Cross-border payments,ACC0126,B,ama.owusu@novaly3.example,+233415082171,0.989,0
+C00869,Emeka,Adeyemi,COO,Lumenstack5,lumenstack5.example,Nigeria,Merchant acquiring,ACC0435,D,emeka.adeyemi@lumenstack5.example,+2344942285253,1.0,0
+C00193,Michael,Chen,Chief Compliance Officer,Lumenfi,lumenfi.example,US,Cross-border payments,ACC0097,D,michael.chen@lumenfi.example,+12243231065,0.576,1
+C00609,Emma,Dubois,Chief Compliance Officer,Arcrail6,arcrail6.example,EU,BaaS / infra,ACC0305,B,emma.dubois@arcrail6.example,+491842626386,0.787,0
+C01072,Ifeanyi,Nwosu,Head of Compliance,Fluxfi6,fluxfi6.example,Nigeria,Cross-border payments,ACC0536,C,ifeanyi.nwosu@fluxfi6.example,+2345826234748,0.863,0
+C00452,Kofi,Appiah,Head of Compliance,Swiftflow2,swiftflow2.example,Ghana,Remittance,ACC0226,B,kofi.appiah@swiftflow2.example,+233074255327,1.0,0
+C01010,Jonas,Jansen,Payments Operations Lead,Fluxlabs9,fluxlabs9.example,EU,Cross-border payments,ACC0505,B,jonas.jansen@fluxlabs9.example,+492994313146,1.0,0
+C00391,Pieter,van der Merwe,VP Growth,Fluxio5,fluxio5.example,South Africa,Merchant acquiring,ACC0196,D,pieter.vandermerwe@fluxio5.example,+27660566436,0.713,0
+C00250,Otieno,Wambui,Head of Risk & Fraud,Arcio,arcio.example,Kenya,Cross-border payments,ACC0125,B,otieno.wambui@arcio.example,+254555308157,0.83,0
+C00071,Isla,Brown,Head of Partnerships,Ledgerfi,ledgerfi.example,UK,BaaS / infra,ACC0036,C,isla.brown@ledgerfi.example,+44027132211,1.0,0
+C00383,Achieng,Kariuki,MLRO,Orbitwire,orbitwire.example,Kenya,Cross-border payments,ACC0192,D,achieng.kariuki@orbitwire.example,+254987057653,0.749,0
+C00778,Ifeanyi,Eze,MLRO,Paypay7,paypay7.example,Nigeria,Crypto on/off-ramp,ACC0389,C,ifeanyi.eze@paypay7.example,+2347558752997,1.0,0
+C00660,Emma,Müller,Head of Risk & Fraud,Bridgewire8,bridgewire8.example,EU,Neobank,ACC0330,D,emma.muller@bridgewire8.example,+499382098818,0.997,0
+C00815,Emily,Garcia,MLRO,Ledgerflow6,ledgerflow6.example,US,Neobank,ACC0408,D,emily.garcia@ledgerflow6.example,+15334662893,0.569,0
+C00956,Priya,Smith,Head of Partnerships,Vaultwire7,vaultwire7.example,UK,Neobank,ACC0478,D,priya.smith@vaultwire7.example,+44474285416,1.0,0
+C00061,Ama,Mensah,COO,Arcwire,arcwire.example,Ghana,Remittance,ACC0031,D,ama.mensah@arcwire.example,+233358480210,0.438,0
+C00588,David,Williams,Head of Risk & Fraud,Arclabs7,arclabs7.example,US,Crypto on/off-ramp,ACC0294,C,david.williams@arclabs7.example,+12592242124,0.73,0
+C01243,Pieter,Nkosi,Head of Compliance,Fluxfi4,fluxfi4.example,South Africa,Crypto on/off-ramp,ACC0359,A,pieter.nkosi@fluxfi4.example,+27279626051,0.501,0
+C00735,Emily,Garcia,Chief Compliance Officer,Payflow4,payflow4.example,US,Merchant acquiring,ACC0368,C,emily.garcia@payflow4.example,+15965266057,1.0,0
+C00137,Amelia,Taylor,Chief Compliance Officer,Swiftflow9,swiftflow9.example,UK,Merchant acquiring,ACC0069,D,amelia.taylor@swiftflow9.example,+44079498538,0.901,0
+C00504,Oliver,Khan,Head of Partnerships,Coralhub6,coralhub6.example,UK,Merchant acquiring,ACC0252,B,oliver.khan@coralhub6.example,+44831304981,0.942,0
+C00362,Sofia,Garcia,Head of Compliance,Bridgerail3,bridgerail3.example,US,Crypto on/off-ramp,ACC0181,D,sofia.garcia@bridgerail3.example,+16035851817,0.925,0
+C00211,Kamau,Mutua,Head of Compliance,Archub,archub.example,Kenya,Remittance,ACC0106,C,kamau.mutua@archub.example,+254272735530,0.767,0
+C01117,Jonas,Jansen,Head of Compliance,Swiftrail5,swiftrail5.example,EU,Cross-border payments,ACC0559,D,jonas.jansen@swiftrail5.example,+495478015877,0.954,0
+C00636,Amelia,Khan,MLRO,Bridgestack3,bridgestack3.example,UK,BaaS / infra,ACC0318,D,amelia.khan@bridgestack3.example,+44693708996,0.914,1
+C00566,Kwame,Mensah,Head of Risk & Fraud,Vaultpay,vaultpay.example,Ghana,BaaS / infra,ACC0283,C,kwame.mensah@vaultpay.example,+233163352477,0.918,0
+C00092,Amaka,Adebayo,Chief Compliance Officer,Peakflow,peakflow.example,Nigeria,Merchant acquiring,ACC0046,C,amaka.adebayo@peakflow.example,+2341158116481,1.0,0
+C00446,Michael,Davis,Head of Risk & Fraud,Coralpay,coralpay.example,US,Merchant acquiring,ACC0223,D,michael.davis@coralpay.example,+12158525809,0.46,0
+C00057,Sipho,Dlamini,Payments Operations Lead,Payio3,payio3.example,South Africa,Remittance,ACC0029,D,sipho.dlamini@payio3.example,+27369432079,0.968,0
+C00009,Njeri,Odhiambo,Chief Compliance Officer,Ledgerrail,ledgerrail.example,Kenya,Remittance,ACC0005,B,njeri.odhiambo@ledgerrail.example,+254016623262,0.625,0
+C01137,Santiago,Gonzalez,MLRO,Corally,corally.example,LatAm,BaaS / infra,ACC0569,D,santiago.gonzalez@corally.example,+525127495993,0.928,0
+C00467,Mariana,Silva,MLRO,Vaultflow9,vaultflow9.example,LatAm,BaaS / infra,ACC0234,D,mariana.silva@vaultflow9.example,+521659632514,0.958,0
+C00825,Lukas,Novak,MLRO,Kitehub2,kitehub2.example,EU,Remittance,ACC0413,A,lukas.novak@kitehub2.example,+491884570550,0.721,0
+C00207,Kwame,Owusu,Head of Risk & Fraud,Orbitly3,orbitly3.example,Ghana,Neobank,ACC0104,B,kwame.owusu@orbitly3.example,+233005150363,1.0,0
+C01011,Yaw,Asante,VP Growth,Fluxly2,fluxly2.example,Ghana,Cross-border payments,ACC0506,D,yaw.asante@fluxly2.example,+233444294323,0.4,0
+C00011,Priya,Taylor,VP Growth,Fluxly,fluxly.example,UK,Cross-border payments,ACC0006,D,priya.taylor@fluxly.example,+44724624887,0.558,0
+C00273,Emily,Johnson,VP Growth,Mintlabs6,mintlabs6.example,US,Merchant acquiring,ACC0137,A,emily.johnson@mintlabs6.example,+13908243498,0.764,0
+C00652,Thabo,Botha,VP Growth,Coralwire2,coralwire2.example,South Africa,Remittance,ACC0326,C,thabo.botha@coralwire2.example,+27262104792,0.258,0
+C00622,Camila,Rodriguez,Payments Operations Lead,Peaklabs6,peaklabs6.example,LatAm,Cross-border payments,ACC0311,A,camila.rodriguez@peaklabs6.example,+520515020084,0.953,1
+C00329,Sofie,Novak,Payments Operations Lead,Orbitflow,orbitflow.example,EU,Merchant acquiring,ACC0165,C,sofie.novak@orbitflow.example,+496724509103,1.0,1
+C00725,Njeri,Odhiambo,MLRO,Ledgerio3,ledgerio3.example,Kenya,Merchant acquiring,ACC0363,D,njeri.odhiambo@ledgerio3.example,+254571540107,0.974,0
+C00030,James,Miller,Head of Compliance,Arcbase,arcbase.example,US,Neobank,ACC0015,A,james.miller@arcbase.example,+17545727334,1.0,0
+C00489,Njeri,Kiptoo,Head of Partnerships,Arcrail,arcrail.example,Kenya,BaaS / infra,ACC0245,D,njeri.kiptoo@arcrail.example,+254870598690,0.907,0
+C00626,Efua,Owusu,Head of Risk & Fraud,Orbitio6,orbitio6.example,Ghana,Neobank,ACC0313,B,efua.owusu@orbitio6.example,+233446486192,0.587,0
+C01142,Pieter,Botha,Head of Partnerships,Paygrid2,paygrid2.example,South Africa,Cross-border payments,ACC0571,B,pieter.botha@paygrid2.example,+27736141672,1.0,0
+C01079,Sofie,Schmidt,COO,Mintio5,mintio5.example,EU,Remittance,ACC0540,D,sofie.schmidt@mintio5.example,+495593882907,0.858,0
+C00094,David,Chen,Head of Partnerships,Lumenrail,lumenrail.example,US,Neobank,ACC0047,C,david.chen@lumenrail.example,+17997592765,0.349,0
+C01185,Zainab,Okafor,Head of Risk & Fraud,Paywire5,paywire5.example,Nigeria,Remittance,ACC0593,D,zainab.okafor@paywire5.example,+2343597759726,0.662,0
+C00493,Valentina,Hernandez,Head of Compliance,Archub8,archub8.example,LatAm,Remittance,ACC0247,B,valentina.hernandez@archub8.example,+521647883358,0.932,0
+C00460,Pieter,Dlamini,Head of Compliance,Peakbase,peakbase.example,South Africa,Merchant acquiring,ACC0230,D,pieter.dlamini@peakbase.example,+27411722760,0.776,0
+C01212,Kofi,Boateng,Head of Compliance,Bridgebase,bridgebase.example,Ghana,Crypto on/off-ramp,ACC0134,D,kofi.boateng@bridgebase.example,+233646837147,0.828,0
+C01134,Emma,Rossi,MLRO,Novarail2,novarail2.example,EU,Crypto on/off-ramp,ACC0567,D,emma.rossi@novarail2.example,+495905167378,0.404,0
+C00451,Kofi,Appiah,Payments Operations Lead,Swiftflow2,swiftflow2.example,Ghana,Remittance,ACC0226,B,kofi.appiah@swiftflow2.example,+233278682408,0.886,0
+C00754,Zanele,van der Merwe,Chief Compliance Officer,Paypay6,paypay6.example,South Africa,BaaS / infra,ACC0377,D,zanele.vandermerwe@paypay6.example,+27856087027,0.129,0
+C00484,Harry,Taylor,Chief Compliance Officer,Swiftfi7,swiftfi7.example,UK,Neobank,ACC0242,B,harry.taylor@swiftfi7.example,+44084678664,0.956,0
+C00387,Michael,Miller,VP Growth,Ledgerstack8,ledgerstack8.example,US,Remittance,ACC0194,D,michael.miller@ledgerstack8.example,+16012803038,0.861,0
+C00542,Kamau,Kariuki,MLRO,Vaultfi2,vaultfi2.example,Kenya,Merchant acquiring,ACC0271,C,kamau.kariuki@vaultfi2.example,+254487026582,1.0,0
+C00075,Michael,Williams,VP Growth,Corallabs,corallabs.example,US,Neobank,ACC0038,D,michael.williams@corallabs.example,+13222970241,0.504,0
+C01032,Sofia,Johnson,Head of Compliance,Orbitfi9,orbitfi9.example,US,Cross-border payments,ACC0516,C,sofia.johnson@orbitfi9.example,+10446644507,0.831,0
+C00664,Sipho,Dlamini,MLRO,Minthub2,minthub2.example,South Africa,Remittance,ACC0332,D,sipho.dlamini@minthub2.example,+27570464198,0.973,1
+C00744,Camila,Costa,Head of Partnerships,Novarail8,novarail8.example,LatAm,Crypto on/off-ramp,ACC0372,C,camila.costa@novarail8.example,+523169065410,1.0,0
+C01080,Lukas,Rossi,Payments Operations Lead,Mintio5,mintio5.example,EU,Remittance,ACC0540,D,lukas.rossi@mintio5.example,+499946250430,0.405,0
+C00698,Zanele,van der Merwe,COO,Swiftflow8,swiftflow8.example,South Africa,Crypto on/off-ramp,ACC0349,D,zanele.vandermerwe@swiftflow8.example,+27707241984,0.703,0
+C01234,Camila,Hernandez,Head of Partnerships,Mintgrid5,mintgrid5.example,LatAm,Cross-border payments,ACC0384,C,camila.hernandez@mintgrid5.example,+529526141683,0.91,0
+C00187,Mwangi,Mutua,MLRO,Ledgerly9,ledgerly9.example,Kenya,Crypto on/off-ramp,ACC0094,D,mwangi.mutua@ledgerly9.example,+254564862478,0.949,0
+C00215,Harry,Taylor,MLRO,Lumenpay,lumenpay.example,UK,Cross-border payments,ACC0108,D,harry.taylor@lumenpay.example,+44291420385,0.924,0
+C01227,Camila,Silva,Head of Partnerships,Kitepay8,kitepay8.example,LatAm,Neobank,ACC0387,C,camila.silva@kitepay8.example,+526509924315,0.725,1
+C01004,Lucas,Gonzalez,Chief Compliance Officer,Bridgerail9,bridgerail9.example,LatAm,Cross-border payments,ACC0502,D,lucas.gonzalez@bridgerail9.example,+526549270765,0.653,0
+C00396,Ama,Appiah,MLRO,Paybase,paybase.example,Ghana,Remittance,ACC0198,C,ama.appiah@paybase.example,+233244143437,0.787,0
+C00474,Mariana,Rodriguez,COO,Coralwire7,coralwire7.example,LatAm,Merchant acquiring,ACC0237,B,mariana.rodriguez@coralwire7.example,+521233572645,0.62,0
+C00817,Zainab,Balogun,Head of Compliance,Orbitwire3,orbitwire3.example,Nigeria,Merchant acquiring,ACC0409,B,zainab.balogun@orbitwire3.example,+2342340219297,0.217,0
+C00462,Harry,Jones,COO,Paywire6,paywire6.example,UK,Crypto on/off-ramp,ACC0231,B,harry.jones@paywire6.example,+44613106775,0.827,0
+C01109,Sofie,Müller,COO,Vaultio5,vaultio5.example,EU,Cross-border payments,ACC0555,B,sofie.muller@vaultio5.example,+490666424109,0.586,0
+C01017,Sofie,Jansen,MLRO,Peakflow4,peakflow4.example,EU,BaaS / infra,ACC0509,D,sofie.jansen@peakflow4.example,+498800568599,0.675,0
+C01147,Kamau,Wambui,Head of Risk & Fraud,Orbitflow7,orbitflow7.example,Kenya,Remittance,ACC0574,C,kamau.wambui@orbitflow7.example,+254762891078,0.599,0
+C00536,Mwangi,Odhiambo,Chief Compliance Officer,Novalabs7,novalabs7.example,Kenya,Crypto on/off-ramp,ACC0268,D,mwangi.odhiambo@novalabs7.example,+254838941425,0.551,0
+C00049,Ama,Asante,Payments Operations Lead,Arclabs8,arclabs8.example,Ghana,Neobank,ACC0025,B,ama.asante@arclabs8.example,+233538156279,0.771,0
+C01057,Zanele,van der Merwe,COO,Arcrail8,arcrail8.example,South Africa,Crypto on/off-ramp,ACC0529,C,zanele.vandermerwe@arcrail8.example,+27950579359,0.796,0
+C01053,Harry,Smith,COO,Orbitrail5,orbitrail5.example,UK,Crypto on/off-ramp,ACC0527,D,harry.smith@orbitrail5.example,+44731421689,0.571,0
+C00612,Pieter,van der Merwe,Payments Operations Lead,Lumenrail8,lumenrail8.example,South Africa,BaaS / infra,ACC0306,C,pieter.vandermerwe@lumenrail8.example,+27546994952,1.0,0
+C01184,Lucas,Rodriguez,Payments Operations Lead,Arcly8,arcly8.example,LatAm,Merchant acquiring,ACC0592,B,lucas.rodriguez@arcly8.example,+528349347579,0.778,0
+C00076,James,Johnson,VP Growth,Corallabs,corallabs.example,US,Neobank,ACC0038,D,james.johnson@corallabs.example,+15463214659,0.695,0
+C00875,Emma,Jansen,COO,Orbitgrid8,orbitgrid8.example,EU,BaaS / infra,ACC0438,D,emma.jansen@orbitgrid8.example,+493722142605,0.134,1
+C01015,Chidi,Okonkwo,Payments Operations Lead,Kitewire,kitewire.example,Nigeria,BaaS / infra,ACC0508,D,chidi.okonkwo@kitewire.example,+2346556143330,0.754,0
+C00770,Mariana,Silva,COO,Coralstack,coralstack.example,LatAm,Neobank,ACC0385,C,mariana.silva@coralstack.example,+521163503275,0.657,0
+C00820,Njeri,Kiptoo,COO,Novagrid,novagrid.example,Kenya,Remittance,ACC0410,C,njeri.kiptoo@novagrid.example,+254553162465,0.797,0
+C00481,David,Davis,Head of Compliance,Kitegrid,kitegrid.example,US,BaaS / infra,ACC0241,C,david.davis@kitegrid.example,+15177611573,0.669,0
+C01049,George,Brown,Payments Operations Lead,Payio8,payio8.example,UK,Neobank,ACC0525,D,george.brown@payio8.example,+44274812351,1.0,0
+C01047,Sipho,Nkosi,Head of Compliance,Swiftio8,swiftio8.example,South Africa,BaaS / infra,ACC0524,D,sipho.nkosi@swiftio8.example,+27099086974,0.638,0
+C00962,David,Garcia,Head of Risk & Fraud,Payrail4,payrail4.example,US,Remittance,ACC0481,A,david.garcia@payrail4.example,+12036739036,0.662,0
+C00433,Funmi,Bello,MLRO,Bridgebase6,bridgebase6.example,Nigeria,BaaS / infra,ACC0217,D,funmi.bello@bridgebase6.example,+2346840640825,0.77,0
+C00507,Mateo,Dubois,Head of Partnerships,Novarail4,novarail4.example,EU,Neobank,ACC0254,C,mateo.dubois@novarail4.example,+497243266965,0.296,1
+C01174,Achieng,Odhiambo,Payments Operations Lead,Lumenly7,lumenly7.example,Kenya,Remittance,ACC0587,C,achieng.odhiambo@lumenly7.example,+254924414175,0.624,0
+C00753,Naledi,Mokoena,Payments Operations Lead,Paypay6,paypay6.example,South Africa,BaaS / infra,ACC0377,D,naledi.mokoena@paypay6.example,+27249092956,0.783,0
+C00552,Njeri,Odhiambo,Head of Partnerships,Swiftgrid,swiftgrid.example,Kenya,Cross-border payments,ACC0276,B,njeri.odhiambo@swiftgrid.example,+254711182098,0.293,0
+C00344,Naledi,Nkosi,Head of Risk & Fraud,Lumenstack3,lumenstack3.example,South Africa,Crypto on/off-ramp,ACC0172,D,naledi.nkosi@lumenstack3.example,+27760266838,0.38,0
+C00651,Zanele,Nkosi,Head of Compliance,Coralwire2,coralwire2.example,South Africa,Remittance,ACC0326,C,zanele.nkosi@coralwire2.example,+27525456763,0.792,0
+C00994,Diego,Silva,Head of Partnerships,Lumengrid3,lumengrid3.example,LatAm,Remittance,ACC0497,D,diego.silva@lumengrid3.example,+523740761808,0.615,1
+C01219,Kamau,Kariuki,Payments Operations Lead,Kiteflow3,kiteflow3.example,Kenya,Cross-border payments,ACC0129,A,kamau.kariuki@kiteflow3.example,+254500346721,0.606,0
+C01129,Ifeanyi,Balogun,Head of Risk & Fraud,Ledgerflow3,ledgerflow3.example,Nigeria,Merchant acquiring,ACC0565,C,ifeanyi.balogun@ledgerflow3.example,+2348111600031,0.912,1
+C00283,Tunde,Eze,COO,Novastack,novastack.example,Nigeria,Crypto on/off-ramp,ACC0142,B,tunde.eze@novastack.example,+2340394809319,0.913,1
+C00795,Ngozi,Balogun,Head of Compliance,Kitebase,kitebase.example,Nigeria,Merchant acquiring,ACC0398,B,ngozi.balogun@kitebase.example,+2348297030508,1.0,0
+C01030,Zanele,Dlamini,Head of Risk & Fraud,Arcwire2,arcwire2.example,South Africa,BaaS / infra,ACC0515,D,zanele.dlamini@arcwire2.example,+27774889800,0.807,0
+C01242,Yaw,Asante,Chief Compliance Officer,Vaultflow3,vaultflow3.example,Ghana,Remittance,ACC0358,B,yaw.asante@vaultflow3.example,+233313145363,0.203,0
+C00308,Oliver,Jones,Head of Compliance,Coralhub,coralhub.example,UK,Cross-border payments,ACC0154,C,oliver.jones@coralhub.example,+44004056961,0.803,1
+C00090,Lucas,Silva,MLRO,Ledgerbase5,ledgerbase5.example,LatAm,BaaS / infra,ACC0045,C,lucas.silva@ledgerbase5.example,+526345052244,0.933,0
+C00523,Amelia,Taylor,Head of Risk & Fraud,Payhub3,payhub3.example,UK,Remittance,ACC0262,A,amelia.taylor@payhub3.example,+44471841665,1.0,0
+C00737,Kwame,Appiah,Payments Operations Lead,Bridgefi5,bridgefi5.example,Ghana,Merchant acquiring,ACC0369,D,kwame.appiah@bridgefi5.example,+233363333209,0.864,0
+C00465,Ama,Mensah,MLRO,Lumenio9,lumenio9.example,Ghana,Crypto on/off-ramp,ACC0233,D,ama.mensah@lumenio9.example,+233529659692,0.438,0
+C00574,Kamau,Kiptoo,VP Growth,Lumenio6,lumenio6.example,Kenya,Neobank,ACC0287,C,kamau.kiptoo@lumenio6.example,+254050157492,0.878,0
+C01144,Valentina,Hernandez,MLRO,Novahub8,novahub8.example,LatAm,Cross-border payments,ACC0572,C,valentina.hernandez@novahub8.example,+522741906930,0.515,0
+C00837,Isla,Smith,Head of Compliance,Bridgeio2,bridgeio2.example,UK,BaaS / infra,ACC0419,D,isla.smith@bridgeio2.example,+44704672918,0.326,0
+C00914,Valentina,Silva,Chief Compliance Officer,Fluxio7,fluxio7.example,LatAm,Neobank,ACC0457,C,valentina.silva@fluxio7.example,+529975049194,1.0,0
+C00541,Kamau,Mutua,Head of Compliance,Vaultfi2,vaultfi2.example,Kenya,Merchant acquiring,ACC0271,C,kamau.mutua@vaultfi2.example,+254713733639,0.288,0
+C00774,Lucas,Hernandez,Head of Compliance,Kitepay8,kitepay8.example,LatAm,Neobank,ACC0387,C,lucas.hernandez@kitepay8.example,+522220585310,1.0,1
+C00667,Clara,Jansen,Head of Partnerships,Paypay3,paypay3.example,EU,Merchant acquiring,ACC0334,B,clara.jansen@paypay3.example,+490365059930,0.438,0
+C00980,Santiago,Hernandez,Head of Risk & Fraud,Arcflow5,arcflow5.example,LatAm,Merchant acquiring,ACC0490,D,santiago.hernandez@arcflow5.example,+520252803976,0.411,0
+C00642,Kwame,Asante,VP Growth,Lumengrid8,lumengrid8.example,Ghana,Remittance,ACC0321,D,kwame.asante@lumengrid8.example,+233837616526,1.0,0
+C00496,Sipho,Dlamini,Payments Operations Lead,Kitehub,kitehub.example,South Africa,BaaS / infra,ACC0248,C,sipho.dlamini@kitehub.example,+27688738200,0.427,0
+C00139,Aisha,Johnson,MLRO,Orbitio,orbitio.example,US,Cross-border payments,ACC0070,D,aisha.johnson@orbitio.example,+18901509579,0.722,0
+C00503,Isla,Taylor,MLRO,Coralhub6,coralhub6.example,UK,Merchant acquiring,ACC0252,B,isla.taylor@coralhub6.example,+44090559934,0.943,0
+C00181,Kamau,Wambui,Payments Operations Lead,Bridgefi,bridgefi.example,Kenya,Remittance,ACC0091,C,kamau.wambui@bridgefi.example,+254215073213,0.331,0
+C00539,George,Brown,Payments Operations Lead,Arcio4,arcio4.example,UK,Cross-border payments,ACC0270,D,george.brown@arcio4.example,+44511087636,0.843,0
+C00949,Njeri,Odhiambo,Head of Compliance,Ledgerfi9,ledgerfi9.example,Kenya,Merchant acquiring,ACC0475,B,njeri.odhiambo@ledgerfi9.example,+254852175489,0.661,0
+C00721,Wanjiru,Mutua,Payments Operations Lead,Vaulthub9,vaulthub9.example,Kenya,Cross-border payments,ACC0361,B,wanjiru.mutua@vaulthub9.example,+254846410232,0.857,0
+C00594,Emeka,Nwosu,Head of Risk & Fraud,Ledgerpay8,ledgerpay8.example,Nigeria,Crypto on/off-ramp,ACC0297,B,emeka.nwosu@ledgerpay8.example,+2340762241482,0.482,0
+C00870,Emeka,Okafor,COO,Lumenstack5,lumenstack5.example,Nigeria,Merchant acquiring,ACC0435,D,emeka.okafor@lumenstack5.example,+2345162400124,0.784,0
+C00724,James,Chen,COO,Peakwire2,peakwire2.example,US,Cross-border payments,ACC0362,D,james.chen@peakwire2.example,+12564689108,0.4,1
+C00341,Ifeanyi,Okonkwo,Head of Partnerships,Fluxrail7,fluxrail7.example,Nigeria,Remittance,ACC0171,B,ifeanyi.okonkwo@fluxrail7.example,+2344664109360,1.0,0
+C01095,Yaw,Asante,COO,Mintgrid7,mintgrid7.example,Ghana,Neobank,ACC0548,D,yaw.asante@mintgrid7.example,+233779466266,1.0,0
+C00127,Ifeanyi,Adebayo,VP Growth,Ledgerwire,ledgerwire.example,Nigeria,BaaS / infra,ACC0064,A,ifeanyi.adebayo@ledgerwire.example,+2346396019230,0.862,0
+C00526,Michael,Garcia,Head of Partnerships,Ledgerflow,ledgerflow.example,US,Crypto on/off-ramp,ACC0263,D,michael.garcia@ledgerflow.example,+18076770675,0.986,0
+C00369,Sipho,Mokoena,Head of Compliance,Peakpay,peakpay.example,South Africa,Remittance,ACC0185,C,sipho.mokoena@peakpay.example,+27406301405,0.663,1
+C00080,Zainab,Adeyemi,Chief Compliance Officer,Arcgrid,arcgrid.example,Nigeria,Merchant acquiring,ACC0040,A,zainab.adeyemi@arcgrid.example,+2342785790306,0.679,0
+C00556,Mateo,Rossi,Head of Risk & Fraud,Mintflow9,mintflow9.example,EU,Remittance,ACC0278,D,mateo.rossi@mintflow9.example,+495378048012,1.0,0
+C00469,Santiago,Hernandez,Payments Operations Lead,Fluxpay,fluxpay.example,LatAm,Merchant acquiring,ACC0235,C,santiago.hernandez@fluxpay.example,+527853539006,0.75,0
+C00880,Harry,Patel,Chief Compliance Officer,Vaultgrid6,vaultgrid6.example,UK,Cross-border payments,ACC0440,B,harry.patel@vaultgrid6.example,+44364755635,0.761,1
+C00201,Kemi,Balogun,MLRO,Orbitpay,orbitpay.example,Nigeria,Neobank,ACC0101,C,kemi.balogun@orbitpay.example,+2349797265840,0.622,0
+C01003,Mariana,Costa,MLRO,Bridgerail9,bridgerail9.example,LatAm,Cross-border payments,ACC0502,D,mariana.costa@bridgerail9.example,+522266308062,0.789,0
+C00070,Akosua,Asante,COO,Bridgely,bridgely.example,Ghana,Merchant acquiring,ACC0035,D,akosua.asante@bridgely.example,+233490905287,0.549,0
+C00185,Kamau,Kiptoo,Head of Risk & Fraud,Fluxhub8,fluxhub8.example,Kenya,Cross-border payments,ACC0093,D,kamau.kiptoo@fluxhub8.example,+254507059761,0.789,0
+C00149,Michael,Johnson,MLRO,Lumenlabs,lumenlabs.example,US,Remittance,ACC0075,D,michael.johnson@lumenlabs.example,+10595856299,0.547,0
+C00491,Michael,Davis,Chief Compliance Officer,Bridgely9,bridgely9.example,US,Crypto on/off-ramp,ACC0246,A,michael.davis@bridgely9.example,+13070822806,0.741,1
+C01191,Naledi,Botha,VP Growth,Lumenio8,lumenio8.example,South Africa,Crypto on/off-ramp,ACC0596,C,naledi.botha@lumenio8.example,+27559837968,0.788,0
+C00449,Segun,Balogun,COO,Mintfi6,mintfi6.example,Nigeria,Merchant acquiring,ACC0225,C,segun.balogun@mintfi6.example,+2343012264572,1.0,0
+C00520,Efua,Owusu,Payments Operations Lead,Novastack9,novastack9.example,Ghana,BaaS / infra,ACC0260,A,efua.owusu@novastack9.example,+233821521640,0.935,0
+C00702,Sofia,Garcia,VP Growth,Lumenpay5,lumenpay5.example,US,Merchant acquiring,ACC0351,B,sofia.garcia@lumenpay5.example,+14537400298,0.521,0
+C00929,Kamau,Odhiambo,MLRO,Kitefi2,kitefi2.example,Kenya,Remittance,ACC0465,C,kamau.odhiambo@kitefi2.example,+254746202597,0.642,0
+C01045,Mateo,Dubois,Head of Compliance,Coralstack4,coralstack4.example,EU,Cross-border payments,ACC0523,D,mateo.dubois@coralstack4.example,+490010378424,0.731,0
+C00103,Jonas,Müller,Payments Operations Lead,Swiftflow,swiftflow.example,EU,Crypto on/off-ramp,ACC0052,A,jonas.muller@swiftflow.example,+494453428260,0.999,0
+C00271,Wanjiru,Kiptoo,Chief Compliance Officer,Fluxly7,fluxly7.example,Kenya,Neobank,ACC0136,B,wanjiru.kiptoo@fluxly7.example,+254152688937,0.992,0
+C00239,Zainab,Okafor,Payments Operations Lead,Arcbase9,arcbase9.example,Nigeria,Merchant acquiring,ACC0120,B,zainab.okafor@arcbase9.example,+2348823134897,0.675,1
+C00010,Wanjiru,Mutua,Head of Risk & Fraud,Ledgerrail,ledgerrail.example,Kenya,Remittance,ACC0005,B,wanjiru.mutua@ledgerrail.example,+254142207097,0.734,0
+C00674,Segun,Adeyemi,Head of Compliance,Bridgelabs4,bridgelabs4.example,Nigeria,Remittance,ACC0337,D,segun.adeyemi@bridgelabs4.example,+2347997533704,1.0,0
+C00952,Lucas,Rodriguez,Payments Operations Lead,Bridgegrid,bridgegrid.example,LatAm,Merchant acquiring,ACC0476,C,lucas.rodriguez@bridgegrid.example,+525631963458,0.409,0
+C01055,Aisha,Chen,Chief Compliance Officer,Bridgepay5,bridgepay5.example,US,Crypto on/off-ramp,ACC0528,C,aisha.chen@bridgepay5.example,+10482736950,0.97,0
+C00529,Zanele,Nkosi,Payments Operations Lead,Peakio5,peakio5.example,South Africa,Remittance,ACC0265,D,zanele.nkosi@peakio5.example,+27404659142,0.766,0
+C00892,Sofia,Garcia,Head of Risk & Fraud,Swiftly8,swiftly8.example,US,Neobank,ACC0446,D,sofia.garcia@swiftly8.example,+17154754634,0.697,0
+C01180,Wanjiru,Mutua,Payments Operations Lead,Fluxrail2,fluxrail2.example,Kenya,Remittance,ACC0590,D,wanjiru.mutua@fluxrail2.example,+254130577243,0.798,0
+C00359,Tunde,Okafor,Payments Operations Lead,Paylabs,paylabs.example,Nigeria,Remittance,ACC0180,D,tunde.okafor@paylabs.example,+2340244954689,1.0,0
+C00746,Sofia,Miller,Payments Operations Lead,Novawire7,novawire7.example,US,Crypto on/off-ramp,ACC0373,C,sofia.miller@novawire7.example,+15761243184,0.578,0
+C00590,Amelia,Jones,Head of Compliance,Ledgergrid7,ledgergrid7.example,UK,Cross-border payments,ACC0295,C,amelia.jones@ledgergrid7.example,+44950965701,0.911,0
+C00799,Michael,Miller,Head of Partnerships,Lumenlabs5,lumenlabs5.example,US,Crypto on/off-ramp,ACC0400,D,michael.miller@lumenlabs5.example,+14020511240,0.973,0
+C00790,Kemi,Eze,MLRO,Mintfi4,mintfi4.example,Nigeria,BaaS / infra,ACC0395,C,kemi.eze@mintfi4.example,+2349028148033,0.557,0
+C00423,Valentina,Costa,Head of Risk & Fraud,Mintstack9,mintstack9.example,LatAm,Merchant acquiring,ACC0212,A,valentina.costa@mintstack9.example,+520316036618,0.641,0
+C00871,Santiago,Rodriguez,Chief Compliance Officer,Orbitlabs,orbitlabs.example,LatAm,Crypto on/off-ramp,ACC0436,D,santiago.rodriguez@orbitlabs.example,+521223852826,0.468,0
+C00330,Mateo,Rossi,MLRO,Orbitflow,orbitflow.example,EU,Merchant acquiring,ACC0165,C,mateo.rossi@orbitflow.example,+493984487937,1.0,1
+C00697,Sipho,van der Merwe,VP Growth,Swiftflow8,swiftflow8.example,South Africa,Crypto on/off-ramp,ACC0349,D,sipho.vandermerwe@swiftflow8.example,+27242687556,0.475,0
+C00440,Otieno,Kariuki,Head of Compliance,Ledgerrail3,ledgerrail3.example,Kenya,Remittance,ACC0220,D,otieno.kariuki@ledgerrail3.example,+254201826900,1.0,0
+C00593,Tunde,Okonkwo,COO,Ledgerpay8,ledgerpay8.example,Nigeria,Crypto on/off-ramp,ACC0297,B,tunde.okonkwo@ledgerpay8.example,+2340973657833,0.824,0
+C00194,James,Johnson,Head of Partnerships,Lumenfi,lumenfi.example,US,Cross-border payments,ACC0097,D,james.johnson@lumenfi.example,+10870973565,0.258,1
+C00591,Amaka,Nwosu,Head of Compliance,Coralfi8,coralfi8.example,Nigeria,BaaS / infra,ACC0296,D,amaka.nwosu@coralfi8.example,+2348791244648,1.0,0
+C00601,Emily,Chen,Payments Operations Lead,Lumenstack9,lumenstack9.example,US,Neobank,ACC0301,D,emily.chen@lumenstack9.example,+19463839920,0.884,0
+C00147,Emily,Miller,MLRO,Orbitly,orbitly.example,US,Remittance,ACC0074,D,emily.miller@orbitly.example,+19009464626,0.928,0
+C01056,Sofia,Davis,Head of Compliance,Bridgepay5,bridgepay5.example,US,Crypto on/off-ramp,ACC0528,C,sofia.davis@bridgepay5.example,+10779333745,0.351,0
+C00106,Sofia,Williams,VP Growth,Coralbase,coralbase.example,US,Merchant acquiring,ACC0053,A,sofia.williams@coralbase.example,+16232347735,0.459,0
+C00813,Mwangi,Wambui,Payments Operations Lead,Swiftrail9,swiftrail9.example,Kenya,Crypto on/off-ramp,ACC0407,C,mwangi.wambui@swiftrail9.example,+254206315428,0.634,0
+C00027,James,Miller,Head of Partnerships,Novarail,novarail.example,US,Neobank,ACC0014,D,james.miller@novarail.example,+16954913173,1.0,0
+C00932,Sofia,Davis,Chief Compliance Officer,Mintwire,mintwire.example,US,Remittance,ACC0466,D,sofia.davis@mintwire.example,+17367801513,0.527,0
+C01059,Emily,Johnson,Head of Risk & Fraud,Vaultlabs7,vaultlabs7.example,US,BaaS / infra,ACC0530,D,emily.johnson@vaultlabs7.example,+10679693632,1.0,0
+C00033,Jonas,Novak,VP Growth,Mintstack,mintstack.example,EU,Crypto on/off-ramp,ACC0017,D,jonas.novak@mintstack.example,+494234217178,1.0,0
+C00438,Camila,Hernandez,Head of Risk & Fraud,Mintpay,mintpay.example,LatAm,Remittance,ACC0219,C,camila.hernandez@mintpay.example,+521429134545,0.87,0
+C00621,Valentina,Silva,Chief Compliance Officer,Peaklabs6,peaklabs6.example,LatAm,Cross-border payments,ACC0311,A,valentina.silva@peaklabs6.example,+524534055398,0.42,1
+C00155,Michael,Chen,Head of Risk & Fraud,Kiteflow,kiteflow.example,US,Neobank,ACC0078,B,michael.chen@kiteflow.example,+13749246791,0.967,0
+C01108,Akosua,Appiah,Payments Operations Lead,Ledgerpay3,ledgerpay3.example,Ghana,Crypto on/off-ramp,ACC0554,D,akosua.appiah@ledgerpay3.example,+233661791459,1.0,1
+C00522,Isla,Patel,Head of Risk & Fraud,Vaultgrid7,vaultgrid7.example,UK,Remittance,ACC0261,D,isla.patel@vaultgrid7.example,+44094753655,0.974,0
+C01128,Kemi,Bello,Head of Risk & Fraud,Paypay2,paypay2.example,Nigeria,Merchant acquiring,ACC0564,D,kemi.bello@paypay2.example,+2343435731810,1.0,0
+C00177,Chidi,Adebayo,MLRO,Novafi4,novafi4.example,Nigeria,Neobank,ACC0089,C,chidi.adebayo@novafi4.example,+2348293988970,0.836,1
+C00050,Efua,Mensah,Chief Compliance Officer,Arclabs8,arclabs8.example,Ghana,Neobank,ACC0025,B,efua.mensah@arclabs8.example,+233164067947,0.951,0
+C00798,Emeka,Nwosu,Head of Risk & Fraud,Ledgerly8,ledgerly8.example,Nigeria,Neobank,ACC0399,B,emeka.nwosu@ledgerly8.example,+2340522926093,0.879,0
+C00153,Camila,Rodriguez,Head of Compliance,Novalabs,novalabs.example,LatAm,Remittance,ACC0077,A,camila.rodriguez@novalabs.example,+529035069648,0.919,1
+C00053,Emma,Dubois,VP Growth,Novafi,novafi.example,EU,Merchant acquiring,ACC0027,D,emma.dubois@novafi.example,+493808603878,0.509,1
+C00809,Mariana,Hernandez,COO,Novapay,novapay.example,LatAm,Cross-border payments,ACC0405,C,mariana.hernandez@novapay.example,+529712465044,0.659,0
+C00696,Lerato,van der Merwe,VP Growth,Bridgewire4,bridgewire4.example,South Africa,BaaS / infra,ACC0348,D,lerato.vandermerwe@bridgewire4.example,+27846253284,0.762,0
+C00058,Zanele,Mokoena,Head of Partnerships,Payio3,payio3.example,South Africa,Remittance,ACC0029,D,zanele.mokoena@payio3.example,+27202103458,0.619,0
+C00930,Kamau,Wambui,Head of Compliance,Kitefi2,kitefi2.example,Kenya,Remittance,ACC0465,C,kamau.wambui@kitefi2.example,+254386609546,0.568,0
+C01133,Sofie,Rossi,Payments Operations Lead,Novarail2,novarail2.example,EU,Crypto on/off-ramp,ACC0567,D,sofie.rossi@novarail2.example,+492890320867,0.599,0
+C00279,Tunde,Okonkwo,Head of Partnerships,Corallabs3,corallabs3.example,Nigeria,Merchant acquiring,ACC0140,C,tunde.okonkwo@corallabs3.example,+2344713036939,0.542,0
+C00575,Yaw,Owusu,MLRO,Arcstack9,arcstack9.example,Ghana,Remittance,ACC0288,B,yaw.owusu@arcstack9.example,+233633817488,0.855,0
+C00528,Thabo,Botha,COO,Ledgerhub,ledgerhub.example,South Africa,Crypto on/off-ramp,ACC0264,C,thabo.botha@ledgerhub.example,+27245629407,1.0,0
+C00995,Lucas,Hernandez,Head of Partnerships,Arcwire8,arcwire8.example,LatAm,BaaS / infra,ACC0498,A,lucas.hernandez@arcwire8.example,+528146024154,0.612,0
+C01170,Akosua,Appiah,Chief Compliance Officer,Swiftgrid5,swiftgrid5.example,Ghana,BaaS / infra,ACC0585,A,akosua.appiah@swiftgrid5.example,+233035354086,0.954,0
+C00718,Pieter,Nkosi,Head of Compliance,Fluxfi4,fluxfi4.example,South Africa,Crypto on/off-ramp,ACC0359,A,pieter.nkosi@fluxfi4.example,+27279626051,0.501,0
+C00293,Kwame,Asante,Head of Partnerships,Bridgefi9,bridgefi9.example,Ghana,BaaS / infra,ACC0147,C,kwame.asante@bridgefi9.example,+233992868567,0.225,0
+C00048,Achieng,Kariuki,Head of Risk & Fraud,Orbitgrid,orbitgrid.example,Kenya,Crypto on/off-ramp,ACC0024,D,achieng.kariuki@orbitgrid.example,+254161670765,0.863,1
+C00406,Santiago,Silva,Payments Operations Lead,Peakio2,peakio2.example,LatAm,Cross-border payments,ACC0203,B,santiago.silva@peakio2.example,+522571656156,0.501,0
+C00453,Kwame,Asante,Payments Operations Lead,Ledgergrid,ledgergrid.example,Ghana,Neobank,ACC0227,D,kwame.asante@ledgergrid.example,+233552720631,0.913,0
+C00196,Priya,Smith,Payments Operations Lead,Mintrail,mintrail.example,UK,Neobank,ACC0098,D,priya.smith@mintrail.example,+44492515150,1.0,0
+C00893,Kamau,Wambui,MLRO,Arcstack5,arcstack5.example,Kenya,Merchant acquiring,ACC0447,D,kamau.wambui@arcstack5.example,+254395926925,0.85,0
+C00717,Pieter,Dlamini,Payments Operations Lead,Fluxfi4,fluxfi4.example,South Africa,Crypto on/off-ramp,ACC0359,A,pieter.dlamini@fluxfi4.example,+27122699054,1.0,0
+C00777,Amaka,Okonkwo,Head of Risk & Fraud,Paypay7,paypay7.example,Nigeria,Crypto on/off-ramp,ACC0389,C,amaka.okonkwo@paypay7.example,+2342004328247,0.665,0
+C00441,George,Patel,Chief Compliance Officer,Vaultio,vaultio.example,UK,Crypto on/off-ramp,ACC0221,C,george.patel@vaultio.example,+44202332201,0.734,0
+C00277,Lukas,Schmidt,Chief Compliance Officer,Minthub,minthub.example,EU,Cross-border payments,ACC0139,D,lukas.schmidt@minthub.example,+497079878584,0.528,1
+C00318,Ifeanyi,Nwosu,Head of Partnerships,Payfi3,payfi3.example,Nigeria,Merchant acquiring,ACC0159,D,ifeanyi.nwosu@payfi3.example,+2344477611188,1.0,1
+C00315,Priya,Brown,Chief Compliance Officer,Coralrail4,coralrail4.example,UK,Crypto on/off-ramp,ACC0158,C,priya.brown@coralrail4.example,+44821973669,0.704,0
+C00395,Akosua,Owusu,Head of Compliance,Paybase,paybase.example,Ghana,Remittance,ACC0198,C,akosua.owusu@paybase.example,+233011284176,0.881,0
+C00132,Efua,Appiah,Head of Compliance,Vaultgrid,vaultgrid.example,Ghana,Cross-border payments,ACC0066,D,efua.appiah@vaultgrid.example,+233361955974,0.685,0
+C00659,Lukas,Jansen,Head of Compliance,Bridgewire8,bridgewire8.example,EU,Neobank,ACC0330,D,lukas.jansen@bridgewire8.example,+498053727982,0.965,0
+C00749,Akosua,Asante,VP Growth,Swiftpay,swiftpay.example,Ghana,Neobank,ACC0375,D,akosua.asante@swiftpay.example,+233385324469,0.679,0
+C00022,Lerato,Botha,Head of Compliance,Arcpay,arcpay.example,South Africa,Neobank,ACC0011,C,lerato.botha@arcpay.example,+27312379655,0.655,1
+C00122,George,Jones,COO,Swiftly,swiftly.example,UK,Merchant acquiring,ACC0061,B,george.jones@swiftly.example,+44051438710,0.967,1
+C00822,Funmi,Eze,Head of Risk & Fraud,Swiftstack5,swiftstack5.example,Nigeria,Crypto on/off-ramp,ACC0411,C,funmi.eze@swiftstack5.example,+2343109892471,0.257,0
+C00714,Camila,Hernandez,Head of Risk & Fraud,Kitely6,kitely6.example,LatAm,BaaS / infra,ACC0357,C,camila.hernandez@kitely6.example,+522250293836,0.367,0
+C00252,Yaw,Appiah,Head of Risk & Fraud,Novaly3,novaly3.example,Ghana,Cross-border payments,ACC0126,B,yaw.appiah@novaly3.example,+233540063168,1.0,0
+C00394,Diego,Hernandez,COO,Fluxbase,fluxbase.example,LatAm,Cross-border payments,ACC0197,D,diego.hernandez@fluxbase.example,+522905378364,0.423,1
+C01233,Valentina,Costa,Head of Risk & Fraud,Novastack2,novastack2.example,LatAm,Remittance,ACC0517,B,valentina.costa@novastack2.example,+521845736816,0.31,0
+C01205,David,Williams,VP Growth,Lumenlabs,lumenlabs.example,US,Remittance,ACC0075,D,david.williams@lumenlabs.example,+17370180236,0.631,0
+C00985,Amaka,Adebayo,Head of Compliance,Ledgerbase2,ledgerbase2.example,Nigeria,Cross-border payments,ACC0493,B,amaka.adebayo@ledgerbase2.example,+2345590681166,0.958,0
+C00189,Kofi,Asante,Head of Compliance,Coralwire,coralwire.example,Ghana,Cross-border payments,ACC0095,C,kofi.asante@coralwire.example,+233536416709,0.443,0
+C01159,Clara,Rossi,Chief Compliance Officer,Vaultrail3,vaultrail3.example,EU,Crypto on/off-ramp,ACC0580,C,clara.rossi@vaultrail3.example,+497250742439,0.577,0
+C00475,Camila,Silva,Chief Compliance Officer,Orbitly4,orbitly4.example,LatAm,Remittance,ACC0238,C,camila.silva@orbitly4.example,+526579803263,0.611,0
+C00564,Achieng,Kiptoo,MLRO,Peaklabs8,peaklabs8.example,Kenya,Crypto on/off-ramp,ACC0282,C,achieng.kiptoo@peaklabs8.example,+254758106851,1.0,1
+C01075,Njeri,Kariuki,Chief Compliance Officer,Coralgrid8,coralgrid8.example,Kenya,BaaS / infra,ACC0538,B,njeri.kariuki@coralgrid8.example,+254418487480,0.949,0
+C00913,Lucas,Costa,MLRO,Fluxio7,fluxio7.example,LatAm,Neobank,ACC0457,C,lucas.costa@fluxio7.example,+524905249302,0.459,0
+C00802,Clara,Novak,Head of Risk & Fraud,Paywire9,paywire9.example,EU,BaaS / infra,ACC0401,D,clara.novak@paywire9.example,+496105667514,0.851,0
+C01210,Lukas,Jansen,COO,Orbitrail2,orbitrail2.example,EU,Cross-border payments,ACC0315,C,lukas.jansen@orbitrail2.example,+493456006238,0.518,0
+C00864,Sofia,Davis,Payments Operations Lead,Mintbase,mintbase.example,US,BaaS / infra,ACC0432,D,sofia.davis@mintbase.example,+17106983710,0.701,1
+C00031,Mateo,Jansen,Head of Compliance,Kitefi,kitefi.example,EU,Merchant acquiring,ACC0016,D,mateo.jansen@kitefi.example,+492838330145,0.833,1
+C00256,Pieter,van der Merwe,Head of Partnerships,Paygrid3,paygrid3.example,South Africa,Neobank,ACC0128,C,pieter.vandermerwe@paygrid3.example,+27667072482,0.738,0
+C01230,Clara,Müller,Head of Partnerships,Kiterail9,kiterail9.example,EU,Crypto on/off-ramp,ACC0429,D,clara.muller@kiterail9.example,+493738097185,1.0,0
+C01068,Santiago,Rodriguez,Chief Compliance Officer,Fluxio6,fluxio6.example,LatAm,Cross-border payments,ACC0534,C,santiago.rodriguez@fluxio6.example,+525239797146,0.322,0
+C00223,Akosua,Appiah,Payments Operations Lead,Orbitly2,orbitly2.example,Ghana,Remittance,ACC0112,B,akosua.appiah@orbitly2.example,+233528785926,0.854,0
+C00243,Tunde,Adeyemi,MLRO,Arcbase8,arcbase8.example,Nigeria,Merchant acquiring,ACC0122,D,tunde.adeyemi@arcbase8.example,+2344021458928,0.38,0
+C01245,David,Williams,COO,Payflow4,payflow4.example,US,Merchant acquiring,ACC0368,C,david.williams@payflow4.example,+11393300448,1.0,0
+C00940,Michael,Garcia,Head of Compliance,Novagrid2,novagrid2.example,US,Neobank,ACC0470,D,michael.garcia@novagrid2.example,+17257211403,0.996,1
+C00457,James,Chen,Payments Operations Lead,Payfi9,payfi9.example,US,BaaS / infra,ACC0229,D,james.chen@payfi9.example,+13828465516,0.375,0
+C01150,Emma,Müller,Chief Compliance Officer,Fluxly9,fluxly9.example,EU,BaaS / infra,ACC0575,A,emma.muller@fluxly9.example,+492136433267,1.0,0
+C01127,Amaka,Eze,VP Growth,Paypay2,paypay2.example,Nigeria,Merchant acquiring,ACC0564,D,amaka.eze@paypay2.example,+2342911151159,0.936,0
+C00860,Wanjiru,Odhiambo,MLRO,Peakly4,peakly4.example,Kenya,BaaS / infra,ACC0430,D,wanjiru.odhiambo@peakly4.example,+254895302127,1.0,0
+C00925,Priya,Taylor,Head of Partnerships,Peakstack2,peakstack2.example,UK,Remittance,ACC0463,D,priya.taylor@peakstack2.example,+44578906589,0.64,0
+C00138,Harry,Taylor,Head of Partnerships,Swiftflow9,swiftflow9.example,UK,Merchant acquiring,ACC0069,D,harry.taylor@swiftflow9.example,+44229275953,1.0,0
+C00191,James,Williams,VP Growth,Payhub4,payhub4.example,US,Merchant acquiring,ACC0096,B,james.williams@payhub4.example,+13377954402,0.284,1
+C00174,Diego,Silva,COO,Orbitbase,orbitbase.example,LatAm,Neobank,ACC0087,D,diego.silva@orbitbase.example,+520725128868,0.793,0
+C00065,Kwame,Mensah,Payments Operations Lead,Novawire,novawire.example,Ghana,BaaS / infra,ACC0033,C,kwame.mensah@novawire.example,+233356584575,0.511,0
+C00945,Sofia,Davis,Head of Compliance,Peakly9,peakly9.example,US,Cross-border payments,ACC0473,A,sofia.davis@peakly9.example,+18918864131,0.814,0
+C00333,Emily,Miller,Head of Partnerships,Payrail2,payrail2.example,US,BaaS / infra,ACC0167,B,emily.miller@payrail2.example,+18856809857,0.768,0
+C00066,Kofi,Boateng,VP Growth,Novawire,novawire.example,Ghana,BaaS / infra,ACC0033,C,kofi.boateng@novawire.example,+233230284325,0.593,0
+C00710,Emily,Johnson,MLRO,Fluxstack,fluxstack.example,US,Remittance,ACC0355,B,emily.johnson@fluxstack.example,+11255212931,0.936,0
+C00237,Clara,Müller,COO,Payio6,payio6.example,EU,Neobank,ACC0119,B,clara.muller@payio6.example,+497944697152,0.855,0
+C00836,Zainab,Okafor,Head of Partnerships,Swiftbase5,swiftbase5.example,Nigeria,Merchant acquiring,ACC0418,C,zainab.okafor@swiftbase5.example,+2345966321235,0.381,0
+C01172,Diego,Rodriguez,Head of Risk & Fraud,Orbitrail9,orbitrail9.example,LatAm,Merchant acquiring,ACC0586,A,diego.rodriguez@orbitrail9.example,+526014833484,0.936,0
+C00643,Tunde,Adebayo,Chief Compliance Officer,Peakwire9,peakwire9.example,Nigeria,Remittance,ACC0322,C,tunde.adebayo@peakwire9.example,+2349054199652,0.521,0
+C00116,Pieter,Mokoena,Head of Compliance,Vaultfi,vaultfi.example,South Africa,Neobank,ACC0058,C,pieter.mokoena@vaultfi.example,+27764799701,1.0,0
+C00598,George,Smith,MLRO,Fluxhub3,fluxhub3.example,UK,BaaS / infra,ACC0299,D,george.smith@fluxhub3.example,+44120161369,0.508,0
+C00758,Valentina,Gonzalez,Payments Operations Lead,Bridgelabs8,bridgelabs8.example,LatAm,Cross-border payments,ACC0379,D,valentina.gonzalez@bridgelabs8.example,+525368505190,1.0,0
+C00259,Harry,Smith,Head of Risk & Fraud,Kitely,kitely.example,UK,Merchant acquiring,ACC0130,A,harry.smith@kitely.example,+44190124209,0.493,0
+C00133,Oliver,Patel,Chief Compliance Officer,Fluxfi,fluxfi.example,UK,Crypto on/off-ramp,ACC0067,B,oliver.patel@fluxfi.example,+44804958752,1.0,1
+C01087,Funmi,Okafor,COO,Arcfi3,arcfi3.example,Nigeria,BaaS / infra,ACC0544,C,funmi.okafor@arcfi3.example,+2343751539402,0.934,0
+C00289,Santiago,Silva,Head of Compliance,Orbitstack5,orbitstack5.example,LatAm,Merchant acquiring,ACC0145,D,santiago.silva@orbitstack5.example,+520526505592,0.298,0
+C00639,Zainab,Okonkwo,VP Growth,Coralbase2,coralbase2.example,Nigeria,Crypto on/off-ramp,ACC0320,D,zainab.okonkwo@coralbase2.example,+2344850566003,1.0,0
+C00681,Priya,Khan,Head of Partnerships,Lumenly,lumenly.example,UK,Remittance,ACC0341,C,priya.khan@lumenly.example,+44366546394,0.953,0
+C00346,Ama,Owusu,Payments Operations Lead,Orbitio2,orbitio2.example,Ghana,Remittance,ACC0173,B,ama.owusu@orbitio2.example,+233086938117,0.966,0
+C00900,Thabo,Dlamini,Head of Compliance,Vaultrail4,vaultrail4.example,South Africa,Merchant acquiring,ACC0450,D,thabo.dlamini@vaultrail4.example,+27895622517,0.989,1
+C01094,Kwame,Mensah,Head of Risk & Fraud,Bridgehub2,bridgehub2.example,Ghana,Cross-border payments,ACC0547,A,kwame.mensah@bridgehub2.example,+233600767547,0.778,0
+C00325,Isla,Jones,Head of Partnerships,Kiteflow4,kiteflow4.example,UK,Neobank,ACC0163,C,isla.jones@kiteflow4.example,+44623948092,0.419,0
+C00254,Michael,Chen,Head of Risk & Fraud,Lumenstack,lumenstack.example,US,Crypto on/off-ramp,ACC0127,C,michael.chen@lumenstack.example,+15670500648,0.851,0
+C00705,Naledi,Botha,MLRO,Bridgebase8,bridgebase8.example,South Africa,Merchant acquiring,ACC0353,B,naledi.botha@bridgebase8.example,+27478177763,0.895,0
+C00131,Yaw,Asante,Head of Compliance,Vaultgrid,vaultgrid.example,Ghana,Cross-border payments,ACC0066,D,yaw.asante@vaultgrid.example,+233656419636,0.416,0
+C00179,Akosua,Appiah,Chief Compliance Officer,Coralfi,coralfi.example,Ghana,Merchant acquiring,ACC0090,D,akosua.appiah@coralfi.example,+233670757859,0.826,0
+C00666,Amelia,Taylor,Head of Partnerships,Arcstack2,arcstack2.example,UK,Cross-border payments,ACC0333,D,amelia.taylor@arcstack2.example,+44282748426,0.871,0
+C01044,Harry,Khan,Chief Compliance Officer,Swiftlabs7,swiftlabs7.example,UK,Neobank,ACC0522,B,harry.khan@swiftlabs7.example,+44073919412,0.776,1
+C01085,Efua,Asante,Head of Partnerships,Ledgerflow7,ledgerflow7.example,Ghana,Neobank,ACC0543,C,efua.asante@ledgerflow7.example,+233220959077,0.84,0
+C00827,Zanele,Mokoena,COO,Archub9,archub9.example,South Africa,Remittance,ACC0414,C,zanele.mokoena@archub9.example,+27639329422,0.404,0
+C00500,Ama,Boateng,Head of Compliance,Vaultrail,vaultrail.example,Ghana,Remittance,ACC0250,A,ama.boateng@vaultrail.example,+233101541638,0.328,0
+C00987,Harry,Smith,VP Growth,Corallabs2,corallabs2.example,UK,BaaS / infra,ACC0494,C,harry.smith@corallabs2.example,+44986514619,0.646,1
+C00300,Kofi,Boateng,MLRO,Kitelabs7,kitelabs7.example,Ghana,Merchant acquiring,ACC0150,D,kofi.boateng@kitelabs7.example,+233513954013,0.989,0
+C01123,Chidi,Okafor,VP Growth,Lumenwire9,lumenwire9.example,Nigeria,Neobank,ACC0562,B,chidi.okafor@lumenwire9.example,+2342796941767,0.578,1
+C00428,Diego,Rodriguez,Chief Compliance Officer,Fluxio4,fluxio4.example,LatAm,BaaS / infra,ACC0214,D,diego.rodriguez@fluxio4.example,+525299198282,0.725,0
+C00163,Achieng,Odhiambo,MLRO,Fluxly5,fluxly5.example,Kenya,Neobank,ACC0082,A,achieng.odhiambo@fluxly5.example,+254068127296,0.807,0
+C00897,Clara,Müller,Head of Risk & Fraud,Bridgelabs3,bridgelabs3.example,EU,Cross-border payments,ACC0449,A,clara.muller@bridgelabs3.example,+492318236494,0.695,0
+C00275,Thabo,Dlamini,COO,Vaultly2,vaultly2.example,South Africa,Cross-border payments,ACC0138,C,thabo.dlamini@vaultly2.example,+27007975373,0.853,0
+C00192,James,Williams,VP Growth,Payhub4,payhub4.example,US,Merchant acquiring,ACC0096,B,james.williams@payhub4.example,+11311481749,0.487,1
+C00068,Emily,Davis,Head of Partnerships,Ledgerlabs,ledgerlabs.example,US,Remittance,ACC0034,C,emily.davis@ledgerlabs.example,+12416525802,0.778,0
+C00600,Lukas,Rossi,Head of Partnerships,Coralpay5,coralpay5.example,EU,Neobank,ACC0300,D,lukas.rossi@coralpay5.example,+491635562018,0.579,0
+C00286,Njeri,Kiptoo,MLRO,Lumenbase,lumenbase.example,Kenya,Cross-border payments,ACC0143,C,njeri.kiptoo@lumenbase.example,+254047887655,1.0,0
+C00032,Sofie,Jansen,MLRO,Kitefi,kitefi.example,EU,Merchant acquiring,ACC0016,D,sofie.jansen@kitefi.example,+492341342384,0.781,1
+C00999,David,Williams,COO,Kitebase5,kitebase5.example,US,Remittance,ACC0500,C,david.williams@kitebase5.example,+15589008178,0.89,0
+C01229,Amelia,Jones,Head of Risk & Fraud,Coralfi9,coralfi9.example,UK,Merchant acquiring,ACC0293,D,amelia.jones@coralfi9.example,+44824342624,0.976,0
+C00356,Kofi,Appiah,COO,Bridgerail,bridgerail.example,Ghana,Merchant acquiring,ACC0178,C,kofi.appiah@bridgerail.example,+233396833235,0.622,0
+C00791,Emily,Johnson,MLRO,Bridgebase4,bridgebase4.example,US,Cross-border payments,ACC0396,A,emily.johnson@bridgebase4.example,+16077215101,0.887,0
+C00650,Lukas,Jansen,VP Growth,Vaulthub4,vaulthub4.example,EU,Remittance,ACC0325,D,lukas.jansen@vaulthub4.example,+498767191986,0.77,0
+C00691,Akosua,Mensah,Payments Operations Lead,Lumengrid7,lumengrid7.example,Ghana,BaaS / infra,ACC0346,A,akosua.mensah@lumengrid7.example,+233296582593,0.925,0
+C00896,Sofia,Miller,COO,Peaklabs7,peaklabs7.example,US,Neobank,ACC0448,C,sofia.miller@peaklabs7.example,+10959922259,0.625,0
+C00928,Santiago,Rodriguez,MLRO,Coralgrid3,coralgrid3.example,LatAm,Merchant acquiring,ACC0464,D,santiago.rodriguez@coralgrid3.example,+522787475322,0.865,0
+C01163,Camila,Silva,MLRO,Coralhub2,coralhub2.example,LatAm,Merchant acquiring,ACC0582,B,camila.silva@coralhub2.example,+528733955674,0.881,1
+C00063,Emeka,Eze,COO,Swifthub6,swifthub6.example,Nigeria,Neobank,ACC0032,A,emeka.eze@swifthub6.example,+2349020281145,0.807,0
+C00143,David,Garcia,Chief Compliance Officer,Ledgerrail5,ledgerrail5.example,US,Merchant acquiring,ACC0072,A,david.garcia@ledgerrail5.example,+18757168839,0.564,0
+C00567,Amelia,Jones,Head of Compliance,Coralrail5,coralrail5.example,UK,Merchant acquiring,ACC0284,A,amelia.jones@coralrail5.example,+44122474816,0.967,0
+C00342,Zainab,Adeyemi,Head of Compliance,Fluxrail7,fluxrail7.example,Nigeria,Remittance,ACC0171,B,zainab.adeyemi@fluxrail7.example,+2345532955028,0.984,0
+C00368,Emeka,Adeyemi,VP Growth,Vaultfi7,vaultfi7.example,Nigeria,Cross-border payments,ACC0184,D,emeka.adeyemi@vaultfi7.example,+2341900248572,0.443,0
+C01152,Kofi,Appiah,COO,Ledgerrail8,ledgerrail8.example,Ghana,Merchant acquiring,ACC0576,B,kofi.appiah@ledgerrail8.example,+233383647565,0.358,0
+C00004,Diego,Silva,MLRO,Novaly,novaly.example,LatAm,BaaS / infra,ACC0002,D,diego.silva@novaly.example,+526997740143,0.723,0
+C00249,Kamau,Kiptoo,Chief Compliance Officer,Arcio,arcio.example,Kenya,Cross-border payments,ACC0125,B,kamau.kiptoo@arcio.example,+254071607012,0.784,0
+C00158,Emeka,Bello,Head of Partnerships,Mintly,mintly.example,Nigeria,Crypto on/off-ramp,ACC0079,D,emeka.bello@mintly.example,+2343578923299,0.495,0
+C00393,Diego,Hernandez,VP Growth,Fluxbase,fluxbase.example,LatAm,Cross-border payments,ACC0197,D,diego.hernandez@fluxbase.example,+528207417881,0.96,1
+C01203,Pieter,Nkosi,COO,Ledgerhub,ledgerhub.example,South Africa,Crypto on/off-ramp,ACC0264,C,pieter.nkosi@ledgerhub.example,+27880543952,0.733,0
+C00248,Amaka,Okonkwo,Chief Compliance Officer,Kitelabs,kitelabs.example,Nigeria,Cross-border payments,ACC0124,D,amaka.okonkwo@kitelabs.example,+2344263174676,1.0,0
+C01199,Michael,Chen,Head of Partnerships,Swiftly5,swiftly5.example,US,Crypto on/off-ramp,ACC0600,C,michael.chen@swiftly5.example,+12374219978,0.877,0
+C00200,Harry,Taylor,Head of Risk & Fraud,Lumenwire8,lumenwire8.example,UK,Neobank,ACC0100,B,harry.taylor@lumenwire8.example,+44851654924,0.239,0
+C01138,Diego,Gonzalez,Chief Compliance Officer,Corally,corally.example,LatAm,BaaS / infra,ACC0569,D,diego.gonzalez@corally.example,+524594140683,0.566,0
+C00336,Camila,Costa,Head of Partnerships,Lumenflow,lumenflow.example,LatAm,Crypto on/off-ramp,ACC0168,C,camila.costa@lumenflow.example,+521689899681,1.0,0
+C00863,Emily,Williams,COO,Mintbase,mintbase.example,US,BaaS / infra,ACC0432,D,emily.williams@mintbase.example,+17042947980,0.932,1
+C01111,Tunde,Okonkwo,Head of Partnerships,Fluxwire4,fluxwire4.example,Nigeria,Crypto on/off-ramp,ACC0556,B,tunde.okonkwo@fluxwire4.example,+2346990107870,0.528,1
+C01090,Akosua,Owusu,Payments Operations Lead,Arcio5,arcio5.example,Ghana,Cross-border payments,ACC0545,D,akosua.owusu@arcio5.example,+233085708332,0.817,0
+C00762,Achieng,Mutua,Head of Compliance,Lumenrail4,lumenrail4.example,Kenya,Cross-border payments,ACC0381,B,achieng.mutua@lumenrail4.example,+254342605844,0.96,0
+C01160,Jonas,Müller,Head of Compliance,Vaultrail3,vaultrail3.example,EU,Crypto on/off-ramp,ACC0580,C,jonas.muller@vaultrail3.example,+491798930579,0.252,0
+C00154,Diego,Silva,Head of Compliance,Novalabs,novalabs.example,LatAm,Remittance,ACC0077,A,diego.silva@novalabs.example,+524444312654,0.298,1
+C00921,Amelia,Jones,COO,Bridgelabs9,bridgelabs9.example,UK,Merchant acquiring,ACC0461,D,amelia.jones@bridgelabs9.example,+44010778734,0.776,0
+C00072,Priya,Jones,Head of Risk & Fraud,Ledgerfi,ledgerfi.example,UK,BaaS / infra,ACC0036,C,priya.jones@ledgerfi.example,+44857380637,1.0,0
+C01197,Lukas,Novak,COO,Novagrid7,novagrid7.example,EU,BaaS / infra,ACC0599,B,lukas.novak@novagrid7.example,+490802036219,0.987,0
+C00608,Kwame,Mensah,Head of Partnerships,Kitehub6,kitehub6.example,Ghana,BaaS / infra,ACC0304,B,kwame.mensah@kitehub6.example,+233959310172,0.395,0
+C00832,Lukas,Schmidt,Head of Partnerships,Vaultrail2,vaultrail2.example,EU,Neobank,ACC0416,B,lukas.schmidt@vaultrail2.example,+494369032207,0.948,0
+C00616,Oliver,Smith,COO,Coralio7,coralio7.example,UK,BaaS / infra,ACC0308,D,oliver.smith@coralio7.example,+44355871210,1.0,0
+C00018,Michael,Chen,COO,Ledgerly,ledgerly.example,US,Crypto on/off-ramp,ACC0009,D,michael.chen@ledgerly.example,+15761129122,0.95,0
+C00512,Akosua,Appiah,Payments Operations Lead,Swiftflow3,swiftflow3.example,Ghana,Neobank,ACC0256,C,akosua.appiah@swiftflow3.example,+233958954127,0.597,0
+C00272,Mwangi,Odhiambo,MLRO,Fluxly7,fluxly7.example,Kenya,Neobank,ACC0136,B,mwangi.odhiambo@fluxly7.example,+254636172927,0.43,0
+C00082,Mwangi,Wambui,COO,Payly,payly.example,Kenya,BaaS / infra,ACC0041,D,mwangi.wambui@payly.example,+254167205501,0.64,0
+C00170,James,Miller,Head of Partnerships,Novafi2,novafi2.example,US,Remittance,ACC0085,D,james.miller@novafi2.example,+15912496128,0.844,0
+C00483,George,Smith,Chief Compliance Officer,Swiftfi7,swiftfi7.example,UK,Neobank,ACC0242,B,george.smith@swiftfi7.example,+44536731844,0.871,0
+C00615,Amelia,Patel,Chief Compliance Officer,Coralio7,coralio7.example,UK,BaaS / infra,ACC0308,D,amelia.patel@coralio7.example,+44644730100,0.665,0
+C00402,Thabo,Nkosi,Head of Risk & Fraud,Ledgerstack6,ledgerstack6.example,South Africa,Merchant acquiring,ACC0201,D,thabo.nkosi@ledgerstack6.example,+27964868994,0.808,0
+C00779,Pieter,Nkosi,Payments Operations Lead,Mintrail3,mintrail3.example,South Africa,Remittance,ACC0390,D,pieter.nkosi@mintrail3.example,+27206462906,0.527,0
+C01035,Akosua,Owusu,MLRO,Lumenlabs7,lumenlabs7.example,Ghana,BaaS / infra,ACC0518,D,akosua.owusu@lumenlabs7.example,+233563309096,0.977,0
+C00381,Sofia,Miller,MLRO,Orbitfi,orbitfi.example,US,Remittance,ACC0191,D,sofia.miller@orbitfi.example,+19744812620,0.972,0
+C00610,Clara,Müller,MLRO,Arcrail6,arcrail6.example,EU,BaaS / infra,ACC0305,B,clara.muller@arcrail6.example,+496121152434,0.705,0
+C00332,Jonas,Schmidt,COO,Bridgeio9,bridgeio9.example,EU,BaaS / infra,ACC0166,D,jonas.schmidt@bridgeio9.example,+495884141286,0.432,0
+C00422,Priya,Brown,Payments Operations Lead,Orbitstack6,orbitstack6.example,UK,Neobank,ACC0211,D,priya.brown@orbitstack6.example,+44099003977,0.363,0
+C00392,Pieter,Botha,Head of Compliance,Fluxio5,fluxio5.example,South Africa,Merchant acquiring,ACC0196,D,pieter.botha@fluxio5.example,+27966707920,0.469,0
+C00487,Priya,Patel,Chief Compliance Officer,Mintio2,mintio2.example,UK,BaaS / infra,ACC0244,B,priya.patel@mintio2.example,+44705246398,0.8,1
+C00805,Pieter,van der Merwe,COO,Lumenio4,lumenio4.example,South Africa,BaaS / infra,ACC0403,C,pieter.vandermerwe@lumenio4.example,+27442665269,0.412,0
+C01225,Emma,Jansen,VP Growth,Kitebase9,kitebase9.example,EU,Merchant acquiring,ACC0560,B,emma.jansen@kitebase9.example,+497132876337,0.659,0
+C00299,Kofi,Owusu,VP Growth,Kitelabs7,kitelabs7.example,Ghana,Merchant acquiring,ACC0150,D,kofi.owusu@kitelabs7.example,+233111974994,0.875,0
+C00077,Michael,Chen,Head of Partnerships,Ledgerbase7,ledgerbase7.example,US,Cross-border payments,ACC0039,A,michael.chen@ledgerbase7.example,+13791414173,0.895,0
+C01008,Lerato,Dlamini,VP Growth,Coralgrid4,coralgrid4.example,South Africa,Remittance,ACC0504,C,lerato.dlamini@coralgrid4.example,+27733636153,0.327,0
+C00983,Yaw,Asante,Head of Partnerships,Kitelabs6,kitelabs6.example,Ghana,Crypto on/off-ramp,ACC0492,D,yaw.asante@kitelabs6.example,+233389326367,0.208,0
+C00399,Njeri,Wambui,COO,Arcwire3,arcwire3.example,Kenya,Remittance,ACC0200,C,njeri.wambui@arcwire3.example,+254837448113,1.0,0
+C00662,Akosua,Owusu,Head of Partnerships,Novastack5,novastack5.example,Ghana,Merchant acquiring,ACC0331,D,akosua.owusu@novastack5.example,+233208908395,0.867,0
+C00352,Michael,Chen,Head of Partnerships,Lumenbase6,lumenbase6.example,US,Neobank,ACC0176,D,michael.chen@lumenbase6.example,+15122085367,1.0,0
+C00597,Isla,Jones,Head of Partnerships,Fluxhub3,fluxhub3.example,UK,BaaS / infra,ACC0299,D,isla.jones@fluxhub3.example,+44927169700,0.559,0
+C00727,Camila,Silva,MLRO,Ledgerio6,ledgerio6.example,LatAm,BaaS / infra,ACC0364,A,camila.silva@ledgerio6.example,+522503443932,0.964,0
+C01141,Thabo,van der Merwe,MLRO,Paygrid2,paygrid2.example,South Africa,Cross-border payments,ACC0571,B,thabo.vandermerwe@paygrid2.example,+27113993640,0.335,0
+C00582,Emily,Garcia,COO,Ledgerio,ledgerio.example,US,Cross-border payments,ACC0291,C,emily.garcia@ledgerio.example,+12720904662,0.679,0
+C00172,Clara,Novak,Head of Compliance,Fluxflow4,fluxflow4.example,EU,Cross-border payments,ACC0086,B,clara.novak@fluxflow4.example,+493779755086,0.986,0
+C01228,Achieng,Odhiambo,MLRO,Orbitflow2,orbitflow2.example,Kenya,Neobank,ACC0471,A,achieng.odhiambo@orbitflow2.example,+254054451984,0.971,0
+C00856,Kamau,Odhiambo,Head of Compliance,Peakrail4,peakrail4.example,Kenya,Cross-border payments,ACC0428,C,kamau.odhiambo@peakrail4.example,+254175013761,0.752,0
+C00019,Valentina,Silva,Head of Partnerships,Fluxflow,fluxflow.example,LatAm,BaaS / infra,ACC0010,B,valentina.silva@fluxflow.example,+526156823267,1.0,0
+C00169,David,Chen,Head of Partnerships,Novafi2,novafi2.example,US,Remittance,ACC0085,D,david.chen@novafi2.example,+16356514575,0.918,0
+C00679,Efua,Boateng,Head of Risk & Fraud,Peakpay7,peakpay7.example,Ghana,Merchant acquiring,ACC0340,C,efua.boateng@peakpay7.example,+233196897722,0.53,0
+C00868,Jonas,Jansen,Head of Partnerships,Vaultbase3,vaultbase3.example,EU,BaaS / infra,ACC0434,B,jonas.jansen@vaultbase3.example,+495359064935,0.799,0
+C00015,Emma,Jansen,VP Growth,Novaflow,novaflow.example,EU,Crypto on/off-ramp,ACC0008,B,emma.jansen@novaflow.example,+491730868724,0.599,0
+C00982,Diego,Silva,Head of Risk & Fraud,Mintio8,mintio8.example,LatAm,Neobank,ACC0491,C,diego.silva@mintio8.example,+521005481553,0.55,0
+C00734,Zanele,van der Merwe,Head of Risk & Fraud,Ledgerly2,ledgerly2.example,South Africa,Merchant acquiring,ACC0367,A,zanele.vandermerwe@ledgerly2.example,+27609723879,0.795,0
+C00572,Oliver,Brown,MLRO,Coralfi6,coralfi6.example,UK,Cross-border payments,ACC0286,C,oliver.brown@coralfi6.example,+44205507118,0.896,0
+C01146,Kwame,Owusu,Payments Operations Lead,Orbitio5,orbitio5.example,Ghana,Crypto on/off-ramp,ACC0573,D,kwame.owusu@orbitio5.example,+233602060825,0.581,0
+C00918,Oliver,Patel,VP Growth,Fluxbase6,fluxbase6.example,UK,Remittance,ACC0459,D,oliver.patel@fluxbase6.example,+44483435929,0.365,0
+C01179,Kamau,Kariuki,Head of Partnerships,Fluxrail2,fluxrail2.example,Kenya,Remittance,ACC0590,D,kamau.kariuki@fluxrail2.example,+254498588597,0.421,0
+C01238,Emeka,Bello,Head of Partnerships,Mintly,mintly.example,Nigeria,Crypto on/off-ramp,ACC0079,D,emeka.bello@mintly.example,+2343578923299,0.495,0
+C00776,Michael,Johnson,COO,Bridgehub6,bridgehub6.example,US,Crypto on/off-ramp,ACC0388,D,michael.johnson@bridgehub6.example,+13184145592,0.712,0
+C00783,David,Chen,Head of Partnerships,Orbitly7,orbitly7.example,US,Merchant acquiring,ACC0392,C,david.chen@orbitly7.example,+14999938037,0.757,0
+C00867,Clara,Novak,Head of Compliance,Vaultbase3,vaultbase3.example,EU,BaaS / infra,ACC0434,B,clara.novak@vaultbase3.example,+499073637884,0.563,0
+C00905,Emily,Williams,COO,Orbitrail4,orbitrail4.example,US,Cross-border payments,ACC0453,D,emily.williams@orbitrail4.example,+19709164645,0.965,0
+C00563,Otieno,Kiptoo,Chief Compliance Officer,Peaklabs8,peaklabs8.example,Kenya,Crypto on/off-ramp,ACC0282,C,otieno.kiptoo@peaklabs8.example,+254335534657,1.0,1
+C00384,Otieno,Kariuki,VP Growth,Orbitwire,orbitwire.example,Kenya,Cross-border payments,ACC0192,D,otieno.kariuki@orbitwire.example,+254535845449,0.527,0
+C00350,George,Jones,Chief Compliance Officer,Lumenio,lumenio.example,UK,Merchant acquiring,ACC0175,D,george.jones@lumenio.example,+44324885881,0.775,0
+C00823,Achieng,Kiptoo,Head of Compliance,Vaultstack,vaultstack.example,Kenya,Neobank,ACC0412,D,achieng.kiptoo@vaultstack.example,+254778342744,0.984,0
+C01161,Tunde,Bello,MLRO,Swiftstack4,swiftstack4.example,Nigeria,Merchant acquiring,ACC0581,C,tunde.bello@swiftstack4.example,+2348980647918,0.715,0
+C00317,Segun,Okonkwo,Payments Operations Lead,Payfi3,payfi3.example,Nigeria,Merchant acquiring,ACC0159,D,segun.okonkwo@payfi3.example,+2341755838599,0.813,1
+C00571,Harry,Jones,Payments Operations Lead,Coralfi6,coralfi6.example,UK,Cross-border payments,ACC0286,C,harry.jones@coralfi6.example,+44467846579,1.0,0
+C00079,Funmi,Adeyemi,MLRO,Arcgrid,arcgrid.example,Nigeria,Merchant acquiring,ACC0040,A,funmi.adeyemi@arcgrid.example,+2348173150509,1.0,0
+C01076,Kamau,Kiptoo,MLRO,Coralgrid8,coralgrid8.example,Kenya,BaaS / infra,ACC0538,B,kamau.kiptoo@coralgrid8.example,+254778766887,0.706,0
+C00565,Yaw,Mensah,Head of Risk & Fraud,Vaultpay,vaultpay.example,Ghana,BaaS / infra,ACC0283,C,yaw.mensah@vaultpay.example,+233598828545,1.0,0
+C00355,Akosua,Owusu,VP Growth,Bridgerail,bridgerail.example,Ghana,Merchant acquiring,ACC0178,C,akosua.owusu@bridgerail.example,+233754712298,0.868,0
+C00785,Santiago,Silva,Head of Partnerships,Arcwire9,arcwire9.example,LatAm,Merchant acquiring,ACC0393,B,santiago.silva@arcwire9.example,+525421956868,1.0,0
+C01168,Zainab,Nwosu,Head of Compliance,Mintlabs7,mintlabs7.example,Nigeria,Cross-border payments,ACC0584,A,zainab.nwosu@mintlabs7.example,+2348024468628,0.754,0
+C00784,Aisha,Johnson,Payments Operations Lead,Orbitly7,orbitly7.example,US,Merchant acquiring,ACC0392,C,aisha.johnson@orbitly7.example,+17679839077,0.951,0
+C00911,Isla,Smith,VP Growth,Kiteio,kiteio.example,UK,Remittance,ACC0456,D,isla.smith@kiteio.example,+44246439645,0.891,0
+C00363,Zainab,Balogun,COO,Swiftbase4,swiftbase4.example,Nigeria,Merchant acquiring,ACC0182,D,zainab.balogun@swiftbase4.example,+2349254780477,0.845,0
+C00606,Amelia,Taylor,Payments Operations Lead,Vaultrail7,vaultrail7.example,UK,Crypto on/off-ramp,ACC0303,C,amelia.taylor@vaultrail7.example,+44099477399,0.781,0
+C00093,Sofia,Garcia,COO,Lumenrail,lumenrail.example,US,Neobank,ACC0047,C,sofia.garcia@lumenrail.example,+17668718295,0.875,0
+C00468,Santiago,Silva,Head of Compliance,Vaultflow9,vaultflow9.example,LatAm,BaaS / infra,ACC0234,D,santiago.silva@vaultflow9.example,+522933733592,0.294,0
+C00470,Valentina,Rodriguez,Head of Risk & Fraud,Fluxpay,fluxpay.example,LatAm,Merchant acquiring,ACC0235,C,valentina.rodriguez@fluxpay.example,+526441029054,0.951,0
+C00990,George,Jones,Payments Operations Lead,Arcly3,arcly3.example,UK,Remittance,ACC0495,A,george.jones@arcly3.example,+44858585538,0.982,0
+C00486,Amelia,Taylor,COO,Orbitio3,orbitio3.example,UK,Merchant acquiring,ACC0243,D,amelia.taylor@orbitio3.example,+44493161200,1.0,1
+C00003,Santiago,Hernandez,VP Growth,Novaly,novaly.example,LatAm,BaaS / infra,ACC0002,D,santiago.hernandez@novaly.example,+527646252954,0.862,0
+C00270,David,Garcia,Head of Partnerships,Vaultgrid8,vaultgrid8.example,US,Merchant acquiring,ACC0135,B,david.garcia@vaultgrid8.example,+12528509711,0.936,0
+C00233,Wanjiru,Odhiambo,MLRO,Orbitgrid4,orbitgrid4.example,Kenya,Neobank,ACC0117,A,wanjiru.odhiambo@orbitgrid4.example,+254080349752,0.684,0
+C00097,Tunde,Eze,VP Growth,Peakflow2,peakflow2.example,Nigeria,Crypto on/off-ramp,ACC0049,B,tunde.eze@peakflow2.example,+2348951239255,0.48,0
+C00267,Kofi,Boateng,Head of Compliance,Bridgebase,bridgebase.example,Ghana,Crypto on/off-ramp,ACC0134,D,kofi.boateng@bridgebase.example,+233646837147,0.828,0
+C00102,Segun,Balogun,MLRO,Arcly,arcly.example,Nigeria,Merchant acquiring,ACC0051,B,segun.balogun@arcly.example,+2348597316273,0.384,1
+C00518,Ama,Appiah,MLRO,Vaultly6,vaultly6.example,Ghana,BaaS / infra,ACC0259,D,ama.appiah@vaultly6.example,+233356158435,0.93,0
+C00560,James,Chen,VP Growth,Swiftrail,swiftrail.example,US,Cross-border payments,ACC0280,B,james.chen@swiftrail.example,+13800574106,0.607,0
+C00866,Akosua,Asante,MLRO,Bridgeflow2,bridgeflow2.example,Ghana,Cross-border payments,ACC0433,B,akosua.asante@bridgeflow2.example,+233077262034,0.334,0
+C00230,Mateo,Müller,Head of Compliance,Mintrail2,mintrail2.example,EU,Remittance,ACC0115,B,mateo.muller@mintrail2.example,+496577939109,0.612,0
+C00176,Sofia,Johnson,COO,Coralrail,coralrail.example,US,Remittance,ACC0088,D,sofia.johnson@coralrail.example,+18613154926,0.714,0
+C00339,Kofi,Asante,Payments Operations Lead,Peakflow7,peakflow7.example,Ghana,Neobank,ACC0170,B,kofi.asante@peakflow7.example,+233995835572,0.616,0
+C00578,Kamau,Kiptoo,Payments Operations Lead,Swifthub9,swifthub9.example,Kenya,Cross-border payments,ACC0289,D,kamau.kiptoo@swifthub9.example,+254881532532,0.548,0
+C00988,Oliver,Jones,Head of Compliance,Corallabs2,corallabs2.example,UK,BaaS / infra,ACC0494,C,oliver.jones@corallabs2.example,+44416013213,0.735,1
+C00833,Mariana,Hernandez,Head of Risk & Fraud,Mintflow4,mintflow4.example,LatAm,Crypto on/off-ramp,ACC0417,C,mariana.hernandez@mintflow4.example,+525678548961,0.87,0
+C01131,Ngozi,Nwosu,Head of Compliance,Coralbase5,coralbase5.example,Nigeria,Remittance,ACC0566,D,ngozi.nwosu@coralbase5.example,+2344347058083,0.576,0
+C00253,Michael,Davis,Payments Operations Lead,Lumenstack,lumenstack.example,US,Crypto on/off-ramp,ACC0127,C,michael.davis@lumenstack.example,+14927127780,0.298,0
+C00379,Wanjiru,Mutua,Payments Operations Lead,Orbitpay5,orbitpay5.example,Kenya,Neobank,ACC0190,D,wanjiru.mutua@orbitpay5.example,+254080695397,0.926,0
+C01145,Ama,Mensah,Head of Compliance,Orbitio5,orbitio5.example,Ghana,Crypto on/off-ramp,ACC0573,D,ama.mensah@orbitio5.example,+233367741113,0.764,0
+C00367,Emeka,Bello,Payments Operations Lead,Vaultfi7,vaultfi7.example,Nigeria,Cross-border payments,ACC0184,D,emeka.bello@vaultfi7.example,+2344627577563,0.86,0
+C00376,Ngozi,Eze,Head of Partnerships,Lumenio2,lumenio2.example,Nigeria,Neobank,ACC0188,D,ngozi.eze@lumenio2.example,+2340700897782,0.535,0
+C00261,Zainab,Okonkwo,Payments Operations Lead,Bridgely8,bridgely8.example,Nigeria,Neobank,ACC0131,C,zainab.okonkwo@bridgely8.example,+2341714191997,0.777,1
+C01066,Emma,Rossi,Payments Operations Lead,Lumenio7,lumenio7.example,EU,BaaS / infra,ACC0533,D,emma.rossi@lumenio7.example,+495853777961,0.391,0
+C00141,Harry,Patel,MLRO,Orbitgrid9,orbitgrid9.example,UK,Neobank,ACC0071,D,harry.patel@orbitgrid9.example,+44217834897,0.893,0
+C00508,Sofie,Dubois,Payments Operations Lead,Novarail4,novarail4.example,EU,Neobank,ACC0254,C,sofie.dubois@novarail4.example,+493819260196,0.588,1
+C01086,Efua,Asante,VP Growth,Ledgerflow7,ledgerflow7.example,Ghana,Neobank,ACC0543,C,efua.asante@ledgerflow7.example,+233699481408,0.524,0
+C00135,Harry,Brown,Head of Compliance,Peakio9,peakio9.example,UK,Crypto on/off-ramp,ACC0068,D,harry.brown@peakio9.example,+44856624933,0.955,1
+C00322,Njeri,Kariuki,Payments Operations Lead,Bridgelabs5,bridgelabs5.example,Kenya,Merchant acquiring,ACC0161,C,njeri.kariuki@bridgelabs5.example,+254548525727,0.484,0
+C00421,Harry,Patel,Payments Operations Lead,Orbitstack6,orbitstack6.example,UK,Neobank,ACC0211,D,harry.patel@orbitstack6.example,+44567954993,0.805,0
+C00134,George,Taylor,Head of Compliance,Fluxfi,fluxfi.example,UK,Crypto on/off-ramp,ACC0067,B,george.taylor@fluxfi.example,+44456010482,0.911,1
+C01073,Valentina,Silva,Head of Compliance,Ledgerly4,ledgerly4.example,LatAm,BaaS / infra,ACC0537,A,valentina.silva@ledgerly4.example,+526521698141,0.672,0
+C00497,Akosua,Asante,Head of Risk & Fraud,Paybase4,paybase4.example,Ghana,Merchant acquiring,ACC0249,D,akosua.asante@paybase4.example,+233862137225,1.0,0
+C00431,George,Jones,Head of Risk & Fraud,Lumenwire3,lumenwire3.example,UK,Cross-border payments,ACC0216,B,george.jones@lumenwire3.example,+44672094343,0.723,0
+C00263,Kofi,Boateng,Head of Risk & Fraud,Mintflow7,mintflow7.example,Ghana,Remittance,ACC0132,B,kofi.boateng@mintflow7.example,+233815021470,0.676,0
+C01239,Valentina,Hernandez,MLRO,Novahub8,novahub8.example,LatAm,Cross-border payments,ACC0572,C,valentina.hernandez@novahub8.example,+522741906930,0.515,0
+C00670,David,Johnson,Head of Partnerships,Swifthub7,swifthub7.example,US,Merchant acquiring,ACC0335,D,david.johnson@swifthub7.example,+13140879909,1.0,0
+C00954,Isla,Brown,Head of Risk & Fraud,Paygrid7,paygrid7.example,UK,Remittance,ACC0477,D,isla.brown@paygrid7.example,+44227531985,0.721,0
+C01211,David,Garcia,Head of Risk & Fraud,Novarail,novarail.example,US,Neobank,ACC0014,D,david.garcia@novarail.example,+16315869236,1.0,0
+C00553,Mateo,Jansen,Chief Compliance Officer,Payio5,payio5.example,EU,BaaS / infra,ACC0277,D,mateo.jansen@payio5.example,+498373734132,0.8,0
+C00312,Njeri,Kariuki,Head of Partnerships,Bridgelabs,bridgelabs.example,Kenya,BaaS / infra,ACC0156,B,njeri.kariuki@bridgelabs.example,+254893504974,0.458,0
+C00919,Valentina,Gonzalez,Head of Risk & Fraud,Mintpay8,mintpay8.example,LatAm,BaaS / infra,ACC0460,D,valentina.gonzalez@mintpay8.example,+523396243851,0.948,1
+C00891,Aisha,Chen,Chief Compliance Officer,Swiftly8,swiftly8.example,US,Neobank,ACC0446,D,aisha.chen@swiftly8.example,+16954390042,0.786,0
+C00678,James,Miller,VP Growth,Ledgerpay4,ledgerpay4.example,US,Crypto on/off-ramp,ACC0339,D,james.miller@ledgerpay4.example,+15303533899,0.463,0
+C00357,Akosua,Owusu,MLRO,Payhub2,payhub2.example,Ghana,Neobank,ACC0179,B,akosua.owusu@payhub2.example,+233495658578,0.876,0
+C00803,Emeka,Okonkwo,Head of Partnerships,Bridgerail8,bridgerail8.example,Nigeria,Neobank,ACC0402,D,emeka.okonkwo@bridgerail8.example,+2345533906330,0.893,0
+C01132,Funmi,Bello,Chief Compliance Officer,Coralbase5,coralbase5.example,Nigeria,Remittance,ACC0566,D,funmi.bello@coralbase5.example,+2341659781106,0.62,0
+C00589,Amelia,Patel,COO,Ledgergrid7,ledgergrid7.example,UK,Cross-border payments,ACC0295,C,amelia.patel@ledgergrid7.example,+44143029766,0.627,0
+C00264,Kwame,Appiah,MLRO,Mintflow7,mintflow7.example,Ghana,Remittance,ACC0132,B,kwame.appiah@mintflow7.example,+233787814238,0.638,0
+C01204,Lukas,Schmidt,Head of Risk & Fraud,Mintbase3,mintbase3.example,EU,Neobank,ACC0546,B,lukas.schmidt@mintbase3.example,+498819724450,0.812,0
+C00320,Valentina,Gonzalez,COO,Kitepay4,kitepay4.example,LatAm,Crypto on/off-ramp,ACC0160,D,valentina.gonzalez@kitepay4.example,+525421984882,0.616,0
+C00305,Otieno,Mutua,Head of Risk & Fraud,Fluxwire,fluxwire.example,Kenya,Crypto on/off-ramp,ACC0153,C,otieno.mutua@fluxwire.example,+254776307161,0.882,0
+C00203,Segun,Okafor,Payments Operations Lead,Fluxio,fluxio.example,Nigeria,Crypto on/off-ramp,ACC0102,D,segun.okafor@fluxio.example,+2340777074080,0.329,0
+C00595,Otieno,Mutua,MLRO,Lumenlabs2,lumenlabs2.example,Kenya,Cross-border payments,ACC0298,D,otieno.mutua@lumenlabs2.example,+254009706983,0.771,0
+C01026,Diego,Rodriguez,VP Growth,Lumengrid6,lumengrid6.example,LatAm,BaaS / infra,ACC0513,D,diego.rodriguez@lumengrid6.example,+522742182888,0.559,0
+C00420,Chidi,Eze,COO,Vaultfi9,vaultfi9.example,Nigeria,Cross-border payments,ACC0210,B,chidi.eze@vaultfi9.example,+2343099028944,0.85,0
+C01157,Jonas,Schmidt,COO,Novapay6,novapay6.example,EU,Merchant acquiring,ACC0579,C,jonas.schmidt@novapay6.example,+490786961105,0.599,0
+C00944,Lucas,Rodriguez,Head of Risk & Fraud,Paypay5,paypay5.example,LatAm,BaaS / infra,ACC0472,C,lucas.rodriguez@paypay5.example,+528338048689,0.778,0
+C00974,Sipho,Mokoena,Head of Risk & Fraud,Fluxly6,fluxly6.example,South Africa,Crypto on/off-ramp,ACC0487,C,sipho.mokoena@fluxly6.example,+27423150019,1.0,0
+C00105,Emily,Davis,VP Growth,Coralbase,coralbase.example,US,Merchant acquiring,ACC0053,A,emily.davis@coralbase.example,+16553560340,0.898,0
+C00844,Ama,Appiah,Head of Compliance,Coralflow,coralflow.example,Ghana,Crypto on/off-ramp,ACC0422,D,ama.appiah@coralflow.example,+233649379398,0.608,0
+C01171,Lucas,Costa,Payments Operations Lead,Orbitrail9,orbitrail9.example,LatAm,Merchant acquiring,ACC0586,A,lucas.costa@orbitrail9.example,+524544812304,0.902,0
+C00739,Mariana,Costa,MLRO,Fluxflow8,fluxflow8.example,LatAm,Neobank,ACC0370,D,mariana.costa@fluxflow8.example,+521709531703,0.488,0
+C01195,Ama,Asante,Chief Compliance Officer,Coralhub7,coralhub7.example,Ghana,BaaS / infra,ACC0598,C,ama.asante@coralhub7.example,+233284178365,0.812,0
+C01240,Akosua,Owusu,Payments Operations Lead,Peakpay7,peakpay7.example,Ghana,Merchant acquiring,ACC0340,C,akosua.owusu@peakpay7.example,+233660481297,0.674,0
+C00126,Chidi,Okafor,COO,Swiftio,swiftio.example,Nigeria,Remittance,ACC0063,C,chidi.okafor@swiftio.example,+2340617340810,0.669,0
+C00417,Lucas,Rodriguez,Payments Operations Lead,Peakstack,peakstack.example,LatAm,Merchant acquiring,ACC0209,D,lucas.rodriguez@peakstack.example,+528470311671,0.923,0
+C00915,Zanele,Dlamini,Payments Operations Lead,Novagrid6,novagrid6.example,South Africa,Neobank,ACC0458,D,zanele.dlamini@novagrid6.example,+27258044014,0.342,0
+C00614,Lucas,Gonzalez,COO,Coralbase4,coralbase4.example,LatAm,Neobank,ACC0307,C,lucas.gonzalez@coralbase4.example,+520339821461,0.845,0
+C00260,Isla,Taylor,MLRO,Kitely,kitely.example,UK,Merchant acquiring,ACC0130,A,isla.taylor@kitely.example,+44341636702,1.0,0
+C00709,Aisha,Davis,MLRO,Fluxstack,fluxstack.example,US,Remittance,ACC0355,B,aisha.davis@fluxstack.example,+12728307754,0.307,0
+C00635,Oliver,Khan,Head of Partnerships,Bridgestack3,bridgestack3.example,UK,BaaS / infra,ACC0318,D,oliver.khan@bridgestack3.example,+44095817334,0.722,1
+C00638,Amaka,Balogun,Payments Operations Lead,Lumenrail3,lumenrail3.example,Nigeria,Cross-border payments,ACC0319,C,amaka.balogun@lumenrail3.example,+2349248942696,1.0,0
+C00585,Harry,Khan,Payments Operations Lead,Coralfi9,coralfi9.example,UK,Merchant acquiring,ACC0293,D,harry.khan@coralfi9.example,+44963581269,0.451,0
+C00002,Amaka,Eze,Head of Risk & Fraud,Fluxrail,fluxrail.example,Nigeria,Crypto on/off-ramp,ACC0001,C,amaka.eze@fluxrail.example,+2341128357753,0.961,0
+C01043,Amelia,Khan,Chief Compliance Officer,Swiftlabs7,swiftlabs7.example,UK,Neobank,ACC0522,B,amelia.khan@swiftlabs7.example,+44611621891,0.383,1
+C00450,Ifeanyi,Adebayo,COO,Mintfi6,mintfi6.example,Nigeria,Merchant acquiring,ACC0225,C,ifeanyi.adebayo@mintfi6.example,+2349259312328,0.941,0
+C00182,Achieng,Odhiambo,COO,Bridgefi,bridgefi.example,Kenya,Remittance,ACC0091,C,achieng.odhiambo@bridgefi.example,+254751714149,0.996,0
+C00385,Naledi,Nkosi,MLRO,Orbitflow3,orbitflow3.example,South Africa,Crypto on/off-ramp,ACC0193,C,naledi.nkosi@orbitflow3.example,+27089115126,0.728,0
+C00401,Sipho,Dlamini,VP Growth,Ledgerstack6,ledgerstack6.example,South Africa,Merchant acquiring,ACC0201,D,sipho.dlamini@ledgerstack6.example,+27341401747,0.979,0
+C01165,Ngozi,Balogun,Chief Compliance Officer,Orbitbase9,orbitbase9.example,Nigeria,Remittance,ACC0583,A,ngozi.balogun@orbitbase9.example,+2340484523730,0.922,0
+C00716,Kofi,Asante,Payments Operations Lead,Vaultflow3,vaultflow3.example,Ghana,Remittance,ACC0358,B,kofi.asante@vaultflow3.example,+233980708447,0.871,0
+C00904,George,Brown,VP Growth,Kitehub5,kitehub5.example,UK,Crypto on/off-ramp,ACC0452,D,george.brown@kitehub5.example,+44011610796,0.403,0
+C00579,Oliver,Brown,VP Growth,Ledgerhub8,ledgerhub8.example,UK,Neobank,ACC0290,D,oliver.brown@ledgerhub8.example,+44050108549,0.286,0
+C00977,Isla,Smith,MLRO,Coralflow8,coralflow8.example,UK,BaaS / infra,ACC0489,C,isla.smith@coralflow8.example,+44776945699,0.906,0
+C00533,Naledi,Mokoena,MLRO,Vaulthub6,vaulthub6.example,South Africa,BaaS / infra,ACC0267,B,naledi.mokoena@vaulthub6.example,+27484315612,0.988,0
+C00323,Mwangi,Kiptoo,MLRO,Ledgerstack,ledgerstack.example,Kenya,Merchant acquiring,ACC0162,D,mwangi.kiptoo@ledgerstack.example,+254083537037,0.439,0
+C00719,Kwame,Appiah,Head of Compliance,Arcflow,arcflow.example,Ghana,Cross-border payments,ACC0360,D,kwame.appiah@arcflow.example,+233816354295,0.664,0
+C00969,Yaw,Boateng,Head of Risk & Fraud,Kitestack4,kitestack4.example,Ghana,Crypto on/off-ramp,ACC0485,C,yaw.boateng@kitestack4.example,+233764473122,0.78,0
+C00499,Akosua,Appiah,COO,Vaultrail,vaultrail.example,Ghana,Remittance,ACC0250,A,akosua.appiah@vaultrail.example,+233277114671,0.788,0
+C00973,Lerato,Dlamini,Payments Operations Lead,Fluxly6,fluxly6.example,South Africa,Crypto on/off-ramp,ACC0487,C,lerato.dlamini@fluxly6.example,+27118747579,0.471,0
+C00056,Kamau,Kiptoo,Head of Partnerships,Payhub,payhub.example,Kenya,Merchant acquiring,ACC0028,D,kamau.kiptoo@payhub.example,+254445525392,0.602,0
+C00150,David,Williams,VP Growth,Lumenlabs,lumenlabs.example,US,Remittance,ACC0075,D,david.williams@lumenlabs.example,+17370180236,0.631,0
+C00432,George,Jones,Payments Operations Lead,Lumenwire3,lumenwire3.example,UK,Cross-border payments,ACC0216,B,george.jones@lumenwire3.example,+44642455724,1.0,0
+C00037,Otieno,Kiptoo,COO,Bridgeio,bridgeio.example,Kenya,Merchant acquiring,ACC0019,D,otieno.kiptoo@bridgeio.example,+254403909725,0.789,0
+C01235,Ngozi,Adebayo,MLRO,Ledgerly8,ledgerly8.example,Nigeria,Neobank,ACC0399,B,ngozi.adebayo@ledgerly8.example,+2348766159690,0.748,0
+C00445,Emily,Garcia,Chief Compliance Officer,Coralpay,coralpay.example,US,Merchant acquiring,ACC0223,D,emily.garcia@coralpay.example,+13337384913,0.776,0
+C01062,Naledi,Dlamini,VP Growth,Novapay8,novapay8.example,South Africa,Cross-border payments,ACC0531,A,naledi.dlamini@novapay8.example,+27890953322,0.598,0
+C00274,Emily,Davis,MLRO,Mintlabs6,mintlabs6.example,US,Merchant acquiring,ACC0137,A,emily.davis@mintlabs6.example,+14049712427,0.253,0
+C00979,Lucas,Costa,Chief Compliance Officer,Arcflow5,arcflow5.example,LatAm,Merchant acquiring,ACC0490,D,lucas.costa@arcflow5.example,+522103078291,0.777,0
+C01031,Emily,Garcia,COO,Orbitfi9,orbitfi9.example,US,Cross-border payments,ACC0516,C,emily.garcia@orbitfi9.example,+18929831534,0.478,0
+C00584,Zanele,Mokoena,Payments Operations Lead,Arcgrid3,arcgrid3.example,South Africa,Neobank,ACC0292,D,zanele.mokoena@arcgrid3.example,+27035176207,1.0,0
+C00768,Camila,Hernandez,Head of Partnerships,Mintgrid5,mintgrid5.example,LatAm,Cross-border payments,ACC0384,C,camila.hernandez@mintgrid5.example,+529526141683,0.91,0
+C01139,Ama,Asante,Chief Compliance Officer,Fluxgrid,fluxgrid.example,Ghana,Cross-border payments,ACC0570,C,ama.asante@fluxgrid.example,+233506732036,0.495,0
+C01217,Diego,Silva,Head of Risk & Fraud,Mintio8,mintio8.example,LatAm,Neobank,ACC0491,C,diego.silva@mintio8.example,+521005481553,0.55,0
+C01023,Kofi,Boateng,Payments Operations Lead,Arcly2,arcly2.example,Ghana,Remittance,ACC0512,C,kofi.boateng@arcly2.example,+233093735541,0.955,0
+C00490,Wanjiru,Kiptoo,Head of Risk & Fraud,Arcrail,arcrail.example,Kenya,BaaS / infra,ACC0245,D,wanjiru.kiptoo@arcrail.example,+254186833223,1.0,0
+C00217,Ngozi,Okonkwo,VP Growth,Swifthub4,swifthub4.example,Nigeria,Cross-border payments,ACC0109,C,ngozi.okonkwo@swifthub4.example,+2348528904041,1.0,0
+C00720,Yaw,Asante,COO,Arcflow,arcflow.example,Ghana,Cross-border payments,ACC0360,D,yaw.asante@arcflow.example,+233609474740,0.583,0
+C00898,Emma,Jansen,Head of Risk & Fraud,Bridgelabs3,bridgelabs3.example,EU,Cross-border payments,ACC0449,A,emma.jansen@bridgelabs3.example,+492928262461,0.19,0
+C01246,Emeka,Balogun,MLRO,Ledgerbase2,ledgerbase2.example,Nigeria,Cross-border payments,ACC0493,B,emeka.balogun@ledgerbase2.example,+2340447566690,0.676,0
+C00365,Mariana,Costa,Head of Compliance,Ledgerbase3,ledgerbase3.example,LatAm,BaaS / infra,ACC0183,C,mariana.costa@ledgerbase3.example,+521844132430,0.837,0
+C01006,Yaw,Asante,COO,Novapay3,novapay3.example,Ghana,Cross-border payments,ACC0503,D,yaw.asante@novapay3.example,+233594446899,0.899,0
+C00400,Mwangi,Kariuki,Head of Partnerships,Arcwire3,arcwire3.example,Kenya,Remittance,ACC0200,C,mwangi.kariuki@arcwire3.example,+254084144310,1.0,0

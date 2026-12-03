@@ -1,0 +1,601 @@
+account_id,company,domain,segment,hq
+ACC0001,Fluxrail,fluxrail.example,Crypto on/off-ramp,Nigeria
+ACC0002,Novaly,novaly.example,BaaS / infra,LatAm
+ACC0003,Paygrid,paygrid.example,Crypto on/off-ramp,Ghana
+ACC0004,Novaio,novaio.example,Merchant acquiring,EU
+ACC0005,Ledgerrail,ledgerrail.example,Remittance,Kenya
+ACC0006,Fluxly,fluxly.example,Cross-border payments,UK
+ACC0007,Peakio,peakio.example,Remittance,Nigeria
+ACC0008,Novaflow,novaflow.example,Crypto on/off-ramp,EU
+ACC0009,Ledgerly,ledgerly.example,Crypto on/off-ramp,US
+ACC0010,Fluxflow,fluxflow.example,BaaS / infra,LatAm
+ACC0011,Arcpay,arcpay.example,Neobank,South Africa
+ACC0012,Arclabs,arclabs.example,Merchant acquiring,EU
+ACC0013,Swiftfi,swiftfi.example,Merchant acquiring,Ghana
+ACC0014,Novarail,novarail.example,Neobank,US
+ACC0015,Arcbase,arcbase.example,Neobank,US
+ACC0016,Kitefi,kitefi.example,Merchant acquiring,EU
+ACC0017,Mintstack,mintstack.example,Crypto on/off-ramp,EU
+ACC0018,Payfi,payfi.example,Remittance,UK
+ACC0019,Bridgeio,bridgeio.example,Merchant acquiring,Kenya
+ACC0020,Kitefi3,kitefi3.example,Merchant acquiring,South Africa
+ACC0021,Paywire,paywire.example,Cross-border payments,South Africa
+ACC0022,Payio,payio.example,Remittance,LatAm
+ACC0023,Mintgrid,mintgrid.example,BaaS / infra,Kenya
+ACC0024,Orbitgrid,orbitgrid.example,Crypto on/off-ramp,Kenya
+ACC0025,Arclabs8,arclabs8.example,Neobank,Ghana
+ACC0026,Lumenwire,lumenwire.example,Cross-border payments,UK
+ACC0027,Novafi,novafi.example,Merchant acquiring,EU
+ACC0028,Payhub,payhub.example,Merchant acquiring,Kenya
+ACC0029,Payio3,payio3.example,Remittance,South Africa
+ACC0030,Swifthub,swifthub.example,Merchant acquiring,UK
+ACC0031,Arcwire,arcwire.example,Remittance,Ghana
+ACC0032,Swifthub6,swifthub6.example,Neobank,Nigeria
+ACC0033,Novawire,novawire.example,BaaS / infra,Ghana
+ACC0034,Ledgerlabs,ledgerlabs.example,Remittance,US
+ACC0035,Bridgely,bridgely.example,Merchant acquiring,Ghana
+ACC0036,Ledgerfi,ledgerfi.example,BaaS / infra,UK
+ACC0037,Ledgerbase,ledgerbase.example,Cross-border payments,UK
+ACC0038,Corallabs,corallabs.example,Neobank,US
+ACC0039,Ledgerbase7,ledgerbase7.example,Cross-border payments,US
+ACC0040,Arcgrid,arcgrid.example,Merchant acquiring,Nigeria
+ACC0041,Payly,payly.example,BaaS / infra,Kenya
+ACC0042,Payflow,payflow.example,Merchant acquiring,Ghana
+ACC0043,Paystack,paystack.example,BaaS / infra,Ghana
+ACC0044,Mintflow,mintflow.example,Cross-border payments,Nigeria
+ACC0045,Ledgerbase5,ledgerbase5.example,BaaS / infra,LatAm
+ACC0046,Peakflow,peakflow.example,Merchant acquiring,Nigeria
+ACC0047,Lumenrail,lumenrail.example,Neobank,US
+ACC0048,Mintstack5,mintstack5.example,Remittance,Kenya
+ACC0049,Peakflow2,peakflow2.example,Crypto on/off-ramp,Nigeria
+ACC0050,Vaultly,vaultly.example,Neobank,EU
+ACC0051,Arcly,arcly.example,Merchant acquiring,Nigeria
+ACC0052,Swiftflow,swiftflow.example,Crypto on/off-ramp,EU
+ACC0053,Coralbase,coralbase.example,Merchant acquiring,US
+ACC0054,Arcpay7,arcpay7.example,BaaS / infra,Ghana
+ACC0055,Mintfi,mintfi.example,Merchant acquiring,Ghana
+ACC0056,Bridgeflow,bridgeflow.example,Crypto on/off-ramp,US
+ACC0057,Lumenrail5,lumenrail5.example,Remittance,South Africa
+ACC0058,Vaultfi,vaultfi.example,Neobank,South Africa
+ACC0059,Fluxhub,fluxhub.example,Crypto on/off-ramp,Kenya
+ACC0060,Swiftflow4,swiftflow4.example,BaaS / infra,UK
+ACC0061,Swiftly,swiftly.example,Merchant acquiring,UK
+ACC0062,Coralbase8,coralbase8.example,Crypto on/off-ramp,UK
+ACC0063,Swiftio,swiftio.example,Remittance,Nigeria
+ACC0064,Ledgerwire,ledgerwire.example,BaaS / infra,Nigeria
+ACC0065,Payio2,payio2.example,Neobank,EU
+ACC0066,Vaultgrid,vaultgrid.example,Cross-border payments,Ghana
+ACC0067,Fluxfi,fluxfi.example,Crypto on/off-ramp,UK
+ACC0068,Peakio9,peakio9.example,Crypto on/off-ramp,UK
+ACC0069,Swiftflow9,swiftflow9.example,Merchant acquiring,UK
+ACC0070,Orbitio,orbitio.example,Cross-border payments,US
+ACC0071,Orbitgrid9,orbitgrid9.example,Neobank,UK
+ACC0072,Ledgerrail5,ledgerrail5.example,Merchant acquiring,US
+ACC0073,Peakhub,peakhub.example,Cross-border payments,US
+ACC0074,Orbitly,orbitly.example,Remittance,US
+ACC0075,Lumenlabs,lumenlabs.example,Remittance,US
+ACC0076,Mintlabs,mintlabs.example,Neobank,LatAm
+ACC0077,Novalabs,novalabs.example,Remittance,LatAm
+ACC0078,Kiteflow,kiteflow.example,Neobank,US
+ACC0079,Mintly,mintly.example,Crypto on/off-ramp,Nigeria
+ACC0080,Bridgehub,bridgehub.example,Remittance,Kenya
+ACC0081,Peakflow3,peakflow3.example,Crypto on/off-ramp,South Africa
+ACC0082,Fluxly5,fluxly5.example,Neobank,Kenya
+ACC0083,Orbitstack,orbitstack.example,Crypto on/off-ramp,Ghana
+ACC0084,Paygrid4,paygrid4.example,Cross-border payments,EU
+ACC0085,Novafi2,novafi2.example,Remittance,US
+ACC0086,Fluxflow4,fluxflow4.example,Cross-border payments,EU
+ACC0087,Orbitbase,orbitbase.example,Neobank,LatAm
+ACC0088,Coralrail,coralrail.example,Remittance,US
+ACC0089,Novafi4,novafi4.example,Neobank,Nigeria
+ACC0090,Coralfi,coralfi.example,Merchant acquiring,Ghana
+ACC0091,Bridgefi,bridgefi.example,Remittance,Kenya
+ACC0092,Peaklabs,peaklabs.example,Neobank,UK
+ACC0093,Fluxhub8,fluxhub8.example,Cross-border payments,Kenya
+ACC0094,Ledgerly9,ledgerly9.example,Crypto on/off-ramp,Kenya
+ACC0095,Coralwire,coralwire.example,Cross-border payments,Ghana
+ACC0096,Payhub4,payhub4.example,Merchant acquiring,US
+ACC0097,Lumenfi,lumenfi.example,Cross-border payments,US
+ACC0098,Mintrail,mintrail.example,Neobank,UK
+ACC0099,Vaultbase,vaultbase.example,BaaS / infra,US
+ACC0100,Lumenwire8,lumenwire8.example,Neobank,UK
+ACC0101,Orbitpay,orbitpay.example,Neobank,Nigeria
+ACC0102,Fluxio,fluxio.example,Crypto on/off-ramp,Nigeria
+ACC0103,Ledgerrail6,ledgerrail6.example,Merchant acquiring,LatAm
+ACC0104,Orbitly3,orbitly3.example,Neobank,Ghana
+ACC0105,Swiftfi4,swiftfi4.example,Neobank,LatAm
+ACC0106,Archub,archub.example,Remittance,Kenya
+ACC0107,Mintio,mintio.example,Cross-border payments,South Africa
+ACC0108,Lumenpay,lumenpay.example,Cross-border payments,UK
+ACC0109,Swifthub4,swifthub4.example,Cross-border payments,Nigeria
+ACC0110,Kitefi7,kitefi7.example,Remittance,Kenya
+ACC0111,Kitefi8,kitefi8.example,Merchant acquiring,Ghana
+ACC0112,Orbitly2,orbitly2.example,Remittance,Ghana
+ACC0113,Bridgeio8,bridgeio8.example,Neobank,Nigeria
+ACC0114,Kitepay,kitepay.example,Remittance,Nigeria
+ACC0115,Mintrail2,mintrail2.example,Remittance,EU
+ACC0116,Peakwire,peakwire.example,BaaS / infra,Ghana
+ACC0117,Orbitgrid4,orbitgrid4.example,Neobank,Kenya
+ACC0118,Coralgrid,coralgrid.example,BaaS / infra,EU
+ACC0119,Payio6,payio6.example,Neobank,EU
+ACC0120,Arcbase9,arcbase9.example,Merchant acquiring,Nigeria
+ACC0121,Lumenwire2,lumenwire2.example,Merchant acquiring,Kenya
+ACC0122,Arcbase8,arcbase8.example,Merchant acquiring,Nigeria
+ACC0123,Bridgepay,bridgepay.example,Merchant acquiring,Ghana
+ACC0124,Kitelabs,kitelabs.example,Cross-border payments,Nigeria
+ACC0125,Arcio,arcio.example,Cross-border payments,Kenya
+ACC0126,Novaly3,novaly3.example,Cross-border payments,Ghana
+ACC0127,Lumenstack,lumenstack.example,Crypto on/off-ramp,US
+ACC0128,Paygrid3,paygrid3.example,Neobank,South Africa
+ACC0129,Kiteflow3,kiteflow3.example,Cross-border payments,Kenya
+ACC0130,Kitely,kitely.example,Merchant acquiring,UK
+ACC0131,Bridgely8,bridgely8.example,Neobank,Nigeria
+ACC0132,Mintflow7,mintflow7.example,Remittance,Ghana
+ACC0133,Fluxio2,fluxio2.example,Cross-border payments,UK
+ACC0134,Bridgebase,bridgebase.example,Crypto on/off-ramp,Ghana
+ACC0135,Vaultgrid8,vaultgrid8.example,Merchant acquiring,US
+ACC0136,Fluxly7,fluxly7.example,Neobank,Kenya
+ACC0137,Mintlabs6,mintlabs6.example,Merchant acquiring,US
+ACC0138,Vaultly2,vaultly2.example,Cross-border payments,South Africa
+ACC0139,Minthub,minthub.example,Cross-border payments,EU
+ACC0140,Corallabs3,corallabs3.example,Merchant acquiring,Nigeria
+ACC0141,Peakrail,peakrail.example,Neobank,South Africa
+ACC0142,Novastack,novastack.example,Crypto on/off-ramp,Nigeria
+ACC0143,Lumenbase,lumenbase.example,Cross-border payments,Kenya
+ACC0144,Coralio,coralio.example,Cross-border payments,US
+ACC0145,Orbitstack5,orbitstack5.example,Merchant acquiring,LatAm
+ACC0146,Bridgeio5,bridgeio5.example,BaaS / infra,LatAm
+ACC0147,Bridgefi9,bridgefi9.example,BaaS / infra,Ghana
+ACC0148,Swiftfi3,swiftfi3.example,Merchant acquiring,Kenya
+ACC0149,Novastack7,novastack7.example,Cross-border payments,US
+ACC0150,Kitelabs7,kitelabs7.example,Merchant acquiring,Ghana
+ACC0151,Payrail,payrail.example,Neobank,Ghana
+ACC0152,Bridgewire,bridgewire.example,Neobank,Nigeria
+ACC0153,Fluxwire,fluxwire.example,Crypto on/off-ramp,Kenya
+ACC0154,Coralhub,coralhub.example,Cross-border payments,UK
+ACC0155,Novaly9,novaly9.example,Merchant acquiring,UK
+ACC0156,Bridgelabs,bridgelabs.example,BaaS / infra,Kenya
+ACC0157,Arcio8,arcio8.example,Remittance,EU
+ACC0158,Coralrail4,coralrail4.example,Crypto on/off-ramp,UK
+ACC0159,Payfi3,payfi3.example,Merchant acquiring,Nigeria
+ACC0160,Kitepay4,kitepay4.example,Crypto on/off-ramp,LatAm
+ACC0161,Bridgelabs5,bridgelabs5.example,Merchant acquiring,Kenya
+ACC0162,Ledgerstack,ledgerstack.example,Merchant acquiring,Kenya
+ACC0163,Kiteflow4,kiteflow4.example,Neobank,UK
+ACC0164,Kitefi9,kitefi9.example,Remittance,EU
+ACC0165,Orbitflow,orbitflow.example,Merchant acquiring,EU
+ACC0166,Bridgeio9,bridgeio9.example,BaaS / infra,EU
+ACC0167,Payrail2,payrail2.example,BaaS / infra,US
+ACC0168,Lumenflow,lumenflow.example,Crypto on/off-ramp,LatAm
+ACC0169,Ledgerly7,ledgerly7.example,Neobank,US
+ACC0170,Peakflow7,peakflow7.example,Neobank,Ghana
+ACC0171,Fluxrail7,fluxrail7.example,Remittance,Nigeria
+ACC0172,Lumenstack3,lumenstack3.example,Crypto on/off-ramp,South Africa
+ACC0173,Orbitio2,orbitio2.example,Remittance,Ghana
+ACC0174,Novalabs2,novalabs2.example,BaaS / infra,Kenya
+ACC0175,Lumenio,lumenio.example,Merchant acquiring,UK
+ACC0176,Lumenbase6,lumenbase6.example,Neobank,US
+ACC0177,Swiftbase,swiftbase.example,Cross-border payments,LatAm
+ACC0178,Bridgerail,bridgerail.example,Merchant acquiring,Ghana
+ACC0179,Payhub2,payhub2.example,Neobank,Ghana
+ACC0180,Paylabs,paylabs.example,Remittance,Nigeria
+ACC0181,Bridgerail3,bridgerail3.example,Crypto on/off-ramp,US
+ACC0182,Swiftbase4,swiftbase4.example,Merchant acquiring,Nigeria
+ACC0183,Ledgerbase3,ledgerbase3.example,BaaS / infra,LatAm
+ACC0184,Vaultfi7,vaultfi7.example,Cross-border payments,Nigeria
+ACC0185,Peakpay,peakpay.example,Remittance,South Africa
+ACC0186,Orbitflow4,orbitflow4.example,BaaS / infra,UK
+ACC0187,Lumenflow7,lumenflow7.example,Crypto on/off-ramp,US
+ACC0188,Lumenio2,lumenio2.example,Neobank,Nigeria
+ACC0189,Fluxfi8,fluxfi8.example,Crypto on/off-ramp,Nigeria
+ACC0190,Orbitpay5,orbitpay5.example,Neobank,Kenya
+ACC0191,Orbitfi,orbitfi.example,Remittance,US
+ACC0192,Orbitwire,orbitwire.example,Cross-border payments,Kenya
+ACC0193,Orbitflow3,orbitflow3.example,Crypto on/off-ramp,South Africa
+ACC0194,Ledgerstack8,ledgerstack8.example,Remittance,US
+ACC0195,Arcgrid5,arcgrid5.example,BaaS / infra,EU
+ACC0196,Fluxio5,fluxio5.example,Merchant acquiring,South Africa
+ACC0197,Fluxbase,fluxbase.example,Cross-border payments,LatAm
+ACC0198,Paybase,paybase.example,Remittance,Ghana
+ACC0199,Mintlabs4,mintlabs4.example,Neobank,UK
+ACC0200,Arcwire3,arcwire3.example,Remittance,Kenya
+ACC0201,Ledgerstack6,ledgerstack6.example,Merchant acquiring,South Africa
+ACC0202,Lumengrid,lumengrid.example,BaaS / infra,EU
+ACC0203,Peakio2,peakio2.example,Cross-border payments,LatAm
+ACC0204,Peaklabs9,peaklabs9.example,Merchant acquiring,Ghana
+ACC0205,Lumenlabs9,lumenlabs9.example,Cross-border payments,South Africa
+ACC0206,Swiftflow6,swiftflow6.example,Neobank,UK
+ACC0207,Peaklabs5,peaklabs5.example,Neobank,EU
+ACC0208,Mintrail9,mintrail9.example,BaaS / infra,Kenya
+ACC0209,Peakstack,peakstack.example,Merchant acquiring,LatAm
+ACC0210,Vaultfi9,vaultfi9.example,Cross-border payments,Nigeria
+ACC0211,Orbitstack6,orbitstack6.example,Neobank,UK
+ACC0212,Mintstack9,mintstack9.example,Merchant acquiring,LatAm
+ACC0213,Mintfi2,mintfi2.example,Merchant acquiring,EU
+ACC0214,Fluxio4,fluxio4.example,BaaS / infra,LatAm
+ACC0215,Vaultflow,vaultflow.example,Remittance,US
+ACC0216,Lumenwire3,lumenwire3.example,Cross-border payments,UK
+ACC0217,Bridgebase6,bridgebase6.example,BaaS / infra,Nigeria
+ACC0218,Vaulthub,vaulthub.example,Remittance,Ghana
+ACC0219,Mintpay,mintpay.example,Remittance,LatAm
+ACC0220,Ledgerrail3,ledgerrail3.example,Remittance,Kenya
+ACC0221,Vaultio,vaultio.example,Crypto on/off-ramp,UK
+ACC0222,Arcstack,arcstack.example,Cross-border payments,Ghana
+ACC0223,Coralpay,coralpay.example,Merchant acquiring,US
+ACC0224,Novahub,novahub.example,Cross-border payments,LatAm
+ACC0225,Mintfi6,mintfi6.example,Merchant acquiring,Nigeria
+ACC0226,Swiftflow2,swiftflow2.example,Remittance,Ghana
+ACC0227,Ledgergrid,ledgergrid.example,Neobank,Ghana
+ACC0228,Orbitrail,orbitrail.example,Neobank,Kenya
+ACC0229,Payfi9,payfi9.example,BaaS / infra,US
+ACC0230,Peakbase,peakbase.example,Merchant acquiring,South Africa
+ACC0231,Paywire6,paywire6.example,Crypto on/off-ramp,UK
+ACC0232,Vaultly4,vaultly4.example,Remittance,EU
+ACC0233,Lumenio9,lumenio9.example,Crypto on/off-ramp,Ghana
+ACC0234,Vaultflow9,vaultflow9.example,BaaS / infra,LatAm
+ACC0235,Fluxpay,fluxpay.example,Merchant acquiring,LatAm
+ACC0236,Arclabs3,arclabs3.example,BaaS / infra,Ghana
+ACC0237,Coralwire7,coralwire7.example,Merchant acquiring,LatAm
+ACC0238,Orbitly4,orbitly4.example,Remittance,LatAm
+ACC0239,Peakfi,peakfi.example,Neobank,EU
+ACC0240,Kitelabs5,kitelabs5.example,Remittance,Nigeria
+ACC0241,Kitegrid,kitegrid.example,BaaS / infra,US
+ACC0242,Swiftfi7,swiftfi7.example,Neobank,UK
+ACC0243,Orbitio3,orbitio3.example,Merchant acquiring,UK
+ACC0244,Mintio2,mintio2.example,BaaS / infra,UK
+ACC0245,Arcrail,arcrail.example,BaaS / infra,Kenya
+ACC0246,Bridgely9,bridgely9.example,Crypto on/off-ramp,US
+ACC0247,Archub8,archub8.example,Remittance,LatAm
+ACC0248,Kitehub,kitehub.example,BaaS / infra,South Africa
+ACC0249,Paybase4,paybase4.example,Merchant acquiring,Ghana
+ACC0250,Vaultrail,vaultrail.example,Remittance,Ghana
+ACC0251,Orbitflow6,orbitflow6.example,Neobank,Nigeria
+ACC0252,Coralhub6,coralhub6.example,Merchant acquiring,UK
+ACC0253,Bridgerail6,bridgerail6.example,Remittance,UK
+ACC0254,Novarail4,novarail4.example,Neobank,EU
+ACC0255,Orbitbase7,orbitbase7.example,Cross-border payments,Ghana
+ACC0256,Swiftflow3,swiftflow3.example,Neobank,Ghana
+ACC0257,Kiterail,kiterail.example,Remittance,UK
+ACC0258,Ledgerpay,ledgerpay.example,Neobank,South Africa
+ACC0259,Vaultly6,vaultly6.example,BaaS / infra,Ghana
+ACC0260,Novastack9,novastack9.example,BaaS / infra,Ghana
+ACC0261,Vaultgrid7,vaultgrid7.example,Remittance,UK
+ACC0262,Payhub3,payhub3.example,Remittance,UK
+ACC0263,Ledgerflow,ledgerflow.example,Crypto on/off-ramp,US
+ACC0264,Ledgerhub,ledgerhub.example,Crypto on/off-ramp,South Africa
+ACC0265,Peakio5,peakio5.example,Remittance,South Africa
+ACC0266,Kitely2,kitely2.example,BaaS / infra,LatAm
+ACC0267,Vaulthub6,vaulthub6.example,BaaS / infra,South Africa
+ACC0268,Novalabs7,novalabs7.example,Crypto on/off-ramp,Kenya
+ACC0269,Swiftstack,swiftstack.example,Merchant acquiring,Nigeria
+ACC0270,Arcio4,arcio4.example,Cross-border payments,UK
+ACC0271,Vaultfi2,vaultfi2.example,Merchant acquiring,Kenya
+ACC0272,Paybase3,paybase3.example,Merchant acquiring,LatAm
+ACC0273,Bridgestack,bridgestack.example,BaaS / infra,UK
+ACC0274,Vaultrail6,vaultrail6.example,Neobank,UK
+ACC0275,Fluxlabs,fluxlabs.example,Crypto on/off-ramp,Ghana
+ACC0276,Swiftgrid,swiftgrid.example,Cross-border payments,Kenya
+ACC0277,Payio5,payio5.example,BaaS / infra,EU
+ACC0278,Mintflow9,mintflow9.example,Remittance,EU
+ACC0279,Ledgerlabs3,ledgerlabs3.example,Remittance,Kenya
+ACC0280,Swiftrail,swiftrail.example,Cross-border payments,US
+ACC0281,Ledgerfi2,ledgerfi2.example,Cross-border payments,UK
+ACC0282,Peaklabs8,peaklabs8.example,Crypto on/off-ramp,Kenya
+ACC0283,Vaultpay,vaultpay.example,BaaS / infra,Ghana
+ACC0284,Coralrail5,coralrail5.example,Merchant acquiring,UK
+ACC0285,Kitehub4,kitehub4.example,BaaS / infra,US
+ACC0286,Coralfi6,coralfi6.example,Cross-border payments,UK
+ACC0287,Lumenio6,lumenio6.example,Neobank,Kenya
+ACC0288,Arcstack9,arcstack9.example,Remittance,Ghana
+ACC0289,Swifthub9,swifthub9.example,Cross-border payments,Kenya
+ACC0290,Ledgerhub8,ledgerhub8.example,Neobank,UK
+ACC0291,Ledgerio,ledgerio.example,Cross-border payments,US
+ACC0292,Arcgrid3,arcgrid3.example,Neobank,South Africa
+ACC0293,Coralfi9,coralfi9.example,Merchant acquiring,UK
+ACC0294,Arclabs7,arclabs7.example,Crypto on/off-ramp,US
+ACC0295,Ledgergrid7,ledgergrid7.example,Cross-border payments,UK
+ACC0296,Coralfi8,coralfi8.example,BaaS / infra,Nigeria
+ACC0297,Ledgerpay8,ledgerpay8.example,Crypto on/off-ramp,Nigeria
+ACC0298,Lumenlabs2,lumenlabs2.example,Cross-border payments,Kenya
+ACC0299,Fluxhub3,fluxhub3.example,BaaS / infra,UK
+ACC0300,Coralpay5,coralpay5.example,Neobank,EU
+ACC0301,Lumenstack9,lumenstack9.example,Neobank,US
+ACC0302,Ledgerwire4,ledgerwire4.example,Cross-border payments,Ghana
+ACC0303,Vaultrail7,vaultrail7.example,Crypto on/off-ramp,UK
+ACC0304,Kitehub6,kitehub6.example,BaaS / infra,Ghana
+ACC0305,Arcrail6,arcrail6.example,BaaS / infra,EU
+ACC0306,Lumenrail8,lumenrail8.example,BaaS / infra,South Africa
+ACC0307,Coralbase4,coralbase4.example,Neobank,LatAm
+ACC0308,Coralio7,coralio7.example,BaaS / infra,UK
+ACC0309,Vaultfi4,vaultfi4.example,Neobank,US
+ACC0310,Swifthub2,swifthub2.example,BaaS / infra,Ghana
+ACC0311,Peaklabs6,peaklabs6.example,Cross-border payments,LatAm
+ACC0312,Arcfi,arcfi.example,Merchant acquiring,US
+ACC0313,Orbitio6,orbitio6.example,Neobank,Ghana
+ACC0314,Paypay,paypay.example,Remittance,EU
+ACC0315,Orbitrail2,orbitrail2.example,Cross-border payments,EU
+ACC0316,Coralgrid2,coralgrid2.example,Remittance,EU
+ACC0317,Coralbase9,coralbase9.example,Remittance,South Africa
+ACC0318,Bridgestack3,bridgestack3.example,BaaS / infra,UK
+ACC0319,Lumenrail3,lumenrail3.example,Cross-border payments,Nigeria
+ACC0320,Coralbase2,coralbase2.example,Crypto on/off-ramp,Nigeria
+ACC0321,Lumengrid8,lumengrid8.example,Remittance,Ghana
+ACC0322,Peakwire9,peakwire9.example,Remittance,Nigeria
+ACC0323,Ledgerbase4,ledgerbase4.example,Crypto on/off-ramp,Ghana
+ACC0324,Peakstack8,peakstack8.example,Remittance,Nigeria
+ACC0325,Vaulthub4,vaulthub4.example,Remittance,EU
+ACC0326,Coralwire2,coralwire2.example,Remittance,South Africa
+ACC0327,Arcly5,arcly5.example,Merchant acquiring,Nigeria
+ACC0328,Coralio5,coralio5.example,Remittance,Nigeria
+ACC0329,Novawire2,novawire2.example,Crypto on/off-ramp,UK
+ACC0330,Bridgewire8,bridgewire8.example,Neobank,EU
+ACC0331,Novastack5,novastack5.example,Merchant acquiring,Ghana
+ACC0332,Minthub2,minthub2.example,Remittance,South Africa
+ACC0333,Arcstack2,arcstack2.example,Cross-border payments,UK
+ACC0334,Paypay3,paypay3.example,Merchant acquiring,EU
+ACC0335,Swifthub7,swifthub7.example,Merchant acquiring,US
+ACC0336,Ledgerbase9,ledgerbase9.example,Neobank,South Africa
+ACC0337,Bridgelabs4,bridgelabs4.example,Remittance,Nigeria
+ACC0338,Coralgrid6,coralgrid6.example,Remittance,LatAm
+ACC0339,Ledgerpay4,ledgerpay4.example,Crypto on/off-ramp,US
+ACC0340,Peakpay7,peakpay7.example,Merchant acquiring,Ghana
+ACC0341,Lumenly,lumenly.example,Remittance,UK
+ACC0342,Payly2,payly2.example,Merchant acquiring,Kenya
+ACC0343,Peakpay5,peakpay5.example,Remittance,South Africa
+ACC0344,Peakbase4,peakbase4.example,Crypto on/off-ramp,US
+ACC0345,Kitefi4,kitefi4.example,BaaS / infra,Nigeria
+ACC0346,Lumengrid7,lumengrid7.example,BaaS / infra,Ghana
+ACC0347,Bridgebase3,bridgebase3.example,Remittance,Ghana
+ACC0348,Bridgewire4,bridgewire4.example,BaaS / infra,South Africa
+ACC0349,Swiftflow8,swiftflow8.example,Crypto on/off-ramp,South Africa
+ACC0350,Mintpay2,mintpay2.example,Neobank,LatAm
+ACC0351,Lumenpay5,lumenpay5.example,Merchant acquiring,US
+ACC0352,Peakly,peakly.example,Crypto on/off-ramp,LatAm
+ACC0353,Bridgebase8,bridgebase8.example,Merchant acquiring,South Africa
+ACC0354,Mintlabs2,mintlabs2.example,Remittance,Nigeria
+ACC0355,Fluxstack,fluxstack.example,Remittance,US
+ACC0356,Kiteflow9,kiteflow9.example,Remittance,LatAm
+ACC0357,Kitely6,kitely6.example,BaaS / infra,LatAm
+ACC0358,Vaultflow3,vaultflow3.example,Remittance,Ghana
+ACC0359,Fluxfi4,fluxfi4.example,Crypto on/off-ramp,South Africa
+ACC0360,Arcflow,arcflow.example,Cross-border payments,Ghana
+ACC0361,Vaulthub9,vaulthub9.example,Cross-border payments,Kenya
+ACC0362,Peakwire2,peakwire2.example,Cross-border payments,US
+ACC0363,Ledgerio3,ledgerio3.example,Merchant acquiring,Kenya
+ACC0364,Ledgerio6,ledgerio6.example,BaaS / infra,LatAm
+ACC0365,Paybase5,paybase5.example,Remittance,EU
+ACC0366,Kitely8,kitely8.example,Neobank,Kenya
+ACC0367,Ledgerly2,ledgerly2.example,Merchant acquiring,South Africa
+ACC0368,Payflow4,payflow4.example,Merchant acquiring,US
+ACC0369,Bridgefi5,bridgefi5.example,Merchant acquiring,Ghana
+ACC0370,Fluxflow8,fluxflow8.example,Neobank,LatAm
+ACC0371,Coralrail8,coralrail8.example,Crypto on/off-ramp,Nigeria
+ACC0372,Novarail8,novarail8.example,Crypto on/off-ramp,LatAm
+ACC0373,Novawire7,novawire7.example,Crypto on/off-ramp,US
+ACC0374,Arcflow8,arcflow8.example,Remittance,South Africa
+ACC0375,Swiftpay,swiftpay.example,Neobank,Ghana
+ACC0376,Archub2,archub2.example,Merchant acquiring,Nigeria
+ACC0377,Paypay6,paypay6.example,BaaS / infra,South Africa
+ACC0378,Vaultlabs,vaultlabs.example,Crypto on/off-ramp,South Africa
+ACC0379,Bridgelabs8,bridgelabs8.example,Cross-border payments,LatAm
+ACC0380,Fluxstack4,fluxstack4.example,Merchant acquiring,Kenya
+ACC0381,Lumenrail4,lumenrail4.example,Cross-border payments,Kenya
+ACC0382,Vaultwire,vaultwire.example,Merchant acquiring,Kenya
+ACC0383,Lumenpay4,lumenpay4.example,Cross-border payments,Ghana
+ACC0384,Mintgrid5,mintgrid5.example,Cross-border payments,LatAm
+ACC0385,Coralstack,coralstack.example,Neobank,LatAm
+ACC0386,Bridgewire9,bridgewire9.example,BaaS / infra,US
+ACC0387,Kitepay8,kitepay8.example,Neobank,LatAm
+ACC0388,Bridgehub6,bridgehub6.example,Crypto on/off-ramp,US
+ACC0389,Paypay7,paypay7.example,Crypto on/off-ramp,Nigeria
+ACC0390,Mintrail3,mintrail3.example,Remittance,South Africa
+ACC0391,Mintlabs5,mintlabs5.example,Merchant acquiring,US
+ACC0392,Orbitly7,orbitly7.example,Merchant acquiring,US
+ACC0393,Arcwire9,arcwire9.example,Merchant acquiring,LatAm
+ACC0394,Arcstack3,arcstack3.example,Neobank,Kenya
+ACC0395,Mintfi4,mintfi4.example,BaaS / infra,Nigeria
+ACC0396,Bridgebase4,bridgebase4.example,Cross-border payments,US
+ACC0397,Coralstack3,coralstack3.example,Crypto on/off-ramp,LatAm
+ACC0398,Kitebase,kitebase.example,Merchant acquiring,Nigeria
+ACC0399,Ledgerly8,ledgerly8.example,Neobank,Nigeria
+ACC0400,Lumenlabs5,lumenlabs5.example,Crypto on/off-ramp,US
+ACC0401,Paywire9,paywire9.example,BaaS / infra,EU
+ACC0402,Bridgerail8,bridgerail8.example,Neobank,Nigeria
+ACC0403,Lumenio4,lumenio4.example,BaaS / infra,South Africa
+ACC0404,Ledgerio9,ledgerio9.example,BaaS / infra,Ghana
+ACC0405,Novapay,novapay.example,Cross-border payments,LatAm
+ACC0406,Mintpay5,mintpay5.example,BaaS / infra,US
+ACC0407,Swiftrail9,swiftrail9.example,Crypto on/off-ramp,Kenya
+ACC0408,Ledgerflow6,ledgerflow6.example,Neobank,US
+ACC0409,Orbitwire3,orbitwire3.example,Merchant acquiring,Nigeria
+ACC0410,Novagrid,novagrid.example,Remittance,Kenya
+ACC0411,Swiftstack5,swiftstack5.example,Crypto on/off-ramp,Nigeria
+ACC0412,Vaultstack,vaultstack.example,Neobank,Kenya
+ACC0413,Kitehub2,kitehub2.example,Remittance,EU
+ACC0414,Archub9,archub9.example,Remittance,South Africa
+ACC0415,Paylabs7,paylabs7.example,Remittance,EU
+ACC0416,Vaultrail2,vaultrail2.example,Neobank,EU
+ACC0417,Mintflow4,mintflow4.example,Crypto on/off-ramp,LatAm
+ACC0418,Swiftbase5,swiftbase5.example,Merchant acquiring,Nigeria
+ACC0419,Bridgeio2,bridgeio2.example,BaaS / infra,UK
+ACC0420,Orbitrail8,orbitrail8.example,Merchant acquiring,Ghana
+ACC0421,Novaflow9,novaflow9.example,Remittance,EU
+ACC0422,Coralflow,coralflow.example,Crypto on/off-ramp,Ghana
+ACC0423,Kitebase6,kitebase6.example,Remittance,Nigeria
+ACC0424,Swiftgrid4,swiftgrid4.example,BaaS / infra,South Africa
+ACC0425,Paystack4,paystack4.example,BaaS / infra,EU
+ACC0426,Coralflow6,coralflow6.example,Cross-border payments,US
+ACC0427,Lumenfi6,lumenfi6.example,Neobank,LatAm
+ACC0428,Peakrail4,peakrail4.example,Cross-border payments,Kenya
+ACC0429,Kiterail9,kiterail9.example,Crypto on/off-ramp,EU
+ACC0430,Peakly4,peakly4.example,BaaS / infra,Kenya
+ACC0431,Kitestack,kitestack.example,Remittance,Ghana
+ACC0432,Mintbase,mintbase.example,BaaS / infra,US
+ACC0433,Bridgeflow2,bridgeflow2.example,Cross-border payments,Ghana
+ACC0434,Vaultbase3,vaultbase3.example,BaaS / infra,EU
+ACC0435,Lumenstack5,lumenstack5.example,Merchant acquiring,Nigeria
+ACC0436,Orbitlabs,orbitlabs.example,Crypto on/off-ramp,LatAm
+ACC0437,Minthub6,minthub6.example,Cross-border payments,South Africa
+ACC0438,Orbitgrid8,orbitgrid8.example,BaaS / infra,EU
+ACC0439,Fluxly3,fluxly3.example,Merchant acquiring,Nigeria
+ACC0440,Vaultgrid6,vaultgrid6.example,Cross-border payments,UK
+ACC0441,Bridgely7,bridgely7.example,Neobank,EU
+ACC0442,Orbitbase2,orbitbase2.example,Crypto on/off-ramp,LatAm
+ACC0443,Payfi7,payfi7.example,Cross-border payments,Nigeria
+ACC0444,Peakgrid,peakgrid.example,Remittance,US
+ACC0445,Payly6,payly6.example,BaaS / infra,UK
+ACC0446,Swiftly8,swiftly8.example,Neobank,US
+ACC0447,Arcstack5,arcstack5.example,Merchant acquiring,Kenya
+ACC0448,Peaklabs7,peaklabs7.example,Neobank,US
+ACC0449,Bridgelabs3,bridgelabs3.example,Cross-border payments,EU
+ACC0450,Vaultrail4,vaultrail4.example,Merchant acquiring,South Africa
+ACC0451,Orbithub,orbithub.example,Remittance,US
+ACC0452,Kitehub5,kitehub5.example,Crypto on/off-ramp,UK
+ACC0453,Orbitrail4,orbitrail4.example,Cross-border payments,US
+ACC0454,Arclabs4,arclabs4.example,Remittance,Kenya
+ACC0455,Mintrail8,mintrail8.example,Crypto on/off-ramp,Nigeria
+ACC0456,Kiteio,kiteio.example,Remittance,UK
+ACC0457,Fluxio7,fluxio7.example,Neobank,LatAm
+ACC0458,Novagrid6,novagrid6.example,Neobank,South Africa
+ACC0459,Fluxbase6,fluxbase6.example,Remittance,UK
+ACC0460,Mintpay8,mintpay8.example,BaaS / infra,LatAm
+ACC0461,Bridgelabs9,bridgelabs9.example,Merchant acquiring,UK
+ACC0462,Swiftio3,swiftio3.example,BaaS / infra,Nigeria
+ACC0463,Peakstack2,peakstack2.example,Remittance,UK
+ACC0464,Coralgrid3,coralgrid3.example,Merchant acquiring,LatAm
+ACC0465,Kitefi2,kitefi2.example,Remittance,Kenya
+ACC0466,Mintwire,mintwire.example,Remittance,US
+ACC0467,Minthub8,minthub8.example,BaaS / infra,LatAm
+ACC0468,Orbitfi8,orbitfi8.example,Cross-border payments,Kenya
+ACC0469,Lumengrid5,lumengrid5.example,Crypto on/off-ramp,Nigeria
+ACC0470,Novagrid2,novagrid2.example,Neobank,US
+ACC0471,Orbitflow2,orbitflow2.example,Neobank,Kenya
+ACC0472,Paypay5,paypay5.example,BaaS / infra,LatAm
+ACC0473,Peakly9,peakly9.example,Cross-border payments,US
+ACC0474,Corallabs8,corallabs8.example,Cross-border payments,South Africa
+ACC0475,Ledgerfi9,ledgerfi9.example,Merchant acquiring,Kenya
+ACC0476,Bridgegrid,bridgegrid.example,Merchant acquiring,LatAm
+ACC0477,Paygrid7,paygrid7.example,Remittance,UK
+ACC0478,Vaultwire7,vaultwire7.example,Neobank,UK
+ACC0479,Payfi5,payfi5.example,BaaS / infra,South Africa
+ACC0480,Bridgestack9,bridgestack9.example,Neobank,Kenya
+ACC0481,Payrail4,payrail4.example,Remittance,US
+ACC0482,Swiftlabs,swiftlabs.example,Crypto on/off-ramp,UK
+ACC0483,Payly8,payly8.example,BaaS / infra,EU
+ACC0484,Fluxpay7,fluxpay7.example,Remittance,Kenya
+ACC0485,Kitestack4,kitestack4.example,Crypto on/off-ramp,Ghana
+ACC0486,Orbitrail7,orbitrail7.example,BaaS / infra,Ghana
+ACC0487,Fluxly6,fluxly6.example,Crypto on/off-ramp,South Africa
+ACC0488,Swiftgrid6,swiftgrid6.example,Remittance,Kenya
+ACC0489,Coralflow8,coralflow8.example,BaaS / infra,UK
+ACC0490,Arcflow5,arcflow5.example,Merchant acquiring,LatAm
+ACC0491,Mintio8,mintio8.example,Neobank,LatAm
+ACC0492,Kitelabs6,kitelabs6.example,Crypto on/off-ramp,Ghana
+ACC0493,Ledgerbase2,ledgerbase2.example,Cross-border payments,Nigeria
+ACC0494,Corallabs2,corallabs2.example,BaaS / infra,UK
+ACC0495,Arcly3,arcly3.example,Remittance,UK
+ACC0496,Mintwire8,mintwire8.example,Merchant acquiring,Kenya
+ACC0497,Lumengrid3,lumengrid3.example,Remittance,LatAm
+ACC0498,Arcwire8,arcwire8.example,BaaS / infra,LatAm
+ACC0499,Bridgestack4,bridgestack4.example,Cross-border payments,Ghana
+ACC0500,Kitebase5,kitebase5.example,Remittance,US
+ACC0501,Peakio3,peakio3.example,Merchant acquiring,EU
+ACC0502,Bridgerail9,bridgerail9.example,Cross-border payments,LatAm
+ACC0503,Novapay3,novapay3.example,Cross-border payments,Ghana
+ACC0504,Coralgrid4,coralgrid4.example,Remittance,South Africa
+ACC0505,Fluxlabs9,fluxlabs9.example,Cross-border payments,EU
+ACC0506,Fluxly2,fluxly2.example,Cross-border payments,Ghana
+ACC0507,Vaultio6,vaultio6.example,Neobank,Ghana
+ACC0508,Kitewire,kitewire.example,BaaS / infra,Nigeria
+ACC0509,Peakflow4,peakflow4.example,BaaS / infra,EU
+ACC0510,Fluxhub9,fluxhub9.example,BaaS / infra,EU
+ACC0511,Fluxpay4,fluxpay4.example,Merchant acquiring,US
+ACC0512,Arcly2,arcly2.example,Remittance,Ghana
+ACC0513,Lumengrid6,lumengrid6.example,BaaS / infra,LatAm
+ACC0514,Mintbase4,mintbase4.example,Merchant acquiring,EU
+ACC0515,Arcwire2,arcwire2.example,BaaS / infra,South Africa
+ACC0516,Orbitfi9,orbitfi9.example,Cross-border payments,US
+ACC0517,Novastack2,novastack2.example,Remittance,LatAm
+ACC0518,Lumenlabs7,lumenlabs7.example,BaaS / infra,Ghana
+ACC0519,Coralhub9,coralhub9.example,BaaS / infra,Ghana
+ACC0520,Swiftlabs4,swiftlabs4.example,Crypto on/off-ramp,EU
+ACC0521,Paypay9,paypay9.example,Cross-border payments,US
+ACC0522,Swiftlabs7,swiftlabs7.example,Neobank,UK
+ACC0523,Coralstack4,coralstack4.example,Cross-border payments,EU
+ACC0524,Swiftio8,swiftio8.example,BaaS / infra,South Africa
+ACC0525,Payio8,payio8.example,Neobank,UK
+ACC0526,Vaultlabs4,vaultlabs4.example,Cross-border payments,Kenya
+ACC0527,Orbitrail5,orbitrail5.example,Crypto on/off-ramp,UK
+ACC0528,Bridgepay5,bridgepay5.example,Crypto on/off-ramp,US
+ACC0529,Arcrail8,arcrail8.example,Crypto on/off-ramp,South Africa
+ACC0530,Vaultlabs7,vaultlabs7.example,BaaS / infra,US
+ACC0531,Novapay8,novapay8.example,Cross-border payments,South Africa
+ACC0532,Payrail3,payrail3.example,Cross-border payments,LatAm
+ACC0533,Lumenio7,lumenio7.example,BaaS / infra,EU
+ACC0534,Fluxio6,fluxio6.example,Cross-border payments,LatAm
+ACC0535,Arcfi7,arcfi7.example,BaaS / infra,UK
+ACC0536,Fluxfi6,fluxfi6.example,Cross-border payments,Nigeria
+ACC0537,Ledgerly4,ledgerly4.example,BaaS / infra,LatAm
+ACC0538,Coralgrid8,coralgrid8.example,BaaS / infra,Kenya
+ACC0539,Payrail9,payrail9.example,Merchant acquiring,EU
+ACC0540,Mintio5,mintio5.example,Remittance,EU
+ACC0541,Swiftpay3,swiftpay3.example,Merchant acquiring,EU
+ACC0542,Payio7,payio7.example,Cross-border payments,South Africa
+ACC0543,Ledgerflow7,ledgerflow7.example,Neobank,Ghana
+ACC0544,Arcfi3,arcfi3.example,BaaS / infra,Nigeria
+ACC0545,Arcio5,arcio5.example,Cross-border payments,Ghana
+ACC0546,Mintbase3,mintbase3.example,Neobank,EU
+ACC0547,Bridgehub2,bridgehub2.example,Cross-border payments,Ghana
+ACC0548,Mintgrid7,mintgrid7.example,Neobank,Ghana
+ACC0549,Corallabs9,corallabs9.example,Neobank,Nigeria
+ACC0550,Vaultgrid4,vaultgrid4.example,Cross-border payments,US
+ACC0551,Orbitflow8,orbitflow8.example,Neobank,Kenya
+ACC0552,Lumenbase4,lumenbase4.example,Merchant acquiring,LatAm
+ACC0553,Ledgerstack7,ledgerstack7.example,Remittance,South Africa
+ACC0554,Ledgerpay3,ledgerpay3.example,Crypto on/off-ramp,Ghana
+ACC0555,Vaultio5,vaultio5.example,Cross-border payments,EU
+ACC0556,Fluxwire4,fluxwire4.example,Crypto on/off-ramp,Nigeria
+ACC0557,Kitebase7,kitebase7.example,Merchant acquiring,UK
+ACC0558,Novaly7,novaly7.example,Remittance,EU
+ACC0559,Swiftrail5,swiftrail5.example,Cross-border payments,EU
+ACC0560,Kitebase9,kitebase9.example,Merchant acquiring,EU
+ACC0561,Paywire3,paywire3.example,Cross-border payments,US
+ACC0562,Lumenwire9,lumenwire9.example,Neobank,Nigeria
+ACC0563,Lumenrail9,lumenrail9.example,Cross-border payments,Ghana
+ACC0564,Paypay2,paypay2.example,Merchant acquiring,Nigeria
+ACC0565,Ledgerflow3,ledgerflow3.example,Merchant acquiring,Nigeria
+ACC0566,Coralbase5,coralbase5.example,Remittance,Nigeria
+ACC0567,Novarail2,novarail2.example,Crypto on/off-ramp,EU
+ACC0568,Vaultio8,vaultio8.example,Remittance,South Africa
+ACC0569,Corally,corally.example,BaaS / infra,LatAm
+ACC0570,Fluxgrid,fluxgrid.example,Cross-border payments,Ghana
+ACC0571,Paygrid2,paygrid2.example,Cross-border payments,South Africa
+ACC0572,Novahub8,novahub8.example,Cross-border payments,LatAm
+ACC0573,Orbitio5,orbitio5.example,Crypto on/off-ramp,Ghana
+ACC0574,Orbitflow7,orbitflow7.example,Remittance,Kenya
+ACC0575,Fluxly9,fluxly9.example,BaaS / infra,EU
+ACC0576,Ledgerrail8,ledgerrail8.example,Merchant acquiring,Ghana
+ACC0577,Vaultlabs6,vaultlabs6.example,Crypto on/off-ramp,US
+ACC0578,Kitegrid8,kitegrid8.example,Crypto on/off-ramp,LatAm
+ACC0579,Novapay6,novapay6.example,Merchant acquiring,EU
+ACC0580,Vaultrail3,vaultrail3.example,Crypto on/off-ramp,EU
+ACC0581,Swiftstack4,swiftstack4.example,Merchant acquiring,Nigeria
+ACC0582,Coralhub2,coralhub2.example,Merchant acquiring,LatAm
+ACC0583,Orbitbase9,orbitbase9.example,Remittance,Nigeria
+ACC0584,Mintlabs7,mintlabs7.example,Cross-border payments,Nigeria
+ACC0585,Swiftgrid5,swiftgrid5.example,BaaS / infra,Ghana
+ACC0586,Orbitrail9,orbitrail9.example,Merchant acquiring,LatAm
+ACC0587,Lumenly7,lumenly7.example,Remittance,Kenya
+ACC0588,Vaultio7,vaultio7.example,Merchant acquiring,Ghana
+ACC0589,Mintly5,mintly5.example,Merchant acquiring,US
+ACC0590,Fluxrail2,fluxrail2.example,Remittance,Kenya
+ACC0591,Ledgerwire3,ledgerwire3.example,Merchant acquiring,Nigeria
+ACC0592,Arcly8,arcly8.example,Merchant acquiring,LatAm
+ACC0593,Paywire5,paywire5.example,Remittance,Nigeria
+ACC0594,Bridgegrid7,bridgegrid7.example,Cross-border payments,South Africa
+ACC0595,Arcio9,arcio9.example,Cross-border payments,Ghana
+ACC0596,Lumenio8,lumenio8.example,Crypto on/off-ramp,South Africa
+ACC0597,Fluxly4,fluxly4.example,Neobank,LatAm
+ACC0598,Coralhub7,coralhub7.example,BaaS / infra,Ghana
+ACC0599,Novagrid7,novagrid7.example,BaaS / infra,EU
+ACC0600,Swiftly5,swiftly5.example,Crypto on/off-ramp,US

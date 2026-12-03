@@ -1,0 +1,601 @@
+rank,account_id,company,segment,hq,tier,priority_score,expected_reply_rate,log_lift,live_signals,icp_fit,why
+1,ACC0250,Vaultrail,Remittance,Ghana,A,100,0.3482,2.4173,6,,funding_round (7d ago: Series B $45M) +0.82; hiring_compliance_ops (4d ago: 3x Fraud Analyst) +0.63; market_expansion (30d ago: went live in Kenya) +0.59
+2,ACC0473,Peakly9,Cross-border payments,US,A,100,0.2144,1.7459,3,,hiring_compliance_ops (0d ago: Payments Ops Lead) +0.70; funding_round (58d ago: Seed $3M) +0.56; website_visit_pricing (7d ago: /pricing) +0.49
+3,ACC0032,Swifthub6,Neobank,Nigeria,A,100,0.2034,1.6792,3,,market_expansion (4d ago: launched UK→GH corridor) +0.87; hiring_compliance_ops (9d ago: MLRO) +0.56; hiring_compliance_ops (16d ago: Payments Ops Lead) +0.24
+4,ACC0415,Paylabs7,Remittance,EU,A,99,0.1965,1.6357,2,,market_expansion (0d ago: went live in Kenya) +0.93; funding_round (27d ago: Series A $15M) +0.71
+5,ACC0359,Fluxfi4,Crypto on/off-ramp,South Africa,A,99,0.1934,1.6161,3,,funding_round (32d ago: Series B $45M) +0.68; hiring_compliance_ops (4d ago: 3x Fraud Analyst) +0.63; hiring_compliance_ops (6d ago: 3x Fraud Analyst) +0.30
+6,ACC0532,Payrail3,Cross-border payments,LatAm,A,99,0.1809,1.5344,4,,funding_round (14d ago: Series C $110M) +0.78; market_expansion (39d ago: launched US→NG corridor) +0.51; tech_stack_change (80d ago: new fraud engine) +0.18
+7,ACC0137,Mintlabs6,Merchant acquiring,US,A,99,0.1785,1.5176,6,,hiring_compliance_ops (16d ago: Head of Compliance) +0.48; funding_round (83d ago: Series A $15M) +0.46; market_expansion (62d ago: launched US→NG corridor) +0.36
+8,ACC0498,Arcwire8,BaaS / infra,LatAm,A,99,0.1773,1.5095,3,,funding_round (8d ago: Seed $3M) +0.82; tech_stack_change (17d ago: added a second processor) +0.37; hiring_compliance_ops (33d ago: Head of Compliance) +0.32
+9,ACC0537,Ledgerly4,BaaS / infra,LatAm,A,99,0.1767,1.5052,7,,hiring_compliance_ops (22d ago: 3x Fraud Analyst) +0.42; tech_stack_change (7d ago: new fraud engine) +0.41; website_visit_other (6d ago: /careers) +0.25
+10,ACC0495,Arcly3,Remittance,UK,A,98,0.1741,1.4877,6,,licence_granted (65d ago: US MSB registration) +0.41; hiring_compliance_ops (23d ago: 3x Fraud Analyst) +0.41; funding_round (159d ago: Series C $110M) +0.26
+11,ACC0117,Orbitgrid4,Neobank,Kenya,A,98,0.171,1.4658,2,,market_expansion (3d ago: launched US→NG corridor) +0.89; hiring_compliance_ops (8d ago: MLRO) +0.58
+12,ACC0346,Lumengrid7,BaaS / infra,Ghana,A,98,0.1704,1.4614,3,,market_expansion (6d ago: went live in Kenya) +0.85; funding_round (86d ago: Series B $45M) +0.45; market_expansion (67d ago: launched US→NG corridor) +0.17
+13,ACC0311,Peaklabs6,Cross-border payments,LatAm,A,98,0.169,1.4516,2,,licence_granted (11d ago: UK EMI licence) +0.77; market_expansion (20d ago: launched UK→GH corridor) +0.68
+14,ACC0451,Orbithub,Remittance,US,A,98,0.1666,1.4345,3,,funding_round (8d ago: Seed $3M) +0.82; hiring_compliance_ops (9d ago: Payments Ops Lead) +0.56; hiring_compliance_ops (82d ago: 3x Fraud Analyst) +0.05
+15,ACC0018,Payfi,Remittance,UK,A,98,0.1576,1.3684,3,,website_visit_pricing (4d ago: /demo) +0.67; market_expansion (60d ago: launched EU payouts) +0.37; website_visit_other (3d ago: /docs) +0.33
+16,ACC0471,Orbitflow2,Neobank,Kenya,A,97,0.156,1.356,4,,market_expansion (28d ago: launched in Mexico) +0.60; hiring_compliance_ops (24d ago: MLRO) +0.40; tech_stack_change (39d ago: new fraud engine) +0.29
+17,ACC0228,Orbitrail,Neobank,Kenya,A,97,0.1557,1.3536,4,,hiring_compliance_ops (0d ago: 3x Fraud Analyst) +0.70; market_expansion (34d ago: launched UK→GH corridor) +0.55; hiring_compliance_ops (65d ago: MLRO) +0.08
+18,ACC0130,Kitely,Merchant acquiring,UK,A,97,0.154,1.3407,5,,market_expansion (31d ago: launched in Mexico) +0.58; funding_round (106d ago: Seed $3M) +0.38; hiring_compliance_ops (42d ago: 3x Fraud Analyst) +0.26
+19,ACC0499,Bridgestack4,Cross-border payments,Ghana,A,97,0.1529,1.3319,3,,market_expansion (29d ago: launched in Mexico) +0.59; hiring_compliance_ops (7d ago: 3x Fraud Analyst) +0.59; funding_round (232d ago: Series A $15M) +0.15
+20,ACC0586,Orbitrail9,Merchant acquiring,LatAm,A,97,0.1515,1.3216,2,,market_expansion (21d ago: launched EU payouts) +0.67; hiring_compliance_ops (3d ago: Payments Ops Lead) +0.65
+21,ACC0222,Arcstack,Cross-border payments,Ghana,A,97,0.1505,1.3137,3,,funding_round (46d ago: Series B $45M) +0.61; market_expansion (38d ago: launched EU payouts) +0.52; tech_stack_change (76d ago: added a second processor) +0.19
+22,ACC0396,Bridgebase4,Cross-border payments,US,A,96,0.1505,1.3136,2,,market_expansion (8d ago: launched EU payouts) +0.82; hiring_compliance_ops (15d ago: 3x Fraud Analyst) +0.49
+23,ACC0279,Ledgerlabs3,Remittance,Kenya,A,96,0.1492,1.303,4,,market_expansion (7d ago: launched EU payouts) +0.83; hiring_compliance_ops (44d ago: MLRO) +0.25; market_expansion (69d ago: launched US→NG corridor) +0.16
+24,ACC0262,Payhub3,Remittance,UK,A,96,0.1435,1.2576,3,,hiring_compliance_ops (7d ago: 3x Fraud Analyst) +0.59; tech_stack_change (18d ago: added card issuing) +0.36; website_visit_other (4d ago: /docs) +0.30
+25,ACC0531,Novapay8,Cross-border payments,South Africa,A,96,0.1412,1.2393,4,,website_visit_pricing (2d ago: /demo) +0.81; funding_round (203d ago: Series A $15M) +0.18; licence_granted (156d ago: US MSB registration) +0.14
+26,ACC0052,Swiftflow,Crypto on/off-ramp,EU,A,96,0.139,1.2206,3,,market_expansion (22d ago: launched in Mexico) +0.66; funding_round (100d ago: Seed $3M) +0.40; market_expansion (71d ago: launched UK→GH corridor) +0.16
+27,ACC0575,Fluxly9,BaaS / infra,EU,A,96,0.1373,1.206,3,,market_expansion (11d ago: launched UK→GH corridor) +0.78; tech_stack_change (40d ago: moved BaaS provider) +0.28; tech_stack_change (41d ago: new fraud engine) +0.14
+28,ACC0585,Swiftgrid5,BaaS / infra,Ghana,A,95,0.1357,1.1929,4,,market_expansion (17d ago: launched US→NG corridor) +0.72; hiring_compliance_ops (41d ago: 3x Fraud Analyst) +0.27; funding_round (262d ago: Series B $45M) +0.12
+29,ACC0449,Bridgelabs3,Cross-border payments,EU,A,95,0.1349,1.186,3,,funding_round (2d ago: Seed $3M) +0.86; market_expansion (86d ago: launched UK→GH corridor) +0.25; tech_stack_change (146d ago: moved BaaS provider) +0.08
+30,ACC0218,Vaulthub,Remittance,Ghana,A,95,0.1339,1.1777,4,,hiring_compliance_ops (10d ago: Support Lead (payments)) +0.55; hiring_compliance_ops (12d ago: Support Lead (payments)) +0.26; funding_round (166d ago: Series B $45M) +0.24
+31,ACC0260,Novastack9,BaaS / infra,Ghana,A,95,0.1334,1.1735,5,,tech_stack_change (9d ago: moved BaaS provider) +0.40; website_visit_other (4d ago: /blog) +0.30; funding_round (167d ago: Seed $3M) +0.24
+32,ACC0129,Kiteflow3,Cross-border payments,Kenya,A,95,0.1331,1.1707,5,,hiring_compliance_ops (23d ago: 3x Fraud Analyst) +0.41; funding_round (122d ago: Seed $3M) +0.34; hiring_compliance_ops (24d ago: MLRO) +0.20
+33,ACC0039,Ledgerbase7,Cross-border payments,US,A,95,0.1314,1.1557,3,,funding_round (55d ago: Series A $15M) +0.57; website_visit_pricing (7d ago: /pricing (3 pages)) +0.49; website_visit_other (16d ago: /careers) +0.09
+34,ACC0284,Coralrail5,Merchant acquiring,UK,A,94,0.1306,1.1484,2,,funding_round (12d ago: Series C $110M) +0.79; hiring_compliance_ops (29d ago: Support Lead (payments)) +0.36
+35,ACC0208,Mintrail9,BaaS / infra,Kenya,A,94,0.1297,1.1409,3,,market_expansion (11d ago: launched US→NG corridor) +0.78; website_visit_pricing (13d ago: /pricing) +0.27; website_visit_pricing (18d ago: /pricing (3 pages)) +0.08
+36,ACC0404,Ledgerio9,BaaS / infra,Ghana,A,94,0.1294,1.1381,3,,market_expansion (13d ago: launched UK→GH corridor) +0.76; licence_granted (109d ago: EU PSD2 licence) +0.25; market_expansion (83d ago: launched EU payouts) +0.13
+37,ACC0092,Peaklabs,Neobank,UK,A,94,0.1276,1.1216,4,,licence_granted (48d ago: EU PSD2 licence) +0.50; hiring_compliance_ops (27d ago: 3x Fraud Analyst) +0.37; funding_round (209d ago: Series C $110M) +0.17
+38,ACC0053,Coralbase,Merchant acquiring,US,A,94,0.1273,1.119,3,,hiring_compliance_ops (1d ago: MLRO) +0.68; market_expansion (81d ago: launched UK→GH corridor) +0.27; funding_round (210d ago: Series C $110M) +0.17
+39,ACC0501,Peakio3,Merchant acquiring,EU,A,94,0.1262,1.1092,3,,funding_round (73d ago: Seed $3M) +0.50; market_expansion (48d ago: launched in Mexico) +0.44; hiring_compliance_ops (61d ago: Payments Ops Lead) +0.17
+40,ACC0364,Ledgerio6,BaaS / infra,LatAm,A,93,0.1259,1.1064,2,,licence_granted (3d ago: Kenya PSP licence) +0.84; hiring_compliance_ops (42d ago: Support Lead (payments)) +0.26
+41,ACC0082,Fluxly5,Neobank,Kenya,A,93,0.1255,1.1033,3,,market_expansion (4d ago: launched EU payouts) +0.87; licence_granted (172d ago: CBN PSP licence (NG)) +0.12; hiring_compliance_ops (80d ago: Payments Ops Lead) +0.11
+42,ACC0064,Ledgerwire,BaaS / infra,Nigeria,A,93,0.1253,1.1012,4,,hiring_compliance_ops (16d ago: MLRO) +0.48; funding_round (132d ago: Series C $110M) +0.31; hiring_compliance_ops (28d ago: MLRO) +0.18
+43,ACC0099,Vaultbase,BaaS / infra,US,A,93,0.1242,1.0914,3,,licence_granted (11d ago: UK EMI licence) +0.77; market_expansion (89d ago: went live in Kenya) +0.24; hiring_compliance_ops (90d ago: 3x Fraud Analyst) +0.09
+44,ACC0275,Fluxlabs,Crypto on/off-ramp,Ghana,A,93,0.1242,1.0914,2,,market_expansion (2d ago: launched UK→GH corridor) +0.90; licence_granted (132d ago: Kenya PSP licence) +0.19
+45,ACC0367,Ledgerly2,Merchant acquiring,South Africa,A,93,0.1239,1.088,3,,hiring_compliance_ops (2d ago: Support Lead (payments)) +0.66; market_expansion (58d ago: launched EU payouts) +0.38; hiring_compliance_ops (90d ago: Support Lead (payments)) +0.04
+46,ACC0356,Kiteflow9,Remittance,LatAm,A,92,0.123,1.0797,2,,funding_round (56d ago: Series C $110M) +0.56; hiring_compliance_ops (13d ago: Support Lead (payments)) +0.52
+47,ACC0589,Mintly5,Merchant acquiring,US,A,92,0.1229,1.0788,2,,hiring_compliance_ops (4d ago: Payments Ops Lead) +0.63; funding_round (87d ago: Series B $45M) +0.44
+48,ACC0413,Kitehub2,Remittance,EU,A,92,0.1229,1.0786,2,,hiring_compliance_ops (11d ago: 3x Fraud Analyst) +0.54; funding_round (62d ago: Series A $15M) +0.54
+49,ACC0022,Payio,Remittance,LatAm,A,92,0.1227,1.0773,4,,licence_granted (42d ago: CBN PSP licence (NG)) +0.54; hiring_compliance_ops (40d ago: Payments Ops Lead) +0.28; website_visit_other (11d ago: /docs) +0.15
+50,ACC0212,Mintstack9,Merchant acquiring,LatAm,A,92,0.1223,1.0737,2,,market_expansion (3d ago: launched in Mexico) +0.89; tech_stack_change (76d ago: moved BaaS provider) +0.19
+51,ACC0547,Bridgehub2,Cross-border payments,Ghana,A,92,0.1208,1.0597,3,,licence_granted (24d ago: Kenya PSP licence) +0.66; market_expansion (93d ago: launched UK→GH corridor) +0.22; funding_round (207d ago: Series B $45M) +0.18
+52,ACC0189,Fluxfi8,Crypto on/off-ramp,Nigeria,A,91,0.1206,1.0577,2,,funding_round (1d ago: Series C $110M) +0.86; hiring_compliance_ops (55d ago: Payments Ops Lead) +0.20
+53,ACC0072,Ledgerrail5,Merchant acquiring,US,A,91,0.1181,1.0335,3,,licence_granted (37d ago: CBN PSP licence (NG)) +0.57; website_visit_pricing (11d ago: /pricing (3 pages)) +0.33; hiring_compliance_ops (72d ago: Support Lead (payments)) +0.13
+54,ACC0374,Arcflow8,Remittance,South Africa,A,91,0.1181,1.0333,3,,funding_round (20d ago: Series C $110M) +0.75; market_expansion (110d ago: launched EU payouts) +0.17; hiring_compliance_ops (77d ago: 3x Fraud Analyst) +0.12
+55,ACC0257,Kiterail,Remittance,UK,A,91,0.1173,1.026,3,,hiring_compliance_ops (12d ago: Payments Ops Lead) +0.53; licence_granted (107d ago: UK EMI licence) +0.25; tech_stack_change (52d ago: added card issuing) +0.25
+56,ACC0583,Orbitbase9,Remittance,Nigeria,A,91,0.1153,1.007,2,,funding_round (49d ago: Series C $110M) +0.60; market_expansion (53d ago: launched US→NG corridor) +0.41
+57,ACC0481,Payrail4,Remittance,US,A,91,0.1147,1.0006,4,,hiring_compliance_ops (14d ago: 3x Fraud Analyst) +0.50; tech_stack_change (60d ago: moved BaaS provider) +0.22; website_visit_pricing (19d ago: /demo) +0.15
+58,ACC0040,Arcgrid,Merchant acquiring,Nigeria,A,90,0.1145,0.9987,3,,licence_granted (58d ago: Kenya PSP licence) +0.45; tech_stack_change (23d ago: added a second processor) +0.34; hiring_compliance_ops (52d ago: Head of Compliance) +0.21
+59,ACC0204,Peaklabs9,Merchant acquiring,Ghana,A,90,0.1144,0.9973,3,,website_visit_pricing (3d ago: /demo) +0.73; hiring_compliance_ops (54d ago: 3x Fraud Analyst) +0.20; hiring_compliance_ops (74d ago: Support Lead (payments)) +0.06
+60,ACC0584,Mintlabs7,Cross-border payments,Nigeria,A,90,0.1139,0.9929,2,,website_visit_pricing (2d ago: /pricing (3 pages)) +0.81; tech_stack_change (78d ago: new fraud engine) +0.18
+61,ACC0015,Arcbase,Neobank,US,A,90,0.1131,0.9847,2,,funding_round (63d ago: Series A $15M) +0.54; website_visit_other (0d ago: /docs) +0.45
+62,ACC0246,Bridgely9,Crypto on/off-ramp,US,A,90,0.1114,0.9673,3,,market_expansion (27d ago: launched EU payouts) +0.61; funding_round (142d ago: Series A $15M) +0.29; market_expansion (130d ago: launched EU payouts) +0.06
+63,ACC0077,Novalabs,Remittance,LatAm,A,90,0.1099,0.9524,2,,market_expansion (12d ago: launched US→NG corridor) +0.77; tech_stack_change (79d ago: new fraud engine) +0.18
+64,ACC0304,Kitehub6,BaaS / infra,Ghana,B,89,0.1098,0.9513,2,,hiring_compliance_ops (9d ago: Head of Compliance) +0.56; market_expansion (57d ago: launched EU payouts) +0.39
+65,ACC0242,Swiftfi7,Neobank,UK,B,89,0.1096,0.9492,2,,hiring_compliance_ops (1d ago: Head of Compliance) +0.68; hiring_compliance_ops (11d ago: Payments Ops Lead) +0.27
+66,ACC0599,Novagrid7,BaaS / infra,EU,B,89,0.1092,0.9449,4,,hiring_compliance_ops (2d ago: 3x Fraud Analyst) +0.66; hiring_compliance_ops (41d ago: MLRO) +0.13; tech_stack_change (114d ago: moved BaaS provider) +0.12
+67,ACC0309,Vaultfi4,Neobank,US,B,89,0.1085,0.938,2,,funding_round (47d ago: Series B $45M) +0.61; website_visit_pricing (11d ago: /demo) +0.33
+68,ACC0067,Fluxfi,Crypto on/off-ramp,UK,B,89,0.1081,0.9339,2,,hiring_compliance_ops (7d ago: Support Lead (payments)) +0.59; funding_round (121d ago: Seed $3M) +0.34
+69,ACC0025,Arclabs8,Neobank,Ghana,B,89,0.108,0.9333,3,,hiring_compliance_ops (22d ago: 3x Fraud Analyst) +0.42; website_visit_pricing (10d ago: /pricing) +0.37; tech_stack_change (96d ago: added card issuing) +0.15
+70,ACC0556,Fluxwire4,Crypto on/off-ramp,Nigeria,B,88,0.1073,0.9255,2,,market_expansion (7d ago: launched UK→GH corridor) +0.83; market_expansion (106d ago: launched UK→GH corridor) +0.09
+71,ACC0055,Mintfi,Merchant acquiring,Ghana,B,88,0.1067,0.9192,4,,hiring_compliance_ops (12d ago: 3x Fraud Analyst) +0.53; hiring_compliance_ops (29d ago: Head of Compliance) +0.18; tech_stack_change (85d ago: added card issuing) +0.17
+72,ACC0366,Kitely8,Neobank,Kenya,B,88,0.1066,0.9179,2,,hiring_compliance_ops (1d ago: Support Lead (payments)) +0.68; funding_round (168d ago: Series C $110M) +0.24
+73,ACC0399,Ledgerly8,Neobank,Nigeria,B,88,0.1054,0.9057,2,,market_expansion (14d ago: went live in Kenya) +0.75; tech_stack_change (91d ago: moved BaaS provider) +0.16
+74,ACC0594,Bridgegrid7,Cross-border payments,South Africa,B,88,0.1045,0.8966,3,,market_expansion (41d ago: launched UK→GH corridor) +0.49; market_expansion (45d ago: went live in Kenya) +0.23; funding_round (212d ago: Seed $3M) +0.17
+75,ACC0358,Vaultflow3,Remittance,Ghana,B,88,0.1037,0.8877,1,,market_expansion (3d ago: launched UK→GH corridor) +0.89
+76,ACC0434,Vaultbase3,BaaS / infra,EU,B,87,0.1037,0.8873,4,,hiring_compliance_ops (17d ago: Support Lead (payments)) +0.47; funding_round (189d ago: Seed $3M) +0.20; market_expansion (127d ago: went live in Kenya) +0.13
+77,ACC0493,Ledgerbase2,Cross-border payments,Nigeria,B,87,0.1037,0.8873,3,,hiring_compliance_ops (5d ago: MLRO) +0.62; website_visit_other (11d ago: /docs) +0.15; funding_round (261d ago: Seed $3M) +0.12
+78,ACC0344,Peakbase4,Crypto on/off-ramp,US,B,87,0.1036,0.8863,3,,market_expansion (39d ago: launched in Mexico) +0.51; funding_round (163d ago: Series B $45M) +0.25; hiring_compliance_ops (73d ago: Head of Compliance) +0.13
+79,ACC0582,Coralhub2,Merchant acquiring,LatAm,B,87,0.1034,0.8846,3,,hiring_compliance_ops (4d ago: MLRO) +0.63; hiring_compliance_ops (20d ago: Support Lead (payments)) +0.22; hiring_compliance_ops (74d ago: Payments Ops Lead) +0.03
+80,ACC0514,Mintbase4,Merchant acquiring,EU,B,87,0.1034,0.8844,2,,funding_round (31d ago: Series A $15M) +0.68; hiring_compliance_ops (54d ago: Payments Ops Lead) +0.20
+81,ACC0276,Swiftgrid,Cross-border payments,Kenya,B,87,0.103,0.8803,2,,licence_granted (20d ago: UK EMI licence) +0.69; licence_granted (73d ago: CBN PSP licence (NG)) +0.19
+82,ACC0118,Coralgrid,BaaS / infra,EU,B,86,0.1027,0.8766,4,,hiring_compliance_ops (18d ago: 3x Fraud Analyst) +0.46; website_visit_pricing (16d ago: /pricing (3 pages)) +0.20; hiring_compliance_ops (38d ago: Support Lead (payments)) +0.14
+83,ACC0409,Orbitwire3,Merchant acquiring,Nigeria,B,86,0.1025,0.8742,2,,funding_round (69d ago: Series A $15M) +0.51; market_expansion (61d ago: launched UK→GH corridor) +0.36
+84,ACC0008,Novaflow,Crypto on/off-ramp,EU,B,86,0.1019,0.8681,3,,hiring_compliance_ops (17d ago: Head of Compliance) +0.47; funding_round (117d ago: Series B $45M) +0.35; hiring_compliance_ops (88d ago: Head of Compliance) +0.05
+85,ACC0505,Fluxlabs9,Cross-border payments,EU,B,86,0.1019,0.8679,2,,hiring_compliance_ops (3d ago: MLRO) +0.65; hiring_compliance_ops (20d ago: Head of Compliance) +0.22
+86,ACC0007,Peakio,Remittance,Nigeria,B,86,0.1016,0.8652,4,,hiring_compliance_ops (28d ago: Support Lead (payments)) +0.36; funding_round (156d ago: Series B $45M) +0.26; hiring_compliance_ops (31d ago: 3x Fraud Analyst) +0.17
+87,ACC0005,Ledgerrail,Remittance,Kenya,B,86,0.1014,0.8626,1,,funding_round (1d ago: Series A $15M) +0.86
+88,ACC0167,Payrail2,BaaS / infra,US,B,85,0.1013,0.862,3,,funding_round (76d ago: Seed $3M) +0.48; tech_stack_change (68d ago: switched KYC vendor) +0.20; hiring_compliance_ops (60d ago: Head of Compliance) +0.17
+89,ACC0156,Bridgelabs,BaaS / infra,Kenya,B,85,0.1012,0.8608,3,,market_expansion (40d ago: went live in Kenya) +0.50; funding_round (186d ago: Series A $15M) +0.21; website_visit_other (11d ago: /careers) +0.15
+90,ACC0522,Swiftlabs7,Neobank,UK,B,85,0.101,0.8582,3,,hiring_compliance_ops (2d ago: 3x Fraud Analyst) +0.66; website_visit_pricing (21d ago: /pricing (3 pages)) +0.12; hiring_compliance_ops (69d ago: Payments Ops Lead) +0.07
+91,ACC0313,Orbitio6,Neobank,Ghana,B,85,0.1008,0.8559,3,,funding_round (104d ago: Series B $45M) +0.39; hiring_compliance_ops (34d ago: Payments Ops Lead) +0.32; market_expansion (119d ago: launched in Mexico) +0.15
+92,ACC0061,Swiftly,Merchant acquiring,UK,B,85,0.1004,0.8511,2,,funding_round (85d ago: Series C $110M) +0.45; hiring_compliance_ops (24d ago: Payments Ops Lead) +0.40
+93,ACC0232,Vaultly4,Remittance,EU,B,85,0.1003,0.85,2,,licence_granted (18d ago: UK EMI licence) +0.71; hiring_compliance_ops (69d ago: Head of Compliance) +0.14
+94,ACC0146,Bridgeio5,BaaS / infra,LatAm,B,84,0.0997,0.8436,3,,market_expansion (38d ago: launched US→NG corridor) +0.52; tech_stack_change (65d ago: added a second processor) +0.21; hiring_compliance_ops (78d ago: 3x Fraud Analyst) +0.11
+95,ACC0199,Mintlabs4,Neobank,UK,B,84,0.0992,0.8381,2,,market_expansion (26d ago: launched US→NG corridor) +0.62; market_expansion (50d ago: went live in Kenya) +0.22
+96,ACC0345,Kitefi4,BaaS / infra,Nigeria,B,84,0.099,0.8358,2,,funding_round (32d ago: Series C $110M) +0.68; tech_stack_change (91d ago: switched KYC vendor) +0.16
+97,ACC0132,Mintflow7,Remittance,Ghana,B,84,0.098,0.8243,5,,tech_stack_change (41d ago: moved BaaS provider) +0.28; hiring_compliance_ops (49d ago: Payments Ops Lead) +0.22; website_visit_other (12d ago: /docs) +0.14
+98,ACC0329,Novawire2,Crypto on/off-ramp,UK,B,84,0.0977,0.8218,2,,tech_stack_change (5d ago: switched KYC vendor) +0.42; hiring_compliance_ops (24d ago: 3x Fraud Analyst) +0.40
+99,ACC0305,Arcrail6,BaaS / infra,EU,B,84,0.0972,0.8158,5,,website_visit_pricing (7d ago: /pricing (3 pages)) +0.49; tech_stack_change (83d ago: moved BaaS provider) +0.17; website_visit_other (15d ago: /careers) +0.10
+100,ACC0334,Paypay3,Merchant acquiring,EU,B,83,0.0969,0.8123,2,,hiring_compliance_ops (11d ago: MLRO) +0.54; website_visit_pricing (13d ago: /demo) +0.27
+101,ACC0010,Fluxflow,BaaS / infra,LatAm,B,83,0.0967,0.8093,1,,market_expansion (9d ago: launched EU payouts) +0.81
+102,ACC0519,Coralhub9,BaaS / infra,Ghana,B,83,0.0966,0.8091,4,,hiring_compliance_ops (37d ago: Head of Compliance) +0.30; website_visit_pricing (13d ago: /demo) +0.27; tech_stack_change (95d ago: switched KYC vendor) +0.15
+103,ACC0423,Kitebase6,Remittance,Nigeria,B,83,0.0965,0.8077,2,,hiring_compliance_ops (19d ago: 3x Fraud Analyst) +0.45; tech_stack_change (19d ago: added a second processor) +0.36
+104,ACC0207,Peaklabs5,Neobank,EU,B,83,0.0961,0.8025,2,,hiring_compliance_ops (22d ago: Payments Ops Lead) +0.42; licence_granted (71d ago: CBN PSP licence (NG)) +0.38
+105,ACC0442,Orbitbase2,Crypto on/off-ramp,LatAm,B,83,0.0958,0.7996,2,,licence_granted (54d ago: CBN PSP licence (NG)) +0.47; hiring_compliance_ops (32d ago: Payments Ops Lead) +0.33
+106,ACC0267,Vaulthub6,BaaS / infra,South Africa,B,82,0.0949,0.7889,2,,hiring_compliance_ops (2d ago: Support Lead (payments)) +0.66; funding_round (252d ago: Series B $45M) +0.12
+107,ACC0126,Novaly3,Cross-border payments,Ghana,B,82,0.094,0.7791,3,,hiring_compliance_ops (12d ago: Head of Compliance) +0.53; hiring_compliance_ops (23d ago: Payments Ops Lead) +0.20; hiring_compliance_ops (56d ago: Support Lead (payments)) +0.05
+108,ACC0538,Coralgrid8,BaaS / infra,Kenya,B,82,0.0939,0.7768,4,,funding_round (126d ago: Series C $110M) +0.33; hiring_compliance_ops (44d ago: Payments Ops Lead) +0.25; market_expansion (127d ago: launched US→NG corridor) +0.13
+109,ACC0381,Lumenrail4,Cross-border payments,Kenya,B,82,0.0936,0.7744,1,,funding_round (15d ago: Series C $110M) +0.77
+110,ACC0541,Swiftpay3,Merchant acquiring,EU,B,82,0.0933,0.7708,4,,hiring_compliance_ops (36d ago: Support Lead (payments)) +0.30; funding_round (170d ago: Series C $110M) +0.23; licence_granted (171d ago: UK EMI licence) +0.12
+111,ACC0115,Mintrail2,Remittance,EU,B,82,0.0931,0.7674,2,,market_expansion (25d ago: launched US→NG corridor) +0.63; hiring_compliance_ops (71d ago: Support Lead (payments)) +0.13
+112,ACC0355,Fluxstack,Remittance,US,B,81,0.0931,0.7674,2,,market_expansion (45d ago: went live in Kenya) +0.46; website_visit_other (4d ago: /docs) +0.30
+113,ACC0592,Arcly8,Merchant acquiring,LatAm,B,81,0.0927,0.763,4,,market_expansion (72d ago: launched in Mexico) +0.31; licence_granted (92d ago: US MSB registration) +0.30; market_expansion (97d ago: launched US→NG corridor) +0.10
+114,ACC0288,Arcstack9,Remittance,Ghana,B,81,0.0919,0.7532,2,,licence_granted (58d ago: Kenya PSP licence) +0.45; market_expansion (72d ago: launched UK→GH corridor) +0.31
+115,ACC0560,Kitebase9,Merchant acquiring,EU,B,81,0.0918,0.7524,3,,hiring_compliance_ops (6d ago: Head of Compliance) +0.61; hiring_compliance_ops (61d ago: Head of Compliance) +0.08; website_visit_other (20d ago: /blog) +0.06
+116,ACC0361,Vaulthub9,Cross-border payments,Kenya,B,81,0.0915,0.749,2,,hiring_compliance_ops (0d ago: Head of Compliance) +0.70; hiring_compliance_ops (81d ago: Payments Ops Lead) +0.05
+117,ACC0111,Kitefi8,Merchant acquiring,Ghana,B,81,0.0911,0.7437,3,,tech_stack_change (33d ago: moved BaaS provider) +0.31; funding_round (138d ago: Series C $110M) +0.30; tech_stack_change (42d ago: added a second processor) +0.14
+118,ACC0555,Vaultio5,Cross-border payments,EU,B,80,0.091,0.7425,2,,hiring_compliance_ops (1d ago: 3x Fraud Analyst) +0.68; hiring_compliance_ops (74d ago: Payments Ops Lead) +0.06
+119,ACC0347,Bridgebase3,Remittance,Ghana,B,80,0.0908,0.741,2,,market_expansion (37d ago: launched US→NG corridor) +0.53; market_expansion (50d ago: launched US→NG corridor) +0.22
+120,ACC0247,Archub8,Remittance,LatAm,B,80,0.0908,0.7408,2,,website_visit_pricing (4d ago: /demo) +0.67; website_visit_pricing (19d ago: /pricing (3 pages)) +0.08
+121,ACC0323,Ledgerbase4,Crypto on/off-ramp,Ghana,B,80,0.09,0.7313,3,,funding_round (116d ago: Series B $45M) +0.36; tech_stack_change (69d ago: moved BaaS provider) +0.20; hiring_compliance_ops (60d ago: Support Lead (payments)) +0.17
+122,ACC0316,Coralgrid2,Remittance,EU,B,80,0.0899,0.73,2,,funding_round (99d ago: Series B $45M) +0.41; hiring_compliance_ops (33d ago: MLRO) +0.32
+123,ACC0136,Fluxly7,Neobank,Kenya,B,80,0.0895,0.7246,3,,hiring_compliance_ops (22d ago: Payments Ops Lead) +0.42; licence_granted (118d ago: EU PSD2 licence) +0.22; hiring_compliance_ops (62d ago: 3x Fraud Analyst) +0.08
+124,ACC0119,Payio6,Neobank,EU,B,79,0.0894,0.7228,2,,hiring_compliance_ops (11d ago: Payments Ops Lead) +0.54; funding_round (202d ago: Seed $3M) +0.18
+125,ACC0475,Ledgerfi9,Merchant acquiring,Kenya,B,79,0.0893,0.7222,3,,licence_granted (62d ago: CBN PSP licence (NG)) +0.43; hiring_compliance_ops (58d ago: Support Lead (payments)) +0.18; funding_round (264d ago: Series A $15M) +0.11
+126,ACC0049,Peakflow2,Crypto on/off-ramp,Nigeria,B,79,0.0889,0.7174,2,,hiring_compliance_ops (3d ago: Head of Compliance) +0.65; website_visit_other (19d ago: /blog) +0.07
+127,ACC0588,Vaultio7,Merchant acquiring,Ghana,B,79,0.0889,0.717,2,,funding_round (78d ago: Series A $15M) +0.48; hiring_compliance_ops (46d ago: Support Lead (payments)) +0.24
+128,ACC0440,Vaultgrid6,Cross-border payments,UK,B,79,0.0888,0.7159,3,,website_visit_other (2d ago: /blog) +0.37; tech_stack_change (34d ago: switched KYC vendor) +0.30; tech_stack_change (139d ago: added card issuing) +0.04
+129,ACC0203,Peakio2,Cross-border payments,LatAm,B,79,0.0883,0.7095,4,,hiring_compliance_ops (32d ago: 3x Fraud Analyst) +0.33; tech_stack_change (60d ago: added card issuing) +0.22; funding_round (262d ago: Series C $110M) +0.12
+130,ACC0216,Lumenwire3,Cross-border payments,UK,B,78,0.0879,0.7045,1,,market_expansion (18d ago: launched in Mexico) +0.70
+131,ACC0231,Paywire6,Crypto on/off-ramp,UK,B,78,0.0878,0.703,3,,funding_round (68d ago: Series A $15M) +0.51; tech_stack_change (98d ago: switched KYC vendor) +0.14; tech_stack_change (141d ago: switched KYC vendor) +0.04
+132,ACC0100,Lumenwire8,Neobank,UK,B,78,0.0876,0.7008,3,,market_expansion (63d ago: launched in Mexico) +0.35; hiring_compliance_ops (50d ago: Support Lead (payments)) +0.22; market_expansion (83d ago: went live in Kenya) +0.13
+133,ACC0206,Swiftflow6,Neobank,UK,B,78,0.0876,0.7006,1,,licence_granted (19d ago: CBN PSP licence (NG)) +0.70
+134,ACC0142,Novastack,Crypto on/off-ramp,Nigeria,B,78,0.0872,0.6964,3,,funding_round (133d ago: Seed $3M) +0.31; tech_stack_change (65d ago: added card issuing) +0.21; licence_granted (140d ago: EU PSD2 licence) +0.17
+135,ACC0065,Payio2,Neobank,EU,B,78,0.087,0.6929,3,,hiring_compliance_ops (18d ago: MLRO) +0.46; hiring_compliance_ops (29d ago: MLRO) +0.18; website_visit_other (21d ago: /careers) +0.06
+136,ACC0576,Ledgerrail8,Merchant acquiring,Ghana,B,77,0.0869,0.6925,3,,hiring_compliance_ops (24d ago: 3x Fraud Analyst) +0.40; funding_round (176d ago: Seed $3M) +0.22; hiring_compliance_ops (70d ago: Payments Ops Lead) +0.07
+137,ACC0112,Orbitly2,Remittance,Ghana,B,77,0.0867,0.6899,1,,funding_round (30d ago: Series C $110M) +0.69
+138,ACC0226,Swiftflow2,Remittance,Ghana,B,77,0.086,0.6814,4,,website_visit_pricing (14d ago: /pricing) +0.25; market_expansion (95d ago: launched UK→GH corridor) +0.22; tech_stack_change (116d ago: moved BaaS provider) +0.12
+139,ACC0237,Coralwire7,Merchant acquiring,LatAm,B,77,0.0859,0.6799,3,,hiring_compliance_ops (28d ago: Head of Compliance) +0.36; tech_stack_change (51d ago: new fraud engine) +0.25; hiring_compliance_ops (71d ago: Payments Ops Lead) +0.07
+140,ACC0173,Orbitio2,Remittance,Ghana,B,77,0.0859,0.6796,1,,hiring_compliance_ops (1d ago: Support Lead (payments)) +0.68
+141,ACC0416,Vaultrail2,Neobank,EU,B,77,0.0859,0.6794,1,,funding_round (32d ago: Series A $15M) +0.68
+142,ACC0393,Arcwire9,Merchant acquiring,LatAm,B,76,0.0856,0.6754,3,,licence_granted (58d ago: Kenya PSP licence) +0.45; website_visit_other (12d ago: /blog) +0.14; tech_stack_change (137d ago: added card issuing) +0.09
+143,ACC0433,Bridgeflow2,Cross-border payments,Ghana,B,76,0.0853,0.6716,2,,tech_stack_change (10d ago: added card issuing) +0.40; website_visit_pricing (13d ago: /pricing) +0.27
+144,ACC0026,Lumenwire,Cross-border payments,UK,B,76,0.0848,0.6654,1,,website_visit_pricing (4d ago: /demo) +0.67
+145,ACC0125,Arcio,Cross-border payments,Kenya,B,76,0.0847,0.664,1,,hiring_compliance_ops (2d ago: Payments Ops Lead) +0.66
+146,ACC0336,Ledgerbase9,Neobank,South Africa,B,76,0.0844,0.6606,4,,tech_stack_change (40d ago: new fraud engine) +0.28; hiring_compliance_ops (71d ago: Head of Compliance) +0.13; market_expansion (127d ago: launched UK→GH corridor) +0.13
+147,ACC0135,Vaultgrid8,Merchant acquiring,US,B,76,0.084,0.6548,3,,website_visit_other (3d ago: /docs) +0.33; hiring_compliance_ops (41d ago: Head of Compliance) +0.27; hiring_compliance_ops (83d ago: MLRO) +0.05
+148,ACC0080,Bridgehub,Remittance,Kenya,B,75,0.0839,0.6536,2,,market_expansion (38d ago: launched in Mexico) +0.52; licence_granted (161d ago: UK EMI licence) +0.14
+149,ACC0297,Ledgerpay8,Crypto on/off-ramp,Nigeria,B,75,0.0838,0.6531,3,,website_visit_other (6d ago: /blog) +0.25; funding_round (183d ago: Seed $3M) +0.21; tech_stack_change (73d ago: added card issuing) +0.19
+150,ACC0177,Swiftbase,Cross-border payments,LatAm,B,75,0.0838,0.6527,2,,funding_round (51d ago: Series C $110M) +0.59; tech_stack_change (166d ago: added card issuing) +0.07
+151,ACC0546,Mintbase3,Neobank,EU,B,75,0.0838,0.6524,2,,website_visit_other (0d ago: /careers) +0.45; website_visit_pricing (16d ago: /pricing) +0.20
+152,ACC0517,Novastack2,Remittance,LatAm,B,75,0.0831,0.6437,1,,funding_round (39d ago: Series B $45M) +0.64
+153,ACC0148,Swiftfi3,Merchant acquiring,Kenya,B,75,0.0828,0.6388,1,,funding_round (40d ago: Seed $3M) +0.64
+154,ACC0380,Fluxstack4,Merchant acquiring,Kenya,B,74,0.0827,0.6378,2,,hiring_compliance_ops (29d ago: Payments Ops Lead) +0.36; tech_stack_change (40d ago: moved BaaS provider) +0.28
+155,ACC0351,Lumenpay5,Merchant acquiring,US,B,74,0.0823,0.6327,2,,hiring_compliance_ops (14d ago: MLRO) +0.50; market_expansion (128d ago: launched US→NG corridor) +0.13
+156,ACC0365,Paybase5,Remittance,EU,B,74,0.0813,0.6196,1,,hiring_compliance_ops (5d ago: Payments Ops Lead) +0.62
+157,ACC0324,Peakstack8,Remittance,Nigeria,B,74,0.0811,0.6174,2,,market_expansion (43d ago: launched in Mexico) +0.48; hiring_compliance_ops (70d ago: Payments Ops Lead) +0.14
+158,ACC0170,Peakflow7,Neobank,Ghana,B,74,0.0797,0.5975,3,,website_visit_other (6d ago: /blog) +0.25; tech_stack_change (54d ago: added a second processor) +0.24; hiring_compliance_ops (80d ago: MLRO) +0.11
+159,ACC0171,Fluxrail7,Remittance,Nigeria,B,74,0.0795,0.5957,2,,licence_granted (53d ago: CBN PSP licence (NG)) +0.47; tech_stack_change (112d ago: switched KYC vendor) +0.12
+160,ACC0105,Swiftfi4,Neobank,LatAm,B,73,0.0794,0.594,2,,tech_stack_change (19d ago: added a second processor) +0.36; funding_round (170d ago: Series B $45M) +0.23
+161,ACC0104,Orbitly3,Neobank,Ghana,B,73,0.0792,0.5916,1,,hiring_compliance_ops (7d ago: Payments Ops Lead) +0.59
+162,ACC0210,Vaultfi9,Cross-border payments,Nigeria,B,73,0.0791,0.5891,1,,licence_granted (34d ago: Kenya PSP licence) +0.59
+163,ACC0338,Coralgrid6,Remittance,LatAm,B,73,0.0788,0.5862,4,,market_expansion (99d ago: launched UK→GH corridor) +0.20; hiring_compliance_ops (57d ago: Payments Ops Lead) +0.19; tech_stack_change (97d ago: added card issuing) +0.15
+164,ACC0281,Ledgerfi2,Cross-border payments,UK,B,73,0.0786,0.5824,1,,funding_round (52d ago: Series C $110M) +0.58
+165,ACC0051,Arcly,Merchant acquiring,Nigeria,B,73,0.0785,0.5819,4,,tech_stack_change (56d ago: added a second processor) +0.23; licence_granted (143d ago: CBN PSP licence (NG)) +0.17; funding_round (259d ago: Series A $15M) +0.12
+166,ACC0120,Arcbase9,Merchant acquiring,Nigeria,B,72,0.0777,0.57,2,,funding_round (138d ago: Series C $110M) +0.30; hiring_compliance_ops (41d ago: Head of Compliance) +0.27
+167,ACC0244,Mintio2,BaaS / infra,UK,B,72,0.0775,0.5679,1,,market_expansion (32d ago: launched in Mexico) +0.57
+168,ACC0086,Fluxflow4,Cross-border payments,EU,B,72,0.0772,0.5633,2,,hiring_compliance_ops (35d ago: Head of Compliance) +0.31; licence_granted (107d ago: EU PSD2 licence) +0.25
+169,ACC0427,Lumenfi6,Neobank,LatAm,B,72,0.0772,0.5626,3,,tech_stack_change (5d ago: switched KYC vendor) +0.42; hiring_compliance_ops (82d ago: Head of Compliance) +0.10; tech_stack_change (159d ago: switched KYC vendor) +0.04
+170,ACC0107,Mintio,Cross-border payments,South Africa,B,72,0.0771,0.5625,1,,licence_granted (38d ago: US MSB registration) +0.56
+171,ACC0571,Paygrid2,Cross-border payments,South Africa,B,72,0.0771,0.5625,1,,licence_granted (38d ago: CBN PSP licence (NG)) +0.56
+172,ACC0269,Swiftstack,Merchant acquiring,Nigeria,B,71,0.077,0.5604,1,,funding_round (57d ago: Series A $15M) +0.56
+173,ACC0510,Fluxhub9,BaaS / infra,EU,B,71,0.0769,0.5588,2,,tech_stack_change (11d ago: added card issuing) +0.39; funding_round (216d ago: Series A $15M) +0.16
+174,ACC0078,Kiteflow,Neobank,US,B,71,0.0768,0.5574,3,,funding_round (122d ago: Series B $45M) +0.34; hiring_compliance_ops (71d ago: Support Lead (payments)) +0.13; tech_stack_change (146d ago: moved BaaS provider) +0.08
+175,ACC0096,Payhub4,Merchant acquiring,US,B,71,0.0767,0.5561,1,,funding_round (58d ago: Series B $45M) +0.56
+176,ACC0398,Kitebase,Merchant acquiring,Nigeria,B,71,0.0767,0.5561,1,,funding_round (58d ago: Series A $15M) +0.56
+177,ACC0353,Bridgebase8,Merchant acquiring,South Africa,B,71,0.0764,0.552,1,,hiring_compliance_ops (10d ago: Head of Compliance) +0.55
+178,ACC0280,Swiftrail,Cross-border payments,US,B,70,0.076,0.5466,2,,hiring_compliance_ops (21d ago: Payments Ops Lead) +0.43; tech_stack_change (115d ago: switched KYC vendor) +0.12
+179,ACC0179,Payhub2,Neobank,Ghana,B,70,0.076,0.5459,1,,website_visit_pricing (6d ago: /pricing (3 pages)) +0.55
+180,ACC0551,Orbitflow8,Neobank,Kenya,B,70,0.076,0.5459,1,,website_visit_pricing (6d ago: /pricing (3 pages)) +0.55
+181,ACC0252,Coralhub6,Merchant acquiring,UK,B,70,0.0757,0.5427,2,,licence_granted (63d ago: CBN PSP licence (NG)) +0.42; tech_stack_change (113d ago: added card issuing) +0.12
+182,ACC0328,Coralio5,Remittance,Nigeria,B,70,0.0746,0.5258,1,,market_expansion (37d ago: launched UK→GH corridor) +0.53
+183,ACC0562,Lumenwire9,Neobank,Nigeria,B,70,0.0746,0.5256,2,,tech_stack_change (30d ago: new fraud engine) +0.32; hiring_compliance_ops (52d ago: Support Lead (payments)) +0.21
+184,ACC0580,Vaultrail3,Crypto on/off-ramp,EU,C,69,0.0744,0.524,2,,market_expansion (72d ago: went live in Kenya) +0.31; funding_round (180d ago: Series A $15M) +0.22
+185,ACC0414,Archub9,Remittance,South Africa,C,69,0.0744,0.5226,2,,tech_stack_change (4d ago: new fraud engine) +0.43; hiring_compliance_ops (86d ago: Head of Compliance) +0.10
+186,ACC0272,Paybase3,Merchant acquiring,LatAm,C,69,0.0741,0.5194,2,,hiring_compliance_ops (27d ago: 3x Fraud Analyst) +0.37; funding_round (231d ago: Series C $110M) +0.15
+187,ACC0110,Kitefi7,Remittance,Kenya,C,69,0.0741,0.5186,3,,tech_stack_change (28d ago: added a second processor) +0.32; licence_granted (148d ago: Kenya PSP licence) +0.16; tech_stack_change (156d ago: switched KYC vendor) +0.04
+188,ACC0063,Swiftio,Remittance,Nigeria,C,69,0.074,0.5177,1,,market_expansion (38d ago: launched US→NG corridor) +0.52
+189,ACC0457,Fluxio7,Neobank,LatAm,C,69,0.0738,0.515,1,,hiring_compliance_ops (13d ago: Support Lead (payments)) +0.52
+190,ACC0485,Kitestack4,Crypto on/off-ramp,Ghana,C,68,0.0738,0.515,1,,hiring_compliance_ops (13d ago: Payments Ops Lead) +0.52
+191,ACC0081,Peakflow3,Crypto on/off-ramp,South Africa,C,68,0.0738,0.5143,2,,tech_stack_change (45d ago: added card issuing) +0.27; website_visit_other (6d ago: /careers) +0.25
+192,ACC0315,Orbitrail2,Cross-border payments,EU,C,68,0.0736,0.5116,2,,hiring_compliance_ops (43d ago: Head of Compliance) +0.26; tech_stack_change (49d ago: added a second processor) +0.25
+193,ACC0534,Fluxio6,Cross-border payments,LatAm,C,68,0.0736,0.5115,2,,tech_stack_change (42d ago: added card issuing) +0.28; market_expansion (89d ago: launched UK→GH corridor) +0.24
+194,ACC0091,Bridgefi,Remittance,Kenya,C,68,0.0734,0.5091,2,,hiring_compliance_ops (35d ago: Payments Ops Lead) +0.31; tech_stack_change (70d ago: switched KYC vendor) +0.20
+195,ACC0128,Paygrid3,Neobank,South Africa,C,68,0.0733,0.507,2,,funding_round (135d ago: Seed $3M) +0.31; hiring_compliance_ops (54d ago: Support Lead (payments)) +0.20
+196,ACC0535,Arcfi7,BaaS / infra,UK,C,67,0.073,0.5032,1,,hiring_compliance_ops (14d ago: MLRO) +0.50
+197,ACC0023,Mintgrid,BaaS / infra,Kenya,C,67,0.0724,0.4944,1,,market_expansion (41d ago: launched UK→GH corridor) +0.49
+198,ACC0542,Payio7,Cross-border payments,South Africa,C,67,0.072,0.4883,2,,funding_round (107d ago: Series A $15M) +0.38; hiring_compliance_ops (81d ago: MLRO) +0.11
+199,ACC0255,Orbitbase7,Cross-border payments,Ghana,C,67,0.0719,0.4868,1,,market_expansion (42d ago: launched EU payouts) +0.49
+200,ACC0036,Ledgerfi,BaaS / infra,UK,C,67,0.0718,0.4857,2,,hiring_compliance_ops (45d ago: Support Lead (payments)) +0.25; tech_stack_change (54d ago: added card issuing) +0.24
+201,ACC0147,Bridgefi9,BaaS / infra,Ghana,C,67,0.0715,0.4808,2,,hiring_compliance_ops (30d ago: 3x Fraud Analyst) +0.35; tech_stack_change (105d ago: moved BaaS provider) +0.13
+202,ACC0178,Bridgerail,Merchant acquiring,Ghana,C,66,0.0715,0.4805,1,,hiring_compliance_ops (16d ago: 3x Fraud Analyst) +0.48
+203,ACC0291,Ledgerio,Cross-border payments,US,C,66,0.0715,0.4805,1,,hiring_compliance_ops (16d ago: Support Lead (payments)) +0.48
+204,ACC0133,Fluxio2,Cross-border payments,UK,C,66,0.0714,0.4794,1,,market_expansion (43d ago: launched in Mexico) +0.48
+205,ACC0572,Novahub8,Cross-border payments,LatAm,C,66,0.0714,0.4785,1,,licence_granted (52d ago: UK EMI licence) +0.48
+206,ACC0472,Paypay5,BaaS / infra,LatAm,C,66,0.0713,0.4769,3,,hiring_compliance_ops (52d ago: Payments Ops Lead) +0.21; funding_round (235d ago: Series B $45M) +0.14; market_expansion (130d ago: launched EU payouts) +0.13
+207,ACC0424,Swiftgrid4,BaaS / infra,South Africa,C,66,0.0712,0.476,4,,tech_stack_change (73d ago: added a second processor) +0.19; hiring_compliance_ops (72d ago: MLRO) +0.13; tech_stack_change (80d ago: new fraud engine) +0.09
+208,ACC0266,Kitely2,BaaS / infra,LatAm,C,65,0.071,0.4731,2,,funding_round (157d ago: Series A $15M) +0.26; tech_stack_change (64d ago: switched KYC vendor) +0.21
+209,ACC0021,Paywire,Cross-border payments,South Africa,C,65,0.0709,0.472,1,,market_expansion (44d ago: launched EU payouts) +0.47
+210,ACC0264,Ledgerhub,Crypto on/off-ramp,South Africa,C,65,0.0709,0.472,1,,market_expansion (44d ago: launched UK→GH corridor) +0.47
+211,ACC0030,Swifthub,Merchant acquiring,UK,C,65,0.0709,0.4711,2,,market_expansion (86d ago: launched in Mexico) +0.25; website_visit_pricing (15d ago: /pricing (3 pages)) +0.22
+212,ACC0127,Lumenstack,Crypto on/off-ramp,US,C,65,0.0707,0.4676,1,,licence_granted (54d ago: US MSB registration) +0.47
+213,ACC0595,Arcio9,Cross-border payments,Ghana,C,65,0.0705,0.4647,2,,hiring_compliance_ops (35d ago: MLRO) +0.31; hiring_compliance_ops (35d ago: Head of Compliance) +0.15
+214,ACC0011,Arcpay,Neobank,South Africa,C,64,0.0704,0.4639,2,,hiring_compliance_ops (31d ago: Head of Compliance) +0.34; website_visit_other (13d ago: /careers) +0.12
+215,ACC0500,Kitebase5,Remittance,US,C,64,0.07,0.4569,5,,website_visit_other (12d ago: /careers) +0.14; hiring_compliance_ops (72d ago: Support Lead (payments)) +0.13; funding_round (267d ago: Series B $45M) +0.11
+216,ACC0273,Bridgestack,BaaS / infra,UK,C,64,0.0696,0.4509,4,,hiring_compliance_ops (55d ago: Payments Ops Lead) +0.20; funding_round (237d ago: Series A $15M) +0.14; hiring_compliance_ops (63d ago: MLRO) +0.08
+217,ACC0294,Arclabs7,Crypto on/off-ramp,US,C,64,0.0695,0.4496,1,,website_visit_other (0d ago: /docs) +0.45
+218,ACC0003,Paygrid,Crypto on/off-ramp,Ghana,C,64,0.0694,0.4478,1,,website_visit_pricing (8d ago: /pricing (3 pages)) +0.45
+219,ACC0047,Lumenrail,Neobank,US,C,64,0.0694,0.4478,1,,website_visit_pricing (8d ago: /demo) +0.45
+220,ACC0327,Arcly5,Merchant acquiring,Nigeria,C,63,0.0694,0.4478,1,,website_visit_pricing (8d ago: /demo) +0.45
+221,ACC0581,Swiftstack4,Merchant acquiring,Nigeria,C,63,0.0694,0.4478,1,,website_visit_pricing (8d ago: /pricing (3 pages)) +0.45
+222,ACC0544,Arcfi3,BaaS / infra,Nigeria,C,63,0.0693,0.4461,2,,funding_round (104d ago: Series A $15M) +0.39; tech_stack_change (180d ago: moved BaaS provider) +0.06
+223,ACC0152,Bridgewire,Neobank,Nigeria,C,63,0.0692,0.4448,1,,funding_round (87d ago: Series C $110M) +0.44
+224,ACC0286,Coralfi6,Cross-border payments,UK,C,63,0.0691,0.4444,3,,market_expansion (86d ago: launched UK→GH corridor) +0.25; website_visit_other (14d ago: /blog) +0.11; tech_stack_change (144d ago: switched KYC vendor) +0.08
+225,ACC0138,Vaultly2,Cross-border payments,South Africa,C,63,0.0687,0.4381,1,,hiring_compliance_ops (20d ago: 3x Fraud Analyst) +0.44
+226,ACC0428,Peakrail4,Cross-border payments,Kenya,C,62,0.0687,0.4381,1,,hiring_compliance_ops (20d ago: 3x Fraud Analyst) +0.44
+227,ACC0056,Bridgeflow,Crypto on/off-ramp,US,C,62,0.0684,0.4323,1,,tech_stack_change (3d ago: new fraud engine) +0.43
+228,ACC0520,Swiftlabs4,Crypto on/off-ramp,EU,C,62,0.0683,0.4306,2,,hiring_compliance_ops (30d ago: Head of Compliance) +0.35; tech_stack_change (146d ago: added card issuing) +0.08
+229,ACC0033,Novawire,BaaS / infra,Ghana,C,62,0.068,0.4268,2,,hiring_compliance_ops (44d ago: Support Lead (payments)) +0.25; funding_round (208d ago: Seed $3M) +0.18
+230,ACC0340,Peakpay7,Merchant acquiring,Ghana,C,62,0.068,0.4261,2,,hiring_compliance_ops (41d ago: MLRO) +0.27; tech_stack_change (91d ago: added card issuing) +0.16
+231,ACC0154,Coralhub,Cross-border payments,UK,C,62,0.0679,0.4251,3,,hiring_compliance_ops (31d ago: MLRO) +0.34; hiring_compliance_ops (75d ago: Head of Compliance) +0.06; hiring_compliance_ops (86d ago: Support Lead (payments)) +0.02
+232,ACC0373,Novawire7,Crypto on/off-ramp,US,C,61,0.0678,0.4227,3,,market_expansion (85d ago: launched EU payouts) +0.25; tech_stack_change (127d ago: added a second processor) +0.10; website_visit_other (19d ago: /careers) +0.07
+233,ACC0511,Fluxpay4,Merchant acquiring,US,C,61,0.0678,0.4227,3,,tech_stack_change (26d ago: added card issuing) +0.33; website_visit_other (20d ago: /blog) +0.06; tech_stack_change (176d ago: added card issuing) +0.03
+234,ACC0116,Peakwire,BaaS / infra,Ghana,C,61,0.0677,0.4225,2,,licence_granted (104d ago: EU PSD2 licence) +0.26; tech_stack_change (89d ago: moved BaaS provider) +0.16
+235,ACC0241,Kitegrid,BaaS / infra,US,C,61,0.0677,0.4217,2,,hiring_compliance_ops (31d ago: Payments Ops Lead) +0.34; tech_stack_change (147d ago: new fraud engine) +0.08
+236,ACC0487,Fluxly6,Crypto on/off-ramp,South Africa,C,61,0.0677,0.4214,1,,licence_granted (63d ago: CBN PSP licence (NG)) +0.42
+237,ACC0385,Coralstack,Neobank,LatAm,C,61,0.0675,0.4183,1,,hiring_compliance_ops (22d ago: MLRO) +0.42
+238,ACC0158,Coralrail4,Crypto on/off-ramp,UK,C,60,0.0673,0.4162,2,,licence_granted (92d ago: Kenya PSP licence) +0.30; hiring_compliance_ops (78d ago: Payments Ops Lead) +0.11
+239,ACC0462,Swiftio3,BaaS / infra,Nigeria,C,60,0.0671,0.4127,2,,hiring_compliance_ops (30d ago: Support Lead (payments)) +0.35; tech_stack_change (167d ago: moved BaaS provider) +0.07
+240,ACC0317,Coralbase9,Remittance,South Africa,C,60,0.067,0.4108,2,,hiring_compliance_ops (40d ago: Support Lead (payments)) +0.28; hiring_compliance_ops (41d ago: Support Lead (payments)) +0.13
+241,ACC0198,Paybase,Remittance,Ghana,C,60,0.0669,0.4087,1,,funding_round (98d ago: Series A $15M) +0.41
+242,ACC0431,Kitestack,Remittance,Ghana,C,60,0.0669,0.4083,2,,funding_round (182d ago: Series A $15M) +0.21; licence_granted (130d ago: CBN PSP licence (NG)) +0.19
+243,ACC0103,Ledgerrail6,Merchant acquiring,LatAm,C,60,0.0668,0.408,1,,tech_stack_change (8d ago: new fraud engine) +0.41
+244,ACC0568,Vaultio8,Remittance,South Africa,C,59,0.0668,0.4072,1,,website_visit_other (1d ago: /docs) +0.41
+245,ACC0123,Bridgepay,Merchant acquiring,Ghana,C,59,0.0666,0.4047,1,,market_expansion (54d ago: launched in Mexico) +0.40
+246,ACC0219,Mintpay,Remittance,LatAm,C,59,0.0663,0.3992,3,,tech_stack_change (60d ago: new fraud engine) +0.22; tech_stack_change (77d ago: switched KYC vendor) +0.09; website_visit_other (17d ago: /blog) +0.08
+247,ACC0168,Lumenflow,Crypto on/off-ramp,LatAm,C,59,0.0663,0.3987,1,,tech_stack_change (10d ago: new fraud engine) +0.40
+248,ACC0504,Coralgrid4,Remittance,South Africa,C,59,0.0661,0.3963,2,,licence_granted (127d ago: Kenya PSP licence) +0.20; hiring_compliance_ops (55d ago: MLRO) +0.20
+249,ACC0350,Mintpay2,Neobank,LatAm,C,59,0.066,0.3951,2,,funding_round (167d ago: Series B $45M) +0.24; hiring_compliance_ops (65d ago: Head of Compliance) +0.15
+250,ACC0395,Mintfi4,BaaS / infra,Nigeria,C,58,0.0657,0.3904,2,,licence_granted (124d ago: UK EMI licence) +0.21; hiring_compliance_ops (58d ago: Payments Ops Lead) +0.18
+251,ACC0467,Minthub8,BaaS / infra,LatAm,C,58,0.0652,0.3813,1,,funding_round (107d ago: Series A $15M) +0.38
+252,ACC0372,Novarail8,Crypto on/off-ramp,LatAm,C,58,0.0646,0.372,2,,tech_stack_change (38d ago: moved BaaS provider) +0.29; website_visit_other (17d ago: /docs) +0.08
+253,ACC0149,Novastack7,Cross-border payments,US,C,58,0.0644,0.3688,1,,website_visit_other (2d ago: /blog) +0.37
+254,ACC0411,Swiftstack5,Crypto on/off-ramp,Nigeria,C,58,0.0644,0.3688,1,,website_visit_other (2d ago: /careers) +0.37
+255,ACC0441,Bridgely7,Neobank,EU,C,58,0.0644,0.3688,1,,website_visit_other (2d ago: /blog) +0.37
+256,ACC0543,Ledgerflow7,Neobank,Ghana,C,57,0.0644,0.3688,1,,website_visit_other (2d ago: /careers) +0.37
+257,ACC0489,Coralflow8,BaaS / infra,UK,C,57,0.0644,0.3677,1,,tech_stack_change (17d ago: added a second processor) +0.37
+258,ACC0303,Vaultrail7,Crypto on/off-ramp,UK,C,57,0.0642,0.3656,2,,hiring_compliance_ops (57d ago: 3x Fraud Analyst) +0.19; licence_granted (137d ago: Kenya PSP licence) +0.18
+259,ACC0054,Arcpay7,BaaS / infra,Ghana,C,57,0.0641,0.3627,1,,licence_granted (76d ago: US MSB registration) +0.36
+260,ACC0062,Coralbase8,Crypto on/off-ramp,UK,C,57,0.0638,0.3588,2,,market_expansion (97d ago: launched in Mexico) +0.21; funding_round (228d ago: Series A $15M) +0.15
+261,ACC0283,Vaultpay,BaaS / infra,Ghana,C,57,0.0637,0.3574,2,,funding_round (189d ago: Seed $3M) +0.20; tech_stack_change (92d ago: new fraud engine) +0.15
+262,ACC0183,Ledgerbase3,BaaS / infra,LatAm,C,56,0.0637,0.3558,1,,hiring_compliance_ops (29d ago: 3x Fraud Analyst) +0.36
+263,ACC0553,Ledgerstack7,Remittance,South Africa,C,56,0.0636,0.3555,2,,hiring_compliance_ops (59d ago: 3x Fraud Analyst) +0.18; tech_stack_change (80d ago: added a second processor) +0.18
+264,ACC0131,Bridgely8,Neobank,Nigeria,C,56,0.0635,0.353,1,,funding_round (117d ago: Seed $3M) +0.35
+265,ACC0512,Arcly2,Remittance,Ghana,C,56,0.0634,0.3519,2,,tech_stack_change (68d ago: switched KYC vendor) +0.20; hiring_compliance_ops (67d ago: Support Lead (payments)) +0.15
+266,ACC0565,Ledgerflow3,Merchant acquiring,Nigeria,C,56,0.0634,0.351,2,,hiring_compliance_ops (54d ago: Support Lead (payments)) +0.20; website_visit_other (11d ago: /careers) +0.15
+267,ACC0529,Arcrail8,Crypto on/off-ramp,South Africa,C,56,0.0633,0.3504,2,,website_visit_other (9d ago: /careers) +0.18; hiring_compliance_ops (62d ago: MLRO) +0.17
+268,ACC0354,Mintlabs2,Remittance,Nigeria,C,55,0.0633,0.3492,2,,tech_stack_change (64d ago: new fraud engine) +0.21; market_expansion (125d ago: launched UK→GH corridor) +0.14
+269,ACC0163,Kiteflow4,Neobank,UK,C,55,0.0632,0.3482,3,,hiring_compliance_ops (59d ago: Head of Compliance) +0.18; tech_stack_change (126d ago: added a second processor) +0.10; hiring_compliance_ops (72d ago: MLRO) +0.07
+270,ACC0238,Orbitly4,Remittance,LatAm,C,55,0.0632,0.3479,2,,tech_stack_change (43d ago: new fraud engine) +0.27; website_visit_other (18d ago: /careers) +0.08
+271,ACC0165,Orbitflow,Merchant acquiring,EU,C,55,0.0632,0.3477,1,,hiring_compliance_ops (30d ago: Support Lead (payments)) +0.35
+272,ACC0106,Archub,Remittance,Kenya,C,55,0.0627,0.3398,1,,hiring_compliance_ops (31d ago: Payments Ops Lead) +0.34
+273,ACC0101,Orbitpay,Neobank,Nigeria,C,55,0.0627,0.3397,1,,funding_round (122d ago: Series A $15M) +0.34
+274,ACC0445,Payly6,BaaS / infra,UK,C,54,0.0626,0.3386,2,,funding_round (177d ago: Seed $3M) +0.22; market_expansion (135d ago: went live in Kenya) +0.12
+275,ACC0193,Orbitflow3,Crypto on/off-ramp,South Africa,C,54,0.0626,0.3383,2,,website_visit_pricing (16d ago: /pricing (3 pages)) +0.20; market_expansion (125d ago: launched in Mexico) +0.14
+276,ACC0483,Payly8,BaaS / infra,EU,C,54,0.0622,0.3306,1,,licence_granted (84d ago: EU PSD2 licence) +0.33
+277,ACC0579,Novapay6,Merchant acquiring,EU,C,54,0.0621,0.3295,2,,tech_stack_change (53d ago: added a second processor) +0.24; hiring_compliance_ops (90d ago: 3x Fraud Analyst) +0.09
+278,ACC0387,Kitepay8,Neobank,LatAm,C,54,0.0618,0.3238,1,,tech_stack_change (28d ago: new fraud engine) +0.32
+279,ACC0095,Coralwire,Cross-border payments,Ghana,C,54,0.0617,0.3227,2,,tech_stack_change (52d ago: moved BaaS provider) +0.25; tech_stack_change (92d ago: added a second processor) +0.08
+280,ACC0465,Kitefi2,Remittance,Kenya,C,53,0.0617,0.3223,2,,funding_round (169d ago: Series A $15M) +0.24; tech_stack_change (143d ago: added a second processor) +0.09
+281,ACC0200,Arcwire3,Remittance,Kenya,C,53,0.0616,0.3201,1,,tech_stack_change (29d ago: added card issuing) +0.32
+282,ACC0482,Swiftlabs,Crypto on/off-ramp,UK,C,53,0.0615,0.3197,2,,tech_stack_change (50d ago: moved BaaS provider) +0.25; website_visit_other (19d ago: /blog) +0.07
+283,ACC0034,Ledgerlabs,Remittance,US,C,53,0.0615,0.3194,1,,funding_round (130d ago: Series A $15M) +0.32
+284,ACC0598,Coralhub7,BaaS / infra,Ghana,C,53,0.0614,0.3181,2,,website_visit_other (10d ago: /careers) +0.17; tech_stack_change (94d ago: moved BaaS provider) +0.15
+285,ACC0407,Swiftrail9,Crypto on/off-ramp,Kenya,C,53,0.0611,0.3128,1,,tech_stack_change (31d ago: switched KYC vendor) +0.31
+286,ACC0169,Ledgerly7,Neobank,US,C,52,0.0611,0.3121,1,,licence_granted (89d ago: EU PSD2 licence) +0.31
+287,ACC0386,Bridgewire9,BaaS / infra,US,C,52,0.0611,0.3121,1,,licence_granted (89d ago: CBN PSP licence (NG)) +0.31
+288,ACC0282,Peaklabs8,Crypto on/off-ramp,Kenya,C,52,0.0608,0.3076,2,,market_expansion (103d ago: launched EU payouts) +0.19; hiring_compliance_ops (77d ago: Payments Ops Lead) +0.12
+289,ACC0057,Lumenrail5,Remittance,South Africa,C,52,0.0608,0.3067,1,,market_expansion (72d ago: launched UK→GH corridor) +0.31
+290,ACC0371,Coralrail8,Crypto on/off-ramp,Nigeria,C,52,0.0606,0.3027,1,,hiring_compliance_ops (36d ago: MLRO) +0.30
+291,ACC0444,Peakgrid,Remittance,US,C,52,0.0606,0.3027,1,,hiring_compliance_ops (36d ago: MLRO) +0.30
+292,ACC0574,Orbitflow7,Remittance,Kenya,C,51,0.0605,0.3021,1,,tech_stack_change (34d ago: added a second processor) +0.30
+293,ACC0254,Novarail4,Neobank,EU,C,51,0.0601,0.2946,1,,licence_granted (94d ago: US MSB registration) +0.29
+294,ACC0448,Peaklabs7,Neobank,US,C,51,0.0601,0.294,2,,hiring_compliance_ops (61d ago: Support Lead (payments)) +0.17; website_visit_other (13d ago: /docs) +0.12
+295,ACC0221,Vaultio,Crypto on/off-ramp,UK,C,51,0.06,0.292,2,,hiring_compliance_ops (64d ago: Support Lead (payments)) +0.16; market_expansion (126d ago: launched in Mexico) +0.13
+296,ACC0600,Swiftly5,Crypto on/off-ramp,US,C,51,0.0599,0.2918,2,,market_expansion (113d ago: launched in Mexico) +0.16; funding_round (248d ago: Series A $15M) +0.13
+297,ACC0046,Peakflow,Merchant acquiring,Nigeria,C,51,0.0598,0.289,1,,funding_round (143d ago: Series C $110M) +0.29
+298,ACC0389,Paypay7,Crypto on/off-ramp,Nigeria,C,50,0.0598,0.289,1,,hiring_compliance_ops (38d ago: MLRO) +0.29
+299,ACC0417,Mintflow4,Crypto on/off-ramp,LatAm,C,50,0.0598,0.289,1,,hiring_compliance_ops (38d ago: MLRO) +0.29
+300,ACC0287,Lumenio6,Neobank,Kenya,C,50,0.0597,0.2876,2,,funding_round (216d ago: Series B $45M) +0.16; hiring_compliance_ops (75d ago: 3x Fraud Analyst) +0.12
+301,ACC0225,Mintfi6,Merchant acquiring,Nigeria,C,50,0.0595,0.284,2,,licence_granted (131d ago: EU PSD2 licence) +0.19; tech_stack_change (137d ago: switched KYC vendor) +0.09
+302,ACC0516,Orbitfi9,Cross-border payments,US,C,50,0.0594,0.282,3,,hiring_compliance_ops (70d ago: Support Lead (payments)) +0.14; tech_stack_change (154d ago: added card issuing) +0.08; website_visit_other (19d ago: /blog) +0.07
+303,ACC0494,Corallabs2,BaaS / infra,UK,C,50,0.0593,0.2802,1,,funding_round (147d ago: Series B $45M) +0.28
+304,ACC0307,Coralbase4,Neobank,LatAm,C,49,0.0593,0.2796,1,,market_expansion (78d ago: launched US→NG corridor) +0.28
+305,ACC0578,Kitegrid8,Crypto on/off-ramp,LatAm,C,49,0.059,0.2755,1,,tech_stack_change (42d ago: added a second processor) +0.28
+306,ACC0020,Kitefi3,Merchant acquiring,South Africa,C,49,0.059,0.2745,2,,market_expansion (94d ago: launched in Mexico) +0.22; tech_stack_change (180d ago: switched KYC vendor) +0.06
+307,ACC0185,Peakpay,Remittance,South Africa,C,49,0.059,0.274,1,,website_visit_other (5d ago: /docs) +0.27
+308,ACC0001,Fluxrail,Crypto on/off-ramp,Nigeria,C,49,0.0587,0.2696,1,,funding_round (152d ago: Seed $3M) +0.27
+309,ACC0205,Lumenlabs9,Cross-border payments,South Africa,C,49,0.0586,0.2686,1,,licence_granted (102d ago: CBN PSP licence (NG)) +0.27
+310,ACC0476,Bridgegrid,Merchant acquiring,LatAm,C,48,0.0586,0.2686,1,,licence_granted (102d ago: UK EMI licence) +0.27
+311,ACC0558,Novaly7,Remittance,EU,C,48,0.0586,0.2686,1,,licence_granted (102d ago: UK EMI licence) +0.27
+312,ACC0248,Kitehub,BaaS / infra,South Africa,C,48,0.0584,0.2635,2,,hiring_compliance_ops (70d ago: Support Lead (payments)) +0.14; market_expansion (130d ago: launched in Mexico) +0.13
+313,ACC0342,Payly2,Merchant acquiring,Kenya,C,48,0.0584,0.2635,1,,hiring_compliance_ops (42d ago: MLRO) +0.26
+314,ACC0144,Coralio,Cross-border payments,US,C,48,0.0583,0.2614,1,,funding_round (156d ago: Series A $15M) +0.26
+315,ACC0491,Mintio8,Neobank,LatAm,C,48,0.0582,0.2611,2,,hiring_compliance_ops (69d ago: Support Lead (payments)) +0.14; tech_stack_change (114d ago: new fraud engine) +0.12
+316,ACC0410,Novagrid,Remittance,Kenya,C,47,0.058,0.2575,1,,hiring_compliance_ops (43d ago: 3x Fraud Analyst) +0.26
+317,ACC0240,Kitelabs5,Remittance,Nigeria,C,47,0.058,0.2574,1,,funding_round (158d ago: Series A $15M) +0.26
+318,ACC0058,Vaultfi,Neobank,South Africa,C,47,0.0579,0.2558,2,,market_expansion (100d ago: went live in Kenya) +0.20; tech_stack_change (179d ago: added card issuing) +0.06
+319,ACC0384,Mintgrid5,Cross-border payments,LatAm,C,47,0.0579,0.2557,2,,funding_round (224d ago: Series C $110M) +0.15; tech_stack_change (129d ago: added card issuing) +0.10
+320,ACC0295,Ledgergrid7,Cross-border payments,UK,C,47,0.0579,0.2555,1,,funding_round (159d ago: Series A $15M) +0.26
+321,ACC0397,Coralstack3,Crypto on/off-ramp,LatAm,C,47,0.0577,0.2516,1,,hiring_compliance_ops (44d ago: MLRO) +0.25
+322,ACC0528,Bridgepay5,Crypto on/off-ramp,US,C,46,0.0577,0.2512,1,,tech_stack_change (50d ago: new fraud engine) +0.25
+323,ACC0486,Orbitrail7,BaaS / infra,Ghana,C,46,0.0576,0.2487,2,,hiring_compliance_ops (55d ago: 3x Fraud Analyst) +0.20; hiring_compliance_ops (81d ago: Payments Ops Lead) +0.05
+324,ACC0174,Novalabs2,BaaS / infra,Kenya,C,46,0.0575,0.2482,1,,website_visit_other (6d ago: /blog) +0.25
+325,ACC0343,Peakpay5,Remittance,South Africa,C,46,0.0575,0.2482,1,,website_visit_other (6d ago: /blog) +0.25
+326,ACC0341,Lumenly,Remittance,UK,C,46,0.0574,0.2449,2,,hiring_compliance_ops (57d ago: 3x Fraud Analyst) +0.19; tech_stack_change (176d ago: switched KYC vendor) +0.06
+327,ACC0312,Arcfi,Merchant acquiring,US,C,46,0.0572,0.2421,1,,funding_round (166d ago: Seed $3M) +0.24
+328,ACC0357,Kitely6,BaaS / infra,LatAm,C,45,0.0571,0.2403,1,,hiring_compliance_ops (46d ago: MLRO) +0.24
+329,ACC0392,Orbitly7,Merchant acquiring,US,C,45,0.0569,0.2363,2,,hiring_compliance_ops (57d ago: MLRO) +0.19; hiring_compliance_ops (84d ago: Payments Ops Lead) +0.05
+330,ACC0109,Swifthub4,Cross-border payments,Nigeria,C,45,0.0568,0.2348,1,,hiring_compliance_ops (47d ago: Support Lead (payments)) +0.23
+331,ACC0596,Lumenio8,Crypto on/off-ramp,South Africa,C,45,0.0566,0.2316,1,,tech_stack_change (57d ago: added a second processor) +0.23
+332,ACC0536,Fluxfi6,Cross-border payments,Nigeria,C,45,0.0566,0.2311,1,,licence_granted (115d ago: CBN PSP licence (NG)) +0.23
+333,ACC0376,Archub2,Merchant acquiring,Nigeria,C,45,0.0566,0.231,2,,funding_round (254d ago: Series B $45M) +0.12; tech_stack_change (123d ago: switched KYC vendor) +0.11
+334,ACC0004,Novaio,Merchant acquiring,EU,C,44,0.0565,0.2294,1,,hiring_compliance_ops (48d ago: 3x Fraud Analyst) +0.23
+335,ACC0570,Fluxgrid,Cross-border payments,Ghana,C,44,0.0565,0.2294,1,,hiring_compliance_ops (48d ago: Support Lead (payments)) +0.23
+336,ACC0587,Lumenly7,Remittance,Kenya,C,44,0.0565,0.229,1,,tech_stack_change (58d ago: moved BaaS provider) +0.23
+337,ACC0089,Novafi4,Neobank,Nigeria,C,44,0.0564,0.2264,1,,tech_stack_change (59d ago: moved BaaS provider) +0.23
+338,ACC0037,Ledgerbase,Cross-border payments,UK,C,44,0.0562,0.2242,1,,hiring_compliance_ops (49d ago: Support Lead (payments)) +0.22
+339,ACC0326,Coralwire2,Remittance,South Africa,C,44,0.0562,0.2239,1,,website_visit_pricing (15d ago: /pricing (3 pages)) +0.22
+340,ACC0235,Fluxpay,Merchant acquiring,LatAm,C,43,0.0562,0.2238,1,,tech_stack_change (60d ago: moved BaaS provider) +0.22
+341,ACC0224,Novahub,Cross-border payments,LatAm,C,43,0.0555,0.2109,2,,funding_round (255d ago: Seed $3M) +0.12; hiring_compliance_ops (89d ago: Head of Compliance) +0.09
+342,ACC0271,Vaultfi2,Merchant acquiring,Kenya,C,43,0.0555,0.2091,1,,funding_round (185d ago: Series C $110M) +0.21
+343,ACC0319,Lumenrail3,Cross-border payments,Nigeria,C,43,0.0552,0.2036,1,,website_visit_other (8d ago: /docs) +0.20
+344,ACC0253,Bridgerail6,Remittance,UK,C,43,0.055,0.1997,1,,hiring_compliance_ops (54d ago: MLRO) +0.20
+345,ACC0507,Vaultio6,Neobank,Ghana,C,43,0.055,0.1997,1,,hiring_compliance_ops (54d ago: Support Lead (payments)) +0.20
+346,ACC0050,Vaultly,Neobank,EU,C,42,0.0548,0.1962,1,,market_expansion (101d ago: launched US→NG corridor) +0.20
+347,ACC0322,Peakwire9,Remittance,Nigeria,C,42,0.0548,0.1962,1,,market_expansion (101d ago: went live in Kenya) +0.20
+348,ACC0153,Fluxwire,Crypto on/off-ramp,Kenya,C,42,0.0547,0.1954,2,,website_visit_other (13d ago: /careers) +0.12; tech_stack_change (159d ago: added a second processor) +0.07
+349,ACC0161,Bridgelabs5,Merchant acquiring,Kenya,C,42,0.0547,0.1952,1,,hiring_compliance_ops (55d ago: Support Lead (payments)) +0.20
+350,ACC0403,Lumenio4,BaaS / infra,South Africa,C,42,0.0546,0.1932,1,,market_expansion (102d ago: launched US→NG corridor) +0.19
+351,ACC0474,Corallabs8,Cross-border payments,South Africa,C,42,0.0545,0.1908,2,,tech_stack_change (103d ago: new fraud engine) +0.14; tech_stack_change (122d ago: new fraud engine) +0.05
+352,ACC0045,Ledgerbase5,BaaS / infra,LatAm,C,41,0.0545,0.1907,1,,hiring_compliance_ops (56d ago: MLRO) +0.19
+353,ACC0563,Lumenrail9,Cross-border payments,Ghana,C,41,0.0545,0.1907,1,,hiring_compliance_ops (56d ago: MLRO) +0.19
+354,ACC0013,Swiftfi,Merchant acquiring,Ghana,C,41,0.0543,0.1863,1,,hiring_compliance_ops (57d ago: Payments Ops Lead) +0.19
+355,ACC0213,Mintfi2,Merchant acquiring,EU,C,41,0.0543,0.1863,1,,funding_round (200d ago: Series B $45M) +0.19
+356,ACC0256,Swiftflow3,Neobank,Ghana,C,41,0.0543,0.186,1,,tech_stack_change (76d ago: moved BaaS provider) +0.19
+357,ACC0405,Novapay,Cross-border payments,LatAm,C,41,0.0542,0.1849,1,,funding_round (201d ago: Series A $15M) +0.18
+358,ACC0140,Corallabs3,Merchant acquiring,Nigeria,C,40,0.0541,0.1821,1,,hiring_compliance_ops (58d ago: Head of Compliance) +0.18
+359,ACC0418,Swiftbase5,Merchant acquiring,Nigeria,C,40,0.0539,0.1797,1,,tech_stack_change (79d ago: added card issuing) +0.18
+360,ACC0143,Lumenbase,Cross-border payments,Kenya,C,40,0.0539,0.1792,1,,licence_granted (137d ago: US MSB registration) +0.18
+361,ACC0306,Lumenrail8,BaaS / infra,South Africa,C,40,0.0536,0.1732,2,,hiring_compliance_ops (85d ago: Support Lead (payments)) +0.10; website_visit_other (18d ago: /docs) +0.08
+362,ACC0285,Kitehub4,BaaS / infra,US,C,40,0.0534,0.1699,1,,hiring_compliance_ops (61d ago: Support Lead (payments)) +0.17
+363,ACC0368,Payflow4,Merchant acquiring,US,C,40,0.0533,0.1676,1,,tech_stack_change (85d ago: added a second processor) +0.17
+364,ACC0379,Bridgelabs8,Cross-border payments,LatAm,D,39,0.0533,0.167,1,,website_visit_other (10d ago: /docs) +0.17
+365,ACC0443,Payfi7,Cross-border payments,Nigeria,D,39,0.0533,0.1664,1,,website_visit_pricing (18d ago: /demo) +0.17
+366,ACC0503,Novapay3,Cross-border payments,Ghana,D,39,0.0532,0.166,1,,hiring_compliance_ops (62d ago: MLRO) +0.17
+367,ACC0188,Lumenio2,Neobank,Nigeria,D,39,0.053,0.1622,1,,hiring_compliance_ops (63d ago: Support Lead (payments)) +0.16
+368,ACC0261,Vaultgrid7,Remittance,UK,D,39,0.053,0.1622,1,,hiring_compliance_ops (63d ago: MLRO) +0.16
+369,ACC0468,Orbitfi8,Cross-border payments,Kenya,D,39,0.053,0.1616,2,,tech_stack_change (116d ago: new fraud engine) +0.12; tech_stack_change (140d ago: moved BaaS provider) +0.04
+370,ACC0318,Bridgestack3,BaaS / infra,UK,D,38,0.0529,0.1585,1,,hiring_compliance_ops (64d ago: Payments Ops Lead) +0.16
+371,ACC0333,Arcstack2,Cross-border payments,UK,D,38,0.0529,0.1585,1,,hiring_compliance_ops (64d ago: Head of Compliance) +0.16
+372,ACC0454,Arclabs4,Remittance,Kenya,D,38,0.0529,0.1585,1,,hiring_compliance_ops (64d ago: Payments Ops Lead) +0.16
+373,ACC0038,Corallabs,Neobank,US,D,38,0.0528,0.1581,1,,market_expansion (115d ago: launched in Mexico) +0.16
+374,ACC0181,Bridgerail3,Crypto on/off-ramp,US,D,38,0.0528,0.1564,1,,tech_stack_change (91d ago: switched KYC vendor) +0.16
+375,ACC0230,Peakbase,Merchant acquiring,South Africa,D,38,0.0527,0.1561,1,,funding_round (223d ago: Series B $45M) +0.16
+376,ACC0527,Orbitrail5,Crypto on/off-ramp,UK,D,37,0.0525,0.1513,1,,website_visit_other (11d ago: /blog) +0.15
+377,ACC0446,Swiftly8,Neobank,US,D,37,0.0525,0.1511,1,,tech_stack_change (94d ago: moved BaaS provider) +0.15
+378,ACC0426,Coralflow6,Cross-border payments,US,D,37,0.0524,0.149,1,,funding_round (229d ago: Series C $110M) +0.15
+379,ACC0548,Mintgrid7,Neobank,Ghana,D,37,0.0524,0.149,1,,licence_granted (153d ago: US MSB registration) +0.15
+380,ACC0406,Mintpay5,BaaS / infra,US,D,37,0.0524,0.1487,1,,market_expansion (119d ago: launched UK→GH corridor) +0.15
+381,ACC0202,Lumengrid,BaaS / infra,EU,D,37,0.0523,0.1473,1,,licence_granted (154d ago: CBN PSP licence (NG)) +0.15
+382,ACC0074,Orbitly,Remittance,US,D,36,0.0523,0.1464,1,,market_expansion (120d ago: launched EU payouts) +0.15
+383,ACC0591,Ledgerwire3,Merchant acquiring,Nigeria,D,36,0.0522,0.1459,1,,tech_stack_change (97d ago: moved BaaS provider) +0.15
+384,ACC0139,Minthub,Cross-border payments,EU,D,36,0.0522,0.1442,1,,tech_stack_change (98d ago: added card issuing) +0.14
+385,ACC0400,Lumenlabs5,Crypto on/off-ramp,US,D,36,0.0522,0.1442,1,,tech_stack_change (98d ago: switched KYC vendor) +0.14
+386,ACC0463,Peakstack2,Remittance,UK,D,36,0.0521,0.1442,1,,market_expansion (121d ago: launched US→NG corridor) +0.14
+387,ACC0084,Paygrid4,Cross-border payments,EU,D,36,0.052,0.1406,1,,licence_granted (158d ago: CBN PSP licence (NG)) +0.14
+388,ACC0035,Bridgely,Merchant acquiring,Ghana,D,35,0.0519,0.139,1,,funding_round (238d ago: Series B $45M) +0.14
+389,ACC0508,Kitewire,BaaS / infra,Nigeria,D,35,0.0519,0.139,1,,funding_round (238d ago: Seed $3M) +0.14
+390,ACC0298,Lumenlabs2,Cross-border payments,Kenya,D,35,0.0518,0.1377,1,,market_expansion (124d ago: launched UK→GH corridor) +0.14
+391,ACC0518,Lumenlabs7,BaaS / infra,Ghana,D,35,0.0518,0.137,1,,website_visit_other (12d ago: /careers) +0.14
+392,ACC0540,Mintio5,Remittance,EU,D,35,0.0518,0.137,1,,website_visit_other (12d ago: /careers) +0.14
+393,ACC0335,Swifthub7,Merchant acquiring,US,D,35,0.0518,0.1365,1,,website_visit_pricing (20d ago: /demo) +0.14
+394,ACC0545,Arcio5,Cross-border payments,Ghana,D,34,0.0518,0.1365,1,,website_visit_pricing (20d ago: /pricing (3 pages)) +0.14
+395,ACC0236,Arclabs3,BaaS / infra,Ghana,D,34,0.0518,0.1362,1,,tech_stack_change (103d ago: moved BaaS provider) +0.14
+396,ACC0509,Peakflow4,BaaS / infra,EU,D,34,0.0518,0.1362,1,,tech_stack_change (103d ago: moved BaaS provider) +0.14
+397,ACC0533,Lumenio7,BaaS / infra,EU,D,34,0.0517,0.1348,1,,hiring_compliance_ops (71d ago: MLRO) +0.13
+398,ACC0083,Orbitstack,Crypto on/off-ramp,Ghana,D,34,0.0515,0.1318,1,,hiring_compliance_ops (72d ago: Support Lead (payments)) +0.13
+399,ACC0093,Fluxhub8,Cross-border payments,Kenya,D,34,0.0515,0.1318,1,,hiring_compliance_ops (72d ago: MLRO) +0.13
+400,ACC0452,Kitehub5,Crypto on/off-ramp,UK,D,33,0.0515,0.13,1,,tech_stack_change (107d ago: new fraud engine) +0.13
+401,ACC0041,Payly,BaaS / infra,Kenya,D,33,0.0512,0.1258,1,,hiring_compliance_ops (74d ago: Head of Compliance) +0.13
+402,ACC0059,Fluxhub,Crypto on/off-ramp,Kenya,D,33,0.0512,0.1258,1,,funding_round (251d ago: Series C $110M) +0.13
+403,ACC0375,Swiftpay,Neobank,Ghana,D,33,0.0512,0.1255,1,,market_expansion (130d ago: launched EU payouts) +0.13
+404,ACC0530,Vaultlabs7,BaaS / infra,US,D,33,0.0512,0.1241,1,,website_visit_other (13d ago: /careers) +0.12
+405,ACC0523,Coralstack4,Cross-border payments,EU,D,33,0.0511,0.1224,1,,licence_granted (170d ago: CBN PSP licence (NG)) +0.12
+406,ACC0265,Peakio5,Remittance,South Africa,D,32,0.0509,0.1183,1,,licence_granted (173d ago: EU PSD2 licence) +0.12
+407,ACC0191,Orbitfi,Remittance,US,D,32,0.0508,0.1174,1,,funding_round (260d ago: Seed $3M) +0.12
+408,ACC0320,Coralbase2,Crypto on/off-ramp,Nigeria,D,32,0.0508,0.1158,1,,tech_stack_change (117d ago: added card issuing) +0.12
+409,ACC0075,Lumenlabs,Remittance,US,D,32,0.0507,0.1145,1,,tech_stack_change (118d ago: new fraud engine) +0.11
+410,ACC0108,Lumenpay,Cross-border payments,UK,D,32,0.0506,0.1121,1,,hiring_compliance_ops (79d ago: Payments Ops Lead) +0.11
+411,ACC0325,Vaulthub4,Remittance,EU,D,32,0.0506,0.1121,1,,hiring_compliance_ops (79d ago: Payments Ops Lead) +0.11
+412,ACC0180,Paylabs,Remittance,Nigeria,D,31,0.0505,0.1106,1,,tech_stack_change (121d ago: added a second processor) +0.11
+413,ACC0480,Bridgestack9,Neobank,Kenya,D,31,0.0505,0.1103,1,,licence_granted (179d ago: EU PSD2 licence) +0.11
+414,ACC0360,Arcflow,Cross-border payments,Ghana,D,31,0.0503,0.107,1,,hiring_compliance_ops (81d ago: MLRO) +0.11
+415,ACC0187,Lumenflow7,Crypto on/off-ramp,US,D,31,0.0502,0.1044,1,,tech_stack_change (126d ago: switched KYC vendor) +0.10
+416,ACC0012,Arclabs,Merchant acquiring,EU,D,31,0.0501,0.1022,1,,hiring_compliance_ops (83d ago: 3x Fraud Analyst) +0.10
+417,ACC0352,Peakly,Crypto on/off-ramp,LatAm,D,31,0.0501,0.1011,2,,tech_stack_change (158d ago: new fraud engine) +0.07; tech_stack_change (177d ago: added card issuing) +0.03
+418,ACC0098,Mintrail,Neobank,UK,D,30,0.0499,0.0976,1,,hiring_compliance_ops (85d ago: 3x Fraud Analyst) +0.10
+419,ACC0029,Payio3,Remittance,South Africa,D,30,0.0498,0.0953,1,,hiring_compliance_ops (86d ago: Head of Compliance) +0.10
+420,ACC0184,Vaultfi7,Cross-border payments,Nigeria,D,30,0.0498,0.0952,1,,tech_stack_change (134d ago: moved BaaS provider) +0.10
+421,ACC0157,Arcio8,Remittance,EU,D,30,0.0497,0.0941,1,,tech_stack_change (135d ago: added a second processor) +0.09
+422,ACC0151,Payrail,Neobank,Ghana,D,30,0.0497,0.0932,1,,hiring_compliance_ops (87d ago: Head of Compliance) +0.09
+423,ACC0466,Mintwire,Remittance,US,D,30,0.0497,0.0932,1,,hiring_compliance_ops (87d ago: 3x Fraud Analyst) +0.09
+424,ACC0122,Arcbase8,Merchant acquiring,Nigeria,D,29,0.0496,0.0922,1,,website_visit_other (16d ago: /careers) +0.09
+425,ACC0217,Bridgebase6,BaaS / infra,Nigeria,D,29,0.0496,0.0922,1,,website_visit_other (16d ago: /docs) +0.09
+426,ACC0141,Peakrail,Neobank,South Africa,D,29,0.0494,0.0869,1,,hiring_compliance_ops (90d ago: Head of Compliance) +0.09
+427,ACC0488,Swiftgrid6,Remittance,Kenya,D,29,0.0494,0.0868,1,,tech_stack_change (142d ago: new fraud engine) +0.09
+428,ACC0068,Peakio9,Crypto on/off-ramp,UK,D,29,0.0493,0.0858,1,,tech_stack_change (143d ago: switched KYC vendor) +0.09
+429,ACC0102,Fluxio,Crypto on/off-ramp,Nigeria,D,29,0.0492,0.0835,1,,website_visit_other (17d ago: /careers) +0.08
+430,ACC0310,Swifthub2,BaaS / infra,Ghana,D,28,0.0492,0.0835,1,,website_visit_other (17d ago: /docs) +0.08
+431,ACC0114,Kitepay,Remittance,Nigeria,D,28,0.0491,0.081,1,,tech_stack_change (148d ago: moved BaaS provider) +0.08
+432,ACC0378,Vaultlabs,Crypto on/off-ramp,South Africa,D,28,0.0491,0.081,1,,tech_stack_change (148d ago: added a second processor) +0.08
+433,ACC0377,Paypay6,BaaS / infra,South Africa,D,28,0.0491,0.08,1,,tech_stack_change (149d ago: switched KYC vendor) +0.08
+434,ACC0539,Payrail9,Merchant acquiring,EU,D,28,0.0491,0.08,1,,tech_stack_change (149d ago: moved BaaS provider) +0.08
+435,ACC0087,Orbitbase,Neobank,LatAm,D,28,0.0489,0.0764,1,,tech_stack_change (153d ago: added card issuing) +0.08
+436,ACC0190,Orbitpay5,Neobank,Kenya,D,27,0.0483,0.0635,1,,tech_stack_change (169d ago: added a second processor) +0.06
+437,ACC0134,Bridgebase,Crypto on/off-ramp,Ghana,D,27,0.0482,0.062,1,,website_visit_other (20d ago: /careers) +0.06
+438,ACC0419,Bridgeio2,BaaS / infra,UK,D,27,0.0482,0.062,1,,website_visit_other (20d ago: /blog) +0.06
+439,ACC0478,Vaultwire7,Neobank,UK,D,27,0.0482,0.062,1,,website_visit_other (20d ago: /careers) +0.06
+440,ACC0002,Novaly,BaaS / infra,LatAm,D,27,0.0482,0.0614,1,,tech_stack_change (172d ago: new fraud engine) +0.06
+441,ACC0455,Mintrail8,Crypto on/off-ramp,Nigeria,D,27,0.0482,0.0614,1,,tech_stack_change (172d ago: new fraud engine) +0.06
+442,ACC0006,Fluxly,Cross-border payments,UK,D,26,0.0455,0,0,,no live signals
+443,ACC0009,Ledgerly,Crypto on/off-ramp,US,D,26,0.0455,0,0,,no live signals
+444,ACC0014,Novarail,Neobank,US,D,26,0.0455,0,0,,no live signals
+445,ACC0016,Kitefi,Merchant acquiring,EU,D,26,0.0455,0,0,,no live signals
+446,ACC0017,Mintstack,Crypto on/off-ramp,EU,D,26,0.0455,0,0,,no live signals
+447,ACC0019,Bridgeio,Merchant acquiring,Kenya,D,26,0.0455,0,0,,no live signals
+448,ACC0024,Orbitgrid,Crypto on/off-ramp,Kenya,D,25,0.0455,0,0,,no live signals
+449,ACC0027,Novafi,Merchant acquiring,EU,D,25,0.0455,0,0,,no live signals
+450,ACC0028,Payhub,Merchant acquiring,Kenya,D,25,0.0455,0,0,,no live signals
+451,ACC0031,Arcwire,Remittance,Ghana,D,25,0.0455,0,0,,no live signals
+452,ACC0042,Payflow,Merchant acquiring,Ghana,D,25,0.0455,0,0,,no live signals
+453,ACC0043,Paystack,BaaS / infra,Ghana,D,25,0.0455,0,0,,no live signals
+454,ACC0044,Mintflow,Cross-border payments,Nigeria,D,24,0.0455,0,0,,no live signals
+455,ACC0048,Mintstack5,Remittance,Kenya,D,24,0.0455,0,0,,no live signals
+456,ACC0060,Swiftflow4,BaaS / infra,UK,D,24,0.0455,0,0,,no live signals
+457,ACC0066,Vaultgrid,Cross-border payments,Ghana,D,24,0.0455,0,0,,no live signals
+458,ACC0069,Swiftflow9,Merchant acquiring,UK,D,24,0.0455,0,0,,no live signals
+459,ACC0070,Orbitio,Cross-border payments,US,D,24,0.0455,0,0,,no live signals
+460,ACC0071,Orbitgrid9,Neobank,UK,D,23,0.0455,0,0,,no live signals
+461,ACC0073,Peakhub,Cross-border payments,US,D,23,0.0455,0,0,,no live signals
+462,ACC0076,Mintlabs,Neobank,LatAm,D,23,0.0455,0,0,,no live signals
+463,ACC0079,Mintly,Crypto on/off-ramp,Nigeria,D,23,0.0455,0,0,,no live signals
+464,ACC0085,Novafi2,Remittance,US,D,23,0.0455,0,0,,no live signals
+465,ACC0088,Coralrail,Remittance,US,D,23,0.0455,0,0,,no live signals
+466,ACC0090,Coralfi,Merchant acquiring,Ghana,D,22,0.0455,0,0,,no live signals
+467,ACC0094,Ledgerly9,Crypto on/off-ramp,Kenya,D,22,0.0455,0,0,,no live signals
+468,ACC0097,Lumenfi,Cross-border payments,US,D,22,0.0455,0,0,,no live signals
+469,ACC0113,Bridgeio8,Neobank,Nigeria,D,22,0.0455,0,0,,no live signals
+470,ACC0121,Lumenwire2,Merchant acquiring,Kenya,D,22,0.0455,0,0,,no live signals
+471,ACC0124,Kitelabs,Cross-border payments,Nigeria,D,22,0.0455,0,0,,no live signals
+472,ACC0145,Orbitstack5,Merchant acquiring,LatAm,D,21,0.0455,0,0,,no live signals
+473,ACC0150,Kitelabs7,Merchant acquiring,Ghana,D,21,0.0455,0,0,,no live signals
+474,ACC0155,Novaly9,Merchant acquiring,UK,D,21,0.0455,0,0,,no live signals
+475,ACC0159,Payfi3,Merchant acquiring,Nigeria,D,21,0.0455,0,0,,no live signals
+476,ACC0160,Kitepay4,Crypto on/off-ramp,LatAm,D,21,0.0455,0,0,,no live signals
+477,ACC0162,Ledgerstack,Merchant acquiring,Kenya,D,21,0.0455,0,0,,no live signals
+478,ACC0164,Kitefi9,Remittance,EU,D,20,0.0455,0,0,,no live signals
+479,ACC0166,Bridgeio9,BaaS / infra,EU,D,20,0.0455,0,0,,no live signals
+480,ACC0172,Lumenstack3,Crypto on/off-ramp,South Africa,D,20,0.0455,0,0,,no live signals
+481,ACC0175,Lumenio,Merchant acquiring,UK,D,20,0.0455,0,0,,no live signals
+482,ACC0176,Lumenbase6,Neobank,US,D,20,0.0455,0,0,,no live signals
+483,ACC0182,Swiftbase4,Merchant acquiring,Nigeria,D,20,0.0455,0,0,,no live signals
+484,ACC0186,Orbitflow4,BaaS / infra,UK,D,19,0.0455,0,0,,no live signals
+485,ACC0192,Orbitwire,Cross-border payments,Kenya,D,19,0.0455,0,0,,no live signals
+486,ACC0194,Ledgerstack8,Remittance,US,D,19,0.0455,0,0,,no live signals
+487,ACC0195,Arcgrid5,BaaS / infra,EU,D,19,0.0455,0,0,,no live signals
+488,ACC0196,Fluxio5,Merchant acquiring,South Africa,D,19,0.0455,0,0,,no live signals
+489,ACC0197,Fluxbase,Cross-border payments,LatAm,D,19,0.0455,0,0,,no live signals
+490,ACC0201,Ledgerstack6,Merchant acquiring,South Africa,D,18,0.0455,0,0,,no live signals
+491,ACC0209,Peakstack,Merchant acquiring,LatAm,D,18,0.0455,0,0,,no live signals
+492,ACC0211,Orbitstack6,Neobank,UK,D,18,0.0455,0,0,,no live signals
+493,ACC0214,Fluxio4,BaaS / infra,LatAm,D,18,0.0455,0,0,,no live signals
+494,ACC0215,Vaultflow,Remittance,US,D,18,0.0455,0,0,,no live signals
+495,ACC0220,Ledgerrail3,Remittance,Kenya,D,18,0.0455,0,0,,no live signals
+496,ACC0223,Coralpay,Merchant acquiring,US,D,17,0.0455,0,0,,no live signals
+497,ACC0227,Ledgergrid,Neobank,Ghana,D,17,0.0455,0,0,,no live signals
+498,ACC0229,Payfi9,BaaS / infra,US,D,17,0.0455,0,0,,no live signals
+499,ACC0233,Lumenio9,Crypto on/off-ramp,Ghana,D,17,0.0455,0,0,,no live signals
+500,ACC0234,Vaultflow9,BaaS / infra,LatAm,D,17,0.0455,0,0,,no live signals
+501,ACC0239,Peakfi,Neobank,EU,D,17,0.0455,0,0,,no live signals
+502,ACC0243,Orbitio3,Merchant acquiring,UK,D,16,0.0455,0,0,,no live signals
+503,ACC0245,Arcrail,BaaS / infra,Kenya,D,16,0.0455,0,0,,no live signals
+504,ACC0249,Paybase4,Merchant acquiring,Ghana,D,16,0.0455,0,0,,no live signals
+505,ACC0251,Orbitflow6,Neobank,Nigeria,D,16,0.0455,0,0,,no live signals
+506,ACC0258,Ledgerpay,Neobank,South Africa,D,16,0.0455,0,0,,no live signals
+507,ACC0259,Vaultly6,BaaS / infra,Ghana,D,16,0.0455,0,0,,no live signals
+508,ACC0263,Ledgerflow,Crypto on/off-ramp,US,D,15,0.0455,0,0,,no live signals
+509,ACC0268,Novalabs7,Crypto on/off-ramp,Kenya,D,15,0.0455,0,0,,no live signals
+510,ACC0270,Arcio4,Cross-border payments,UK,D,15,0.0455,0,0,,no live signals
+511,ACC0274,Vaultrail6,Neobank,UK,D,15,0.0455,0,0,,no live signals
+512,ACC0277,Payio5,BaaS / infra,EU,D,15,0.0455,0,0,,no live signals
+513,ACC0278,Mintflow9,Remittance,EU,D,15,0.0455,0,0,,no live signals
+514,ACC0289,Swifthub9,Cross-border payments,Kenya,D,14,0.0455,0,0,,no live signals
+515,ACC0290,Ledgerhub8,Neobank,UK,D,14,0.0455,0,0,,no live signals
+516,ACC0292,Arcgrid3,Neobank,South Africa,D,14,0.0455,0,0,,no live signals
+517,ACC0293,Coralfi9,Merchant acquiring,UK,D,14,0.0455,0,0,,no live signals
+518,ACC0296,Coralfi8,BaaS / infra,Nigeria,D,14,0.0455,0,0,,no live signals
+519,ACC0299,Fluxhub3,BaaS / infra,UK,D,14,0.0455,0,0,,no live signals
+520,ACC0300,Coralpay5,Neobank,EU,D,13,0.0455,0,0,,no live signals
+521,ACC0301,Lumenstack9,Neobank,US,D,13,0.0455,0,0,,no live signals
+522,ACC0302,Ledgerwire4,Cross-border payments,Ghana,D,13,0.0455,0,0,,no live signals
+523,ACC0308,Coralio7,BaaS / infra,UK,D,13,0.0455,0,0,,no live signals
+524,ACC0314,Paypay,Remittance,EU,D,13,0.0455,0,0,,no live signals
+525,ACC0321,Lumengrid8,Remittance,Ghana,D,13,0.0455,0,0,,no live signals
+526,ACC0330,Bridgewire8,Neobank,EU,D,12,0.0455,0,0,,no live signals
+527,ACC0331,Novastack5,Merchant acquiring,Ghana,D,12,0.0455,0,0,,no live signals
+528,ACC0332,Minthub2,Remittance,South Africa,D,12,0.0455,0,0,,no live signals
+529,ACC0337,Bridgelabs4,Remittance,Nigeria,D,12,0.0455,0,0,,no live signals
+530,ACC0339,Ledgerpay4,Crypto on/off-ramp,US,D,12,0.0455,0,0,,no live signals
+531,ACC0348,Bridgewire4,BaaS / infra,South Africa,D,12,0.0455,0,0,,no live signals
+532,ACC0349,Swiftflow8,Crypto on/off-ramp,South Africa,D,11,0.0455,0,0,,no live signals
+533,ACC0362,Peakwire2,Cross-border payments,US,D,11,0.0455,0,0,,no live signals
+534,ACC0363,Ledgerio3,Merchant acquiring,Kenya,D,11,0.0455,0,0,,no live signals
+535,ACC0369,Bridgefi5,Merchant acquiring,Ghana,D,11,0.0455,0,0,,no live signals
+536,ACC0370,Fluxflow8,Neobank,LatAm,D,11,0.0455,0,0,,no live signals
+537,ACC0382,Vaultwire,Merchant acquiring,Kenya,D,11,0.0455,0,0,,no live signals
+538,ACC0383,Lumenpay4,Cross-border payments,Ghana,D,10,0.0455,0,0,,no live signals
+539,ACC0388,Bridgehub6,Crypto on/off-ramp,US,D,10,0.0455,0,0,,no live signals
+540,ACC0390,Mintrail3,Remittance,South Africa,D,10,0.0455,0,0,,no live signals
+541,ACC0391,Mintlabs5,Merchant acquiring,US,D,10,0.0455,0,0,,no live signals
+542,ACC0394,Arcstack3,Neobank,Kenya,D,10,0.0455,0,0,,no live signals
+543,ACC0401,Paywire9,BaaS / infra,EU,D,10,0.0455,0,0,,no live signals
+544,ACC0402,Bridgerail8,Neobank,Nigeria,D,9,0.0455,0,0,,no live signals
+545,ACC0408,Ledgerflow6,Neobank,US,D,9,0.0455,0,0,,no live signals
+546,ACC0412,Vaultstack,Neobank,Kenya,D,9,0.0455,0,0,,no live signals
+547,ACC0420,Orbitrail8,Merchant acquiring,Ghana,D,9,0.0455,0,0,,no live signals
+548,ACC0421,Novaflow9,Remittance,EU,D,9,0.0455,0,0,,no live signals
+549,ACC0422,Coralflow,Crypto on/off-ramp,Ghana,D,9,0.0455,0,0,,no live signals
+550,ACC0425,Paystack4,BaaS / infra,EU,D,8,0.0455,0,0,,no live signals
+551,ACC0429,Kiterail9,Crypto on/off-ramp,EU,D,8,0.0455,0,0,,no live signals
+552,ACC0430,Peakly4,BaaS / infra,Kenya,D,8,0.0455,0,0,,no live signals
+553,ACC0432,Mintbase,BaaS / infra,US,D,8,0.0455,0,0,,no live signals
+554,ACC0435,Lumenstack5,Merchant acquiring,Nigeria,D,8,0.0455,0,0,,no live signals
+555,ACC0436,Orbitlabs,Crypto on/off-ramp,LatAm,D,8,0.0455,0,0,,no live signals
+556,ACC0437,Minthub6,Cross-border payments,South Africa,D,7,0.0455,0,0,,no live signals
+557,ACC0438,Orbitgrid8,BaaS / infra,EU,D,7,0.0455,0,0,,no live signals
+558,ACC0439,Fluxly3,Merchant acquiring,Nigeria,D,7,0.0455,0,0,,no live signals
+559,ACC0447,Arcstack5,Merchant acquiring,Kenya,D,7,0.0455,0,0,,no live signals
+560,ACC0450,Vaultrail4,Merchant acquiring,South Africa,D,7,0.0455,0,0,,no live signals
+561,ACC0453,Orbitrail4,Cross-border payments,US,D,7,0.0455,0,0,,no live signals
+562,ACC0456,Kiteio,Remittance,UK,D,6,0.0455,0,0,,no live signals
+563,ACC0458,Novagrid6,Neobank,South Africa,D,6,0.0455,0,0,,no live signals
+564,ACC0459,Fluxbase6,Remittance,UK,D,6,0.0455,0,0,,no live signals
+565,ACC0460,Mintpay8,BaaS / infra,LatAm,D,6,0.0455,0,0,,no live signals
+566,ACC0461,Bridgelabs9,Merchant acquiring,UK,D,6,0.0455,0,0,,no live signals
+567,ACC0464,Coralgrid3,Merchant acquiring,LatAm,D,6,0.0455,0,0,,no live signals
+568,ACC0469,Lumengrid5,Crypto on/off-ramp,Nigeria,D,5,0.0455,0,0,,no live signals
+569,ACC0470,Novagrid2,Neobank,US,D,5,0.0455,0,0,,no live signals
+570,ACC0477,Paygrid7,Remittance,UK,D,5,0.0455,0,0,,no live signals
+571,ACC0479,Payfi5,BaaS / infra,South Africa,D,5,0.0455,0,0,,no live signals
+572,ACC0484,Fluxpay7,Remittance,Kenya,D,5,0.0455,0,0,,no live signals
+573,ACC0490,Arcflow5,Merchant acquiring,LatAm,D,5,0.0455,0,0,,no live signals
+574,ACC0492,Kitelabs6,Crypto on/off-ramp,Ghana,D,4,0.0455,0,0,,no live signals
+575,ACC0496,Mintwire8,Merchant acquiring,Kenya,D,4,0.0455,0,0,,no live signals
+576,ACC0497,Lumengrid3,Remittance,LatAm,D,4,0.0455,0,0,,no live signals
+577,ACC0502,Bridgerail9,Cross-border payments,LatAm,D,4,0.0455,0,0,,no live signals
+578,ACC0506,Fluxly2,Cross-border payments,Ghana,D,4,0.0455,0,0,,no live signals
+579,ACC0513,Lumengrid6,BaaS / infra,LatAm,D,4,0.0455,0,0,,no live signals
+580,ACC0515,Arcwire2,BaaS / infra,South Africa,D,3,0.0455,0,0,,no live signals
+581,ACC0521,Paypay9,Cross-border payments,US,D,3,0.0455,0,0,,no live signals
+582,ACC0524,Swiftio8,BaaS / infra,South Africa,D,3,0.0455,0,0,,no live signals
+583,ACC0525,Payio8,Neobank,UK,D,3,0.0455,0,0,,no live signals
+584,ACC0526,Vaultlabs4,Cross-border payments,Kenya,D,3,0.0455,0,0,,no live signals
+585,ACC0549,Corallabs9,Neobank,Nigeria,D,3,0.0455,0,0,,no live signals
+586,ACC0550,Vaultgrid4,Cross-border payments,US,D,2,0.0455,0,0,,no live signals
+587,ACC0552,Lumenbase4,Merchant acquiring,LatAm,D,2,0.0455,0,0,,no live signals
+588,ACC0554,Ledgerpay3,Crypto on/off-ramp,Ghana,D,2,0.0455,0,0,,no live signals
+589,ACC0557,Kitebase7,Merchant acquiring,UK,D,2,0.0455,0,0,,no live signals
+590,ACC0559,Swiftrail5,Cross-border payments,EU,D,2,0.0455,0,0,,no live signals
+591,ACC0561,Paywire3,Cross-border payments,US,D,2,0.0455,0,0,,no live signals
+592,ACC0564,Paypay2,Merchant acquiring,Nigeria,D,1,0.0455,0,0,,no live signals
+593,ACC0566,Coralbase5,Remittance,Nigeria,D,1,0.0455,0,0,,no live signals
+594,ACC0567,Novarail2,Crypto on/off-ramp,EU,D,1,0.0455,0,0,,no live signals
+595,ACC0569,Corally,BaaS / infra,LatAm,D,1,0.0455,0,0,,no live signals
+596,ACC0573,Orbitio5,Crypto on/off-ramp,Ghana,D,1,0.0455,0,0,,no live signals
+597,ACC0577,Vaultlabs6,Crypto on/off-ramp,US,D,1,0.0455,0,0,,no live signals
+598,ACC0590,Fluxrail2,Remittance,Kenya,D,0,0.0455,0,0,,no live signals
+599,ACC0593,Paywire5,Remittance,Nigeria,D,0,0.0455,0,0,,no live signals
+600,ACC0597,Fluxly4,Neobank,LatAm,D,0,0.0455,0,0,,no live signals

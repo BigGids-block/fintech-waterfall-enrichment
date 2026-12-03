@@ -1,0 +1,90 @@
+{
+  "name": "Fintech Waterfall Enrichment \u2014 demo",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "0a1fb1ed-e996-4750-b879-fe8423973f74",
+      "name": "Run demo",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "http://waterfall-engine:8089/demo",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "741e0f47-ef4c-4b56-bfa7-48675622411d",
+      "name": "Run enrichment waterfall",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "PASTE_YOUR_TELEGRAM_CHAT_ID",
+        "text": "={{ $json.alert_text }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "9182cb43-4046-4f3c-8aea-ecc1dc642040",
+      "name": "Telegram: enrichment summary",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        440,
+        300
+      ],
+      "credentials": {
+        "telegramApi": {
+          "id": "",
+          "name": "Telegram account"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Run demo": {
+      "main": [
+        [
+          {
+            "node": "Run enrichment waterfall",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run enrichment waterfall": {
+      "main": [
+        [
+          {
+            "node": "Telegram: enrichment summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

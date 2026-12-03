@@ -1,0 +1,3364 @@
+contact_id,region,field,step,provider,charged,check,outcome
+C00810,LatAm,email,1,beacon,0.0,,miss
+C00810,LatAm,email,2,forge,0.0,,miss
+C00810,LatAm,email,3,ember,0.0,,miss
+C00810,LatAm,email,4,drift,0.008,,miss
+C00810,LatAm,email,5,atlas,0.044,valid,hit
+C00884,LatAm,email,1,beacon,0.0,,miss
+C00884,LatAm,email,2,forge,0.0,,miss
+C00884,LatAm,email,3,ember,0.054,valid,hit
+C00622,LatAm,email,1,beacon,0.0,,miss
+C00622,LatAm,email,2,forge,0.0,,miss
+C00622,LatAm,email,3,ember,0.0,,miss
+C00622,LatAm,email,4,drift,0.008,,miss
+C00622,LatAm,email,5,atlas,0.044,catch_all,catch_all
+C00622,LatAm,phone,1,savanna_tel,0.0,,miss
+C00622,LatAm,phone,2,orbit_tel,0.0,,miss
+C00622,LatAm,phone,3,relay_tel,0.12,,miss
+C00531,LatAm,email,1,beacon,0.0,,miss
+C00531,LatAm,email,2,forge,0.0,,miss
+C00531,LatAm,email,3,ember,0.0,,miss
+C00531,LatAm,email,4,drift,0.008,,miss
+C00531,LatAm,email,5,atlas,0.04,,miss
+C00531,LatAm,email,6,cobalt,0.104,valid,hit
+C00757,LatAm,email,1,beacon,0.024,invalid,invalid
+C00757,LatAm,email,2,forge,0.0,,miss
+C00757,LatAm,email,3,ember,0.054,valid,hit
+C00292,LatAm,email,1,beacon,0.0,,miss
+C00292,LatAm,email,2,forge,0.0,,miss
+C00292,LatAm,email,3,ember,0.0,,miss
+C00292,LatAm,email,4,drift,0.008,,miss
+C00292,LatAm,email,5,atlas,0.04,,miss
+C00292,LatAm,email,6,cobalt,0.1,,miss
+C00773,LatAm,email,1,beacon,0.0,,miss
+C00773,LatAm,email,2,forge,0.034,catch_all,catch_all
+C00448,LatAm,email,1,beacon,0.0,,miss
+C00448,LatAm,email,2,forge,0.034,valid,hit
+C00927,LatAm,email,1,beacon,0.0,,miss
+C00927,LatAm,email,2,forge,0.0,,miss
+C00927,LatAm,email,3,ember,0.0,,miss
+C00927,LatAm,email,4,drift,0.008,,miss
+C00927,LatAm,email,5,atlas,0.044,valid,hit
+C01144,LatAm,email,1,beacon,0.0,,miss
+C01144,LatAm,email,2,forge,0.034,valid,hit
+C00739,LatAm,email,1,beacon,0.0,,miss
+C00739,LatAm,email,2,forge,0.0,,miss
+C00739,LatAm,email,3,ember,0.054,valid,hit
+C00043,LatAm,email,1,beacon,0.0,,miss
+C00043,LatAm,email,2,forge,0.0,,miss
+C00043,LatAm,email,3,ember,0.0,,miss
+C00043,LatAm,email,4,drift,0.012,catch_all,catch_all
+C00043,LatAm,phone,1,savanna_tel,0.0,,miss
+C00043,LatAm,phone,2,orbit_tel,0.0,,miss
+C00043,LatAm,phone,3,relay_tel,0.12,,miss
+C00320,LatAm,email,1,beacon,0.024,valid,hit
+C01143,LatAm,email,1,beacon,0.024,valid,hit
+C00174,LatAm,email,1,beacon,0.0,,miss
+C00174,LatAm,email,2,forge,0.034,valid,hit
+C00365,LatAm,email,1,beacon,0.0,,miss
+C00365,LatAm,email,2,forge,0.0,,miss
+C00365,LatAm,email,3,ember,0.054,valid,hit
+C00700,LatAm,email,1,beacon,0.0,,miss
+C00700,LatAm,email,2,forge,0.0,,miss
+C00700,LatAm,email,3,ember,0.0,,miss
+C00700,LatAm,email,4,drift,0.008,,miss
+C00700,LatAm,email,5,atlas,0.04,,miss
+C00700,LatAm,email,6,cobalt,0.104,valid,hit
+C00394,LatAm,email,1,beacon,0.0,,miss
+C00394,LatAm,email,2,forge,0.0,,miss
+C00394,LatAm,email,3,ember,0.0,,miss
+C00394,LatAm,email,4,drift,0.008,,miss
+C00394,LatAm,email,5,atlas,0.04,,miss
+C00394,LatAm,email,6,cobalt,0.104,catch_all,catch_all
+C00205,LatAm,email,1,beacon,0.0,,miss
+C00205,LatAm,email,2,forge,0.034,valid,hit
+C00476,LatAm,email,1,beacon,0.0,,miss
+C00476,LatAm,email,2,forge,0.0,,miss
+C00476,LatAm,email,3,ember,0.0,,miss
+C00476,LatAm,email,4,drift,0.008,,miss
+C00476,LatAm,email,5,atlas,0.04,,miss
+C00476,LatAm,email,6,cobalt,0.1,,miss
+C01003,LatAm,email,1,beacon,0.0,,miss
+C01003,LatAm,email,2,forge,0.0,,miss
+C01003,LatAm,email,3,ember,0.0,,miss
+C01003,LatAm,email,4,drift,0.008,,miss
+C01003,LatAm,email,5,atlas,0.04,,miss
+C01003,LatAm,email,6,cobalt,0.104,valid,hit
+C00786,LatAm,email,1,beacon,0.0,,miss
+C00786,LatAm,email,2,forge,0.0,,miss
+C00786,LatAm,email,3,ember,0.0,,miss
+C00786,LatAm,email,4,drift,0.008,,miss
+C00786,LatAm,email,5,atlas,0.04,,miss
+C00786,LatAm,email,6,cobalt,0.1,,miss
+C00994,LatAm,email,1,beacon,0.024,catch_all,catch_all
+C01004,LatAm,email,1,beacon,0.0,,miss
+C01004,LatAm,email,2,forge,0.0,,miss
+C01004,LatAm,email,3,ember,0.0,,miss
+C01004,LatAm,email,4,drift,0.008,,miss
+C01004,LatAm,email,5,atlas,0.044,valid,hit
+C00437,LatAm,email,1,beacon,0.024,valid,hit
+C00532,LatAm,email,1,beacon,0.0,,miss
+C00532,LatAm,email,2,forge,0.0,,miss
+C00532,LatAm,email,3,ember,0.054,valid,hit
+C00834,LatAm,email,1,beacon,0.024,valid,hit
+C00210,LatAm,email,1,beacon,0.0,,miss
+C00210,LatAm,email,2,forge,0.0,,miss
+C00210,LatAm,email,3,ember,0.0,,miss
+C00210,LatAm,email,4,drift,0.008,,miss
+C00210,LatAm,email,5,atlas,0.04,,miss
+C00210,LatAm,email,6,cobalt,0.1,,miss
+C01073,LatAm,email,1,beacon,0.0,,miss
+C01073,LatAm,email,2,forge,0.0,,miss
+C01073,LatAm,email,3,ember,0.0,,miss
+C01073,LatAm,email,4,drift,0.008,,miss
+C01073,LatAm,email,5,atlas,0.04,,miss
+C01073,LatAm,email,6,cobalt,0.104,valid,hit
+C01073,LatAm,phone,1,savanna_tel,0.0,,miss
+C01073,LatAm,phone,2,orbit_tel,0.0,,miss
+C01073,LatAm,phone,3,relay_tel,0.12,,miss
+C00206,LatAm,email,1,beacon,0.0,,miss
+C00206,LatAm,email,2,forge,0.0,,miss
+C00206,LatAm,email,3,ember,0.0,,miss
+C00206,LatAm,email,4,drift,0.008,,miss
+C00206,LatAm,email,5,atlas,0.044,valid,hit
+C00952,LatAm,email,1,beacon,0.0,,miss
+C00952,LatAm,email,2,forge,0.0,,miss
+C00952,LatAm,email,3,ember,0.0,,miss
+C00952,LatAm,email,4,drift,0.008,,miss
+C00952,LatAm,email,5,atlas,0.04,,miss
+C00952,LatAm,email,6,cobalt,0.104,valid,hit
+C01034,LatAm,email,1,beacon,0.0,,miss
+C01034,LatAm,email,2,forge,0.0,,miss
+C01034,LatAm,email,3,ember,0.0,,miss
+C01034,LatAm,email,4,drift,0.008,,miss
+C01034,LatAm,email,5,atlas,0.04,,miss
+C01034,LatAm,email,6,cobalt,0.1,,miss
+C00713,LatAm,email,1,beacon,0.0,,miss
+C00713,LatAm,email,2,forge,0.0,,miss
+C00713,LatAm,email,3,ember,0.0,,miss
+C00713,LatAm,email,4,drift,0.008,,miss
+C00713,LatAm,email,5,atlas,0.04,,miss
+C00713,LatAm,email,6,cobalt,0.104,valid,hit
+C00354,LatAm,email,1,beacon,0.0,,miss
+C00354,LatAm,email,2,forge,0.034,valid,hit
+C00424,LatAm,email,1,beacon,0.0,,miss
+C00424,LatAm,email,2,forge,0.0,,miss
+C00424,LatAm,email,3,ember,0.0,,miss
+C00424,LatAm,email,4,drift,0.008,,miss
+C00424,LatAm,email,5,atlas,0.04,,miss
+C00424,LatAm,email,6,cobalt,0.104,valid,hit
+C00424,LatAm,phone,1,savanna_tel,0.0,,miss
+C00424,LatAm,phone,2,orbit_tel,0.0,,miss
+C00424,LatAm,phone,3,relay_tel,0.12,,miss
+C00774,LatAm,email,1,beacon,0.024,catch_all,catch_all
+C00914,LatAm,email,1,beacon,0.0,,miss
+C00914,LatAm,email,2,forge,0.034,valid,hit
+C00996,LatAm,email,1,beacon,0.0,,miss
+C00996,LatAm,email,2,forge,0.034,valid,hit
+C00996,LatAm,phone,1,savanna_tel,0.0,,miss
+C00996,LatAm,phone,2,orbit_tel,0.0,,miss
+C00996,LatAm,phone,3,relay_tel,0.13,live,hit
+C01217,LatAm,email,1,beacon,0.0,,miss
+C01217,LatAm,email,2,forge,0.034,valid,hit
+C00793,LatAm,email,1,beacon,0.024,valid,hit
+C00493,LatAm,email,1,beacon,0.0,,miss
+C00493,LatAm,email,2,forge,0.0,,miss
+C00493,LatAm,email,3,ember,0.054,valid,hit
+C00980,LatAm,email,1,beacon,0.0,,miss
+C00980,LatAm,email,2,forge,0.034,valid,hit
+C00004,LatAm,email,1,beacon,0.0,,miss
+C00004,LatAm,email,2,forge,0.0,,miss
+C00004,LatAm,email,3,ember,0.0,,miss
+C00004,LatAm,email,4,drift,0.008,,miss
+C00004,LatAm,email,5,atlas,0.044,valid,hit
+C00979,LatAm,email,1,beacon,0.024,invalid,invalid
+C00979,LatAm,email,2,forge,0.0,,miss
+C00979,LatAm,email,3,ember,0.0,,miss
+C00979,LatAm,email,4,drift,0.008,,miss
+C00979,LatAm,email,5,atlas,0.044,valid,hit
+C00089,LatAm,email,1,beacon,0.0,,miss
+C00089,LatAm,email,2,forge,0.0,,miss
+C00089,LatAm,email,3,ember,0.054,valid,hit
+C00319,LatAm,email,1,beacon,0.024,valid,hit
+C00794,LatAm,email,1,beacon,0.0,,miss
+C00794,LatAm,email,2,forge,0.034,valid,hit
+C00871,LatAm,email,1,beacon,0.0,,miss
+C00871,LatAm,email,2,forge,0.0,,miss
+C00871,LatAm,email,3,ember,0.0,,miss
+C00871,LatAm,email,4,drift,0.008,,miss
+C00871,LatAm,email,5,atlas,0.04,,miss
+C00871,LatAm,email,6,cobalt,0.1,,miss
+C00714,LatAm,email,1,beacon,0.0,,miss
+C00714,LatAm,email,2,forge,0.034,valid,hit
+C01194,LatAm,email,1,beacon,0.0,,miss
+C01194,LatAm,email,2,forge,0.0,,miss
+C01194,LatAm,email,3,ember,0.0,,miss
+C01194,LatAm,email,4,drift,0.008,,miss
+C01194,LatAm,email,5,atlas,0.04,,miss
+C01194,LatAm,email,6,cobalt,0.1,,miss
+C01137,LatAm,email,1,beacon,0.024,valid,hit
+C00981,LatAm,email,1,beacon,0.0,,miss
+C00981,LatAm,email,2,forge,0.0,,miss
+C00981,LatAm,email,3,ember,0.054,valid,hit
+C00151,LatAm,email,1,beacon,0.0,,miss
+C00151,LatAm,email,2,forge,0.034,valid,hit
+C00427,LatAm,email,1,beacon,0.0,,miss
+C00427,LatAm,email,2,forge,0.0,,miss
+C00427,LatAm,email,3,ember,0.054,valid,hit
+C00475,LatAm,email,1,beacon,0.0,,miss
+C00475,LatAm,email,2,forge,0.0,,miss
+C00475,LatAm,email,3,ember,0.054,invalid,invalid
+C00475,LatAm,email,4,drift,0.008,,miss
+C00475,LatAm,email,5,atlas,0.04,,miss
+C00475,LatAm,email,6,cobalt,0.104,valid,hit
+C00758,LatAm,email,1,beacon,0.024,valid,hit
+C01193,LatAm,email,1,beacon,0.0,,miss
+C01193,LatAm,email,2,forge,0.0,,miss
+C01193,LatAm,email,3,ember,0.054,catch_all,catch_all
+C01103,LatAm,email,1,beacon,0.0,,miss
+C01103,LatAm,email,2,forge,0.0,,miss
+C01103,LatAm,email,3,ember,0.054,valid,hit
+C00544,LatAm,email,1,beacon,0.0,,miss
+C00544,LatAm,email,2,forge,0.034,valid,hit
+C01163,LatAm,email,1,beacon,0.024,catch_all,catch_all
+C00336,LatAm,email,1,beacon,0.0,,miss
+C00336,LatAm,email,2,forge,0.0,,miss
+C00336,LatAm,email,3,ember,0.0,,miss
+C00336,LatAm,email,4,drift,0.008,,miss
+C00336,LatAm,email,5,atlas,0.04,,miss
+C00336,LatAm,email,6,cobalt,0.104,valid,hit
+C00767,LatAm,email,1,beacon,0.0,,miss
+C00767,LatAm,email,2,forge,0.0,,miss
+C00767,LatAm,email,3,ember,0.0,,miss
+C00767,LatAm,email,4,drift,0.008,,miss
+C00767,LatAm,email,5,atlas,0.04,,miss
+C00767,LatAm,email,6,cobalt,0.1,,miss
+C00019,LatAm,email,1,beacon,0.0,,miss
+C00019,LatAm,email,2,forge,0.0,,miss
+C00019,LatAm,email,3,ember,0.054,valid,hit
+C01025,LatAm,email,1,beacon,0.0,,miss
+C01025,LatAm,email,2,forge,0.0,,miss
+C01025,LatAm,email,3,ember,0.0,,miss
+C01025,LatAm,email,4,drift,0.008,,miss
+C01025,LatAm,email,5,atlas,0.044,valid,hit
+C00405,LatAm,email,1,beacon,0.024,valid,hit
+C00366,LatAm,email,1,beacon,0.024,valid,hit
+C00406,LatAm,email,1,beacon,0.0,,miss
+C00406,LatAm,email,2,forge,0.0,,miss
+C00406,LatAm,email,3,ember,0.0,,miss
+C00406,LatAm,email,4,drift,0.008,,miss
+C00406,LatAm,email,5,atlas,0.04,,miss
+C00406,LatAm,email,6,cobalt,0.104,valid,hit
+C00467,LatAm,email,1,beacon,0.0,,miss
+C00467,LatAm,email,2,forge,0.034,valid,hit
+C00173,LatAm,email,1,beacon,0.0,,miss
+C00173,LatAm,email,2,forge,0.034,valid,hit
+C01172,LatAm,email,1,beacon,0.0,,miss
+C01172,LatAm,email,2,forge,0.0,,miss
+C01172,LatAm,email,3,ember,0.0,,miss
+C01172,LatAm,email,4,drift,0.012,invalid,invalid
+C01172,LatAm,email,5,atlas,0.04,,miss
+C01172,LatAm,email,6,cobalt,0.1,,miss
+C01172,LatAm,phone,1,savanna_tel,0.16,live,hit
+C01067,LatAm,email,1,beacon,0.0,,miss
+C01067,LatAm,email,2,forge,0.0,,miss
+C01067,LatAm,email,3,ember,0.054,valid,hit
+C00613,LatAm,email,1,beacon,0.0,,miss
+C00613,LatAm,email,2,forge,0.0,,miss
+C00613,LatAm,email,3,ember,0.0,,miss
+C00613,LatAm,email,4,drift,0.008,,miss
+C00613,LatAm,email,5,atlas,0.04,,miss
+C00613,LatAm,email,6,cobalt,0.1,,miss
+C00809,LatAm,email,1,beacon,0.0,,miss
+C00809,LatAm,email,2,forge,0.034,valid,hit
+C01074,LatAm,email,1,beacon,0.024,valid,hit
+C01074,LatAm,phone,1,savanna_tel,0.0,,miss
+C01074,LatAm,phone,2,orbit_tel,0.0,,miss
+C01074,LatAm,phone,3,relay_tel,0.12,,miss
+C00494,LatAm,email,1,beacon,0.0,,miss
+C00494,LatAm,email,2,forge,0.0,,miss
+C00494,LatAm,email,3,ember,0.054,valid,hit
+C00154,LatAm,email,1,beacon,0.0,,miss
+C00154,LatAm,email,2,forge,0.0,,miss
+C00154,LatAm,email,3,ember,0.0,,miss
+C00154,LatAm,email,4,drift,0.008,,miss
+C00154,LatAm,email,5,atlas,0.04,,miss
+C00154,LatAm,email,6,cobalt,0.104,catch_all,catch_all
+C00154,LatAm,phone,1,savanna_tel,0.0,,miss
+C00154,LatAm,phone,2,orbit_tel,0.0,,miss
+C00154,LatAm,phone,3,relay_tel,0.12,,miss
+C00933,LatAm,email,1,beacon,0.024,valid,hit
+C00614,LatAm,email,1,beacon,0.024,valid,hit
+C00428,LatAm,email,1,beacon,0.024,valid,hit
+C00728,LatAm,email,1,beacon,0.024,invalid,invalid
+C00728,LatAm,email,2,forge,0.0,,miss
+C00728,LatAm,email,3,ember,0.054,valid,hit
+C00728,LatAm,phone,1,savanna_tel,0.0,,miss
+C00728,LatAm,phone,2,orbit_tel,0.0,,miss
+C00728,LatAm,phone,3,relay_tel,0.12,,miss
+C00209,LatAm,email,1,beacon,0.0,,miss
+C00209,LatAm,email,2,forge,0.0,,miss
+C00209,LatAm,email,3,ember,0.0,,miss
+C00209,LatAm,email,4,drift,0.008,,miss
+C00209,LatAm,email,5,atlas,0.04,,miss
+C00209,LatAm,email,6,cobalt,0.104,valid,hit
+C00727,LatAm,email,1,beacon,0.0,,miss
+C00727,LatAm,email,2,forge,0.0,,miss
+C00727,LatAm,email,3,ember,0.054,valid,hit
+C00727,LatAm,phone,1,savanna_tel,0.16,live,hit
+C00833,LatAm,email,1,beacon,0.0,,miss
+C00833,LatAm,email,2,forge,0.0,,miss
+C00833,LatAm,email,3,ember,0.0,,miss
+C00833,LatAm,email,4,drift,0.008,,miss
+C00833,LatAm,email,5,atlas,0.04,,miss
+C00833,LatAm,email,6,cobalt,0.104,valid,hit
+C00928,LatAm,email,1,beacon,0.024,valid,hit
+C00153,LatAm,email,1,beacon,0.0,,miss
+C00153,LatAm,email,2,forge,0.0,,miss
+C00153,LatAm,email,3,ember,0.0,,miss
+C00153,LatAm,email,4,drift,0.008,,miss
+C00153,LatAm,email,5,atlas,0.044,catch_all,catch_all
+C00153,LatAm,phone,1,savanna_tel,0.0,,miss
+C00153,LatAm,phone,2,orbit_tel,0.0,,miss
+C00153,LatAm,phone,3,relay_tel,0.12,,miss
+C00743,LatAm,email,1,beacon,0.0,,miss
+C00743,LatAm,email,2,forge,0.0,,miss
+C00743,LatAm,email,3,ember,0.0,,miss
+C00743,LatAm,email,4,drift,0.008,,miss
+C00743,LatAm,email,5,atlas,0.04,,miss
+C00743,LatAm,email,6,cobalt,0.104,valid,hit
+C00044,LatAm,email,1,beacon,0.0,,miss
+C00044,LatAm,email,2,forge,0.034,catch_all,catch_all
+C00044,LatAm,phone,1,savanna_tel,0.0,,miss
+C00044,LatAm,phone,2,orbit_tel,0.0,,miss
+C00044,LatAm,phone,3,relay_tel,0.12,,miss
+C00769,LatAm,email,1,beacon,0.0,,miss
+C00769,LatAm,email,2,forge,0.0,,miss
+C00769,LatAm,email,3,ember,0.0,,miss
+C00769,LatAm,email,4,drift,0.008,,miss
+C00769,LatAm,email,5,atlas,0.04,,miss
+C00769,LatAm,email,6,cobalt,0.104,valid,hit
+C00995,LatAm,email,1,beacon,0.0,,miss
+C00995,LatAm,email,2,forge,0.0,,miss
+C00995,LatAm,email,3,ember,0.0,,miss
+C00995,LatAm,email,4,drift,0.008,,miss
+C00995,LatAm,email,5,atlas,0.044,valid,hit
+C00995,LatAm,phone,1,savanna_tel,0.0,,miss
+C00995,LatAm,phone,2,orbit_tel,0.0,,miss
+C00995,LatAm,phone,3,relay_tel,0.13,dead,dead
+C01183,LatAm,email,1,beacon,0.0,,miss
+C01183,LatAm,email,2,forge,0.0,,miss
+C01183,LatAm,email,3,ember,0.0,,miss
+C01183,LatAm,email,4,drift,0.008,,miss
+C01183,LatAm,email,5,atlas,0.044,valid,hit
+C00020,LatAm,email,1,beacon,0.0,,miss
+C00020,LatAm,email,2,forge,0.034,valid,hit
+C01171,LatAm,email,1,beacon,0.0,,miss
+C01171,LatAm,email,2,forge,0.034,valid,hit
+C01171,LatAm,phone,1,savanna_tel,0.0,,miss
+C01171,LatAm,phone,2,orbit_tel,0.26,live,hit
+C00090,LatAm,email,1,beacon,0.0,,miss
+C00090,LatAm,email,2,forge,0.0,,miss
+C00090,LatAm,email,3,ember,0.0,,miss
+C00090,LatAm,email,4,drift,0.008,,miss
+C00090,LatAm,email,5,atlas,0.04,,miss
+C00090,LatAm,email,6,cobalt,0.1,,miss
+C00675,LatAm,email,1,beacon,0.024,invalid,invalid
+C00675,LatAm,email,2,forge,0.0,,miss
+C00675,LatAm,email,3,ember,0.0,,miss
+C00675,LatAm,email,4,drift,0.008,,miss
+C00675,LatAm,email,5,atlas,0.04,,miss
+C00675,LatAm,email,6,cobalt,0.1,,miss
+C00676,LatAm,email,1,beacon,0.0,,miss
+C00676,LatAm,email,2,forge,0.034,valid,hit
+C00469,LatAm,email,1,beacon,0.0,,miss
+C00469,LatAm,email,2,forge,0.0,,miss
+C00469,LatAm,email,3,ember,0.0,,miss
+C00469,LatAm,email,4,drift,0.012,valid,hit
+C00853,LatAm,email,1,beacon,0.0,,miss
+C00853,LatAm,email,2,forge,0.0,,miss
+C00853,LatAm,email,3,ember,0.0,,miss
+C00853,LatAm,email,4,drift,0.008,,miss
+C00853,LatAm,email,5,atlas,0.044,catch_all,catch_all
+C00712,LatAm,email,1,beacon,0.0,,miss
+C00712,LatAm,email,2,forge,0.034,valid,hit
+C00712,LatAm,phone,1,savanna_tel,0.0,,miss
+C00712,LatAm,phone,2,orbit_tel,0.0,,miss
+C00712,LatAm,phone,3,relay_tel,0.12,,miss
+C00919,LatAm,email,1,beacon,0.0,,miss
+C00919,LatAm,email,2,forge,0.034,catch_all,catch_all
+C00872,LatAm,email,1,beacon,0.024,valid,hit
+C00003,LatAm,email,1,beacon,0.0,,miss
+C00003,LatAm,email,2,forge,0.034,valid,hit
+C00770,LatAm,email,1,beacon,0.0,,miss
+C00770,LatAm,email,2,forge,0.0,,miss
+C00770,LatAm,email,3,ember,0.0,,miss
+C00770,LatAm,email,4,drift,0.012,invalid,invalid
+C00770,LatAm,email,5,atlas,0.04,,miss
+C00770,LatAm,email,6,cobalt,0.1,,miss
+C01068,LatAm,email,1,beacon,0.024,valid,hit
+C00474,LatAm,email,1,beacon,0.0,,miss
+C00474,LatAm,email,2,forge,0.0,,miss
+C00474,LatAm,email,3,ember,0.054,valid,hit
+C00152,LatAm,email,1,beacon,0.0,,miss
+C00152,LatAm,email,2,forge,0.034,valid,hit
+C01164,LatAm,email,1,beacon,0.0,,miss
+C01164,LatAm,email,2,forge,0.0,,miss
+C01164,LatAm,email,3,ember,0.0,,miss
+C01164,LatAm,email,4,drift,0.008,,miss
+C01164,LatAm,email,5,atlas,0.04,,miss
+C01164,LatAm,email,6,cobalt,0.104,catch_all,catch_all
+C00943,LatAm,email,1,beacon,0.0,,miss
+C00943,LatAm,email,2,forge,0.034,invalid,invalid
+C00943,LatAm,email,3,ember,0.0,,miss
+C00943,LatAm,email,4,drift,0.008,,miss
+C00943,LatAm,email,5,atlas,0.04,,miss
+C00943,LatAm,email,6,cobalt,0.1,,miss
+C00883,LatAm,email,1,beacon,0.0,,miss
+C00883,LatAm,email,2,forge,0.034,valid,hit
+C00913,LatAm,email,1,beacon,0.024,valid,hit
+C00920,LatAm,email,1,beacon,0.024,catch_all,catch_all
+C00744,LatAm,email,1,beacon,0.024,valid,hit
+C00703,LatAm,email,1,beacon,0.0,,miss
+C00703,LatAm,email,2,forge,0.0,,miss
+C00703,LatAm,email,3,ember,0.054,valid,hit
+C00638,Nigeria,email,1,beacon,0.024,valid,hit
+C00595,Kenya,email,1,beacon,0.0,,miss
+C00595,Kenya,email,2,forge,0.0,,miss
+C00595,Kenya,email,3,ember,0.054,valid,hit
+C01047,South Africa,email,1,beacon,0.0,,miss
+C01047,South Africa,email,2,forge,0.0,,miss
+C01047,South Africa,email,3,ember,0.0,,miss
+C01047,South Africa,email,4,drift,0.008,,miss
+C01047,South Africa,email,5,cobalt,0.1,,miss
+C01047,South Africa,email,6,atlas,0.044,valid,hit
+C00648,Nigeria,email,1,beacon,0.0,,miss
+C00648,Nigeria,email,2,forge,0.0,,miss
+C00648,Nigeria,email,3,ember,0.0,,miss
+C00648,Nigeria,email,4,drift,0.008,,miss
+C00648,Nigeria,email,5,cobalt,0.104,invalid,invalid
+C00648,Nigeria,email,6,atlas,0.04,,miss
+C00836,Nigeria,email,1,beacon,0.0,,miss
+C00836,Nigeria,email,2,forge,0.0,,miss
+C00836,Nigeria,email,3,ember,0.0,,miss
+C00836,Nigeria,email,4,drift,0.008,,miss
+C00836,Nigeria,email,5,cobalt,0.1,,miss
+C00836,Nigeria,email,6,atlas,0.04,,miss
+C00213,South Africa,email,1,beacon,0.0,,miss
+C00213,South Africa,email,2,forge,0.0,,miss
+C00213,South Africa,email,3,ember,0.0,,miss
+C00213,South Africa,email,4,drift,0.012,valid,hit
+C00433,Nigeria,email,1,beacon,0.0,,miss
+C00433,Nigeria,email,2,forge,0.034,valid,hit
+C00633,South Africa,email,1,beacon,0.0,,miss
+C00633,South Africa,email,2,forge,0.0,,miss
+C00633,South Africa,email,3,ember,0.0,,miss
+C00633,South Africa,email,4,drift,0.008,,miss
+C00633,South Africa,email,5,cobalt,0.1,,miss
+C00633,South Africa,email,6,atlas,0.04,,miss
+C00612,South Africa,email,1,beacon,0.024,valid,hit
+C00379,Kenya,email,1,beacon,0.0,,miss
+C00379,Kenya,email,2,forge,0.0,,miss
+C00379,Kenya,email,3,ember,0.054,valid,hit
+C00840,Ghana,email,1,beacon,0.024,catch_all,catch_all
+C00949,Kenya,email,1,beacon,0.0,,miss
+C00949,Kenya,email,2,forge,0.0,,miss
+C00949,Kenya,email,3,ember,0.054,valid,hit
+C00592,Nigeria,email,1,beacon,0.0,,miss
+C00592,Nigeria,email,2,forge,0.0,,miss
+C00592,Nigeria,email,3,ember,0.054,valid,hit
+C01087,Nigeria,email,1,beacon,0.0,,miss
+C01087,Nigeria,email,2,forge,0.0,,miss
+C01087,Nigeria,email,3,ember,0.054,valid,hit
+C00749,Ghana,email,1,beacon,0.0,,miss
+C00749,Ghana,email,2,forge,0.0,,miss
+C00749,Ghana,email,3,ember,0.0,,miss
+C00749,Ghana,email,4,drift,0.008,,miss
+C00749,Ghana,email,5,cobalt,0.104,valid,hit
+C00686,South Africa,email,1,beacon,0.0,,miss
+C00686,South Africa,email,2,forge,0.034,valid,hit
+C01192,South Africa,email,1,beacon,0.0,,miss
+C01192,South Africa,email,2,forge,0.0,,miss
+C01192,South Africa,email,3,ember,0.0,,miss
+C01192,South Africa,email,4,drift,0.008,,miss
+C01192,South Africa,email,5,cobalt,0.1,,miss
+C01192,South Africa,email,6,atlas,0.04,,miss
+C00942,Kenya,email,1,beacon,0.0,,miss
+C00942,Kenya,email,2,forge,0.0,,miss
+C00942,Kenya,email,3,ember,0.0,,miss
+C00942,Kenya,email,4,drift,0.008,,miss
+C00942,Kenya,email,5,cobalt,0.104,valid,hit
+C00942,Kenya,phone,1,savanna_tel,0.0,,miss
+C00942,Kenya,phone,2,orbit_tel,0.0,,miss
+C00942,Kenya,phone,3,relay_tel,0.12,,miss
+C01216,Ghana,email,1,beacon,0.0,,miss
+C01216,Ghana,email,2,forge,0.0,,miss
+C01216,Ghana,email,3,ember,0.0,,miss
+C01216,Ghana,email,4,drift,0.008,,miss
+C01216,Ghana,email,5,cobalt,0.1,,miss
+C01216,Ghana,email,6,atlas,0.04,,miss
+C01057,South Africa,email,1,beacon,0.0,,miss
+C01057,South Africa,email,2,forge,0.0,,miss
+C01057,South Africa,email,3,ember,0.054,valid,hit
+C01207,Kenya,email,1,beacon,0.024,invalid,invalid
+C01207,Kenya,email,2,forge,0.0,,miss
+C01207,Kenya,email,3,ember,0.054,invalid,invalid
+C01207,Kenya,email,4,drift,0.008,,miss
+C01207,Kenya,email,5,cobalt,0.104,valid,hit
+C00511,Ghana,email,1,beacon,0.0,,miss
+C00511,Ghana,email,2,forge,0.0,,miss
+C00511,Ghana,email,3,ember,0.054,valid,hit
+C00719,Ghana,email,1,beacon,0.0,,miss
+C00719,Ghana,email,2,forge,0.034,valid,hit
+C00225,Nigeria,email,1,beacon,0.0,,miss
+C00225,Nigeria,email,2,forge,0.0,,miss
+C00225,Nigeria,email,3,ember,0.054,valid,hit
+C00416,Kenya,email,1,beacon,0.0,,miss
+C00416,Kenya,email,2,forge,0.0,,miss
+C00416,Kenya,email,3,ember,0.0,,miss
+C00416,Kenya,email,4,drift,0.008,,miss
+C00416,Kenya,email,5,cobalt,0.1,,miss
+C00416,Kenya,email,6,atlas,0.04,,miss
+C00416,Kenya,phone,1,savanna_tel,0.16,live,hit
+C00211,Kenya,email,1,beacon,0.0,,miss
+C00211,Kenya,email,2,forge,0.034,invalid,invalid
+C00211,Kenya,email,3,ember,0.0,,miss
+C00211,Kenya,email,4,drift,0.008,,miss
+C00211,Kenya,email,5,cobalt,0.104,valid,hit
+C00098,Nigeria,email,1,beacon,0.0,,miss
+C00098,Nigeria,email,2,forge,0.0,,miss
+C00098,Nigeria,email,3,ember,0.054,valid,hit
+C00869,Nigeria,email,1,beacon,0.0,,miss
+C00869,Nigeria,email,2,forge,0.0,,miss
+C00869,Nigeria,email,3,ember,0.054,valid,hit
+C00720,Ghana,email,1,beacon,0.0,,miss
+C00720,Ghana,email,2,forge,0.0,,miss
+C00720,Ghana,email,3,ember,0.0,,miss
+C00720,Ghana,email,4,drift,0.008,,miss
+C00720,Ghana,email,5,cobalt,0.1,,miss
+C00720,Ghana,email,6,atlas,0.04,,miss
+C01244,Kenya,email,1,beacon,0.024,valid,hit
+C00645,Ghana,email,1,beacon,0.0,,miss
+C00645,Ghana,email,2,forge,0.0,,miss
+C00645,Ghana,email,3,ember,0.054,valid,hit
+C00971,Ghana,email,1,beacon,0.0,,miss
+C00971,Ghana,email,2,forge,0.034,valid,hit
+C00533,South Africa,email,1,beacon,0.0,,miss
+C00533,South Africa,email,2,forge,0.034,valid,hit
+C00706,South Africa,email,1,beacon,0.024,invalid,invalid
+C00706,South Africa,email,2,forge,0.034,valid,hit
+C00923,Nigeria,email,1,beacon,0.0,,miss
+C00923,Nigeria,email,2,forge,0.0,,miss
+C00923,Nigeria,email,3,ember,0.054,valid,hit
+C00732,Kenya,email,1,beacon,0.0,,miss
+C00732,Kenya,email,2,forge,0.0,,miss
+C00732,Kenya,email,3,ember,0.054,valid,hit
+C00088,Nigeria,email,1,beacon,0.0,,miss
+C00088,Nigeria,email,2,forge,0.0,,miss
+C00088,Nigeria,email,3,ember,0.0,,miss
+C00088,Nigeria,email,4,drift,0.008,,miss
+C00088,Nigeria,email,5,cobalt,0.104,catch_all,catch_all
+C01201,Kenya,email,1,beacon,0.0,,miss
+C01201,Kenya,email,2,forge,0.0,,miss
+C01201,Kenya,email,3,ember,0.054,valid,hit
+C01006,Ghana,email,1,beacon,0.0,,miss
+C01006,Ghana,email,2,forge,0.0,,miss
+C01006,Ghana,email,3,ember,0.054,valid,hit
+C00640,Nigeria,email,1,beacon,0.0,,miss
+C00640,Nigeria,email,2,forge,0.0,,miss
+C00640,Nigeria,email,3,ember,0.0,,miss
+C00640,Nigeria,email,4,drift,0.008,,miss
+C00640,Nigeria,email,5,cobalt,0.1,,miss
+C00640,Nigeria,email,6,atlas,0.04,,miss
+C01105,South Africa,email,1,beacon,0.0,,miss
+C01105,South Africa,email,2,forge,0.0,,miss
+C01105,South Africa,email,3,ember,0.0,,miss
+C01105,South Africa,email,4,drift,0.008,,miss
+C01105,South Africa,email,5,cobalt,0.1,,miss
+C01105,South Africa,email,6,atlas,0.04,,miss
+C00444,Ghana,email,1,beacon,0.024,valid,hit
+C00444,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00656,Nigeria,email,1,beacon,0.0,,miss
+C00656,Nigeria,email,2,forge,0.0,,miss
+C00656,Nigeria,email,3,ember,0.0,,miss
+C00656,Nigeria,email,4,drift,0.008,,miss
+C00656,Nigeria,email,5,cobalt,0.104,valid,hit
+C00518,Ghana,email,1,beacon,0.024,invalid,invalid
+C00518,Ghana,email,2,forge,0.0,,miss
+C00518,Ghana,email,3,ember,0.054,valid,hit
+C00684,Kenya,email,1,beacon,0.0,,miss
+C00684,Kenya,email,2,forge,0.0,,miss
+C00684,Kenya,email,3,ember,0.0,,miss
+C00684,Kenya,email,4,drift,0.008,,miss
+C00684,Kenya,email,5,cobalt,0.1,,miss
+C00684,Kenya,email,6,atlas,0.04,,miss
+C00528,South Africa,email,1,beacon,0.0,,miss
+C00528,South Africa,email,2,forge,0.0,,miss
+C00528,South Africa,email,3,ember,0.054,valid,hit
+C00552,Kenya,email,1,beacon,0.0,,miss
+C00552,Kenya,email,2,forge,0.0,,miss
+C00552,Kenya,email,3,ember,0.0,,miss
+C00552,Kenya,email,4,drift,0.008,,miss
+C00552,Kenya,email,5,cobalt,0.1,,miss
+C00552,Kenya,email,6,atlas,0.04,,miss
+C01048,South Africa,email,1,beacon,0.0,,miss
+C01048,South Africa,email,2,forge,0.0,,miss
+C01048,South Africa,email,3,ember,0.054,valid,hit
+C00367,Nigeria,email,1,beacon,0.024,valid,hit
+C00822,Nigeria,email,1,beacon,0.0,,miss
+C00822,Nigeria,email,2,forge,0.0,,miss
+C00822,Nigeria,email,3,ember,0.0,,miss
+C00822,Nigeria,email,4,drift,0.008,,miss
+C00822,Nigeria,email,5,cobalt,0.1,,miss
+C00822,Nigeria,email,6,atlas,0.04,,miss
+C00806,South Africa,email,1,beacon,0.024,valid,hit
+C00440,Kenya,email,1,beacon,0.024,valid,hit
+C00304,Nigeria,email,1,beacon,0.0,,miss
+C00304,Nigeria,email,2,forge,0.034,valid,hit
+C00284,Nigeria,email,1,beacon,0.0,,miss
+C00284,Nigeria,email,2,forge,0.0,,miss
+C00284,Nigeria,email,3,ember,0.0,,miss
+C00284,Nigeria,email,4,drift,0.008,,miss
+C00284,Nigeria,email,5,cobalt,0.1,,miss
+C00284,Nigeria,email,6,atlas,0.04,,miss
+C00986,Nigeria,email,1,beacon,0.024,invalid,invalid
+C00986,Nigeria,email,2,forge,0.0,,miss
+C00986,Nigeria,email,3,ember,0.054,invalid,invalid
+C00986,Nigeria,email,4,drift,0.008,,miss
+C00986,Nigeria,email,5,cobalt,0.1,,miss
+C00986,Nigeria,email,6,atlas,0.04,,miss
+C01112,Nigeria,email,1,beacon,0.0,,miss
+C01112,Nigeria,email,2,forge,0.0,,miss
+C01112,Nigeria,email,3,ember,0.0,,miss
+C01112,Nigeria,email,4,drift,0.008,,miss
+C01112,Nigeria,email,5,cobalt,0.1,,miss
+C01112,Nigeria,email,6,atlas,0.04,,miss
+C00574,Kenya,email,1,beacon,0.0,,miss
+C00574,Kenya,email,2,forge,0.0,,miss
+C00574,Kenya,email,3,ember,0.0,,miss
+C00574,Kenya,email,4,drift,0.008,,miss
+C00574,Kenya,email,5,cobalt,0.1,,miss
+C00574,Kenya,email,6,atlas,0.04,,miss
+C00311,Kenya,email,1,beacon,0.0,,miss
+C00311,Kenya,email,2,forge,0.0,,miss
+C00311,Kenya,email,3,ember,0.054,valid,hit
+C00001,Nigeria,email,1,beacon,0.0,,miss
+C00001,Nigeria,email,2,forge,0.0,,miss
+C00001,Nigeria,email,3,ember,0.0,,miss
+C00001,Nigeria,email,4,drift,0.008,,miss
+C00001,Nigeria,email,5,cobalt,0.104,valid,hit
+C01139,Ghana,email,1,beacon,0.024,valid,hit
+C01071,Nigeria,email,1,beacon,0.024,invalid,invalid
+C01071,Nigeria,email,2,forge,0.0,,miss
+C01071,Nigeria,email,3,ember,0.0,,miss
+C01071,Nigeria,email,4,drift,0.008,,miss
+C01071,Nigeria,email,5,cobalt,0.104,valid,hit
+C01175,Ghana,email,1,beacon,0.0,,miss
+C01175,Ghana,email,2,forge,0.0,,miss
+C01175,Ghana,email,3,ember,0.054,valid,hit
+C01084,South Africa,email,1,beacon,0.024,catch_all,catch_all
+C00050,Ghana,email,1,beacon,0.02,,suppressed
+C00293,Ghana,email,1,beacon,0.0,,miss
+C00293,Ghana,email,2,forge,0.0,,miss
+C00293,Ghana,email,3,ember,0.0,,miss
+C00293,Ghana,email,4,drift,0.008,,miss
+C00293,Ghana,email,5,cobalt,0.1,,miss
+C00293,Ghana,email,6,atlas,0.04,,miss
+C01170,Ghana,email,1,beacon,0.024,valid,hit
+C01170,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00549,Ghana,email,1,beacon,0.0,,miss
+C00549,Ghana,email,2,forge,0.0,,miss
+C00549,Ghana,email,3,ember,0.0,,miss
+C00549,Ghana,email,4,drift,0.008,,miss
+C00549,Ghana,email,5,cobalt,0.104,valid,hit
+C00549,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00814,Kenya,email,1,beacon,0.0,,miss
+C00814,Kenya,email,2,forge,0.0,,miss
+C00814,Kenya,email,3,ember,0.054,valid,hit
+C00384,Kenya,email,1,beacon,0.0,,miss
+C00384,Kenya,email,2,forge,0.0,,miss
+C00384,Kenya,email,3,ember,0.054,valid,hit
+C00318,Nigeria,email,1,beacon,0.0,,miss
+C00318,Nigeria,email,2,forge,0.0,,miss
+C00318,Nigeria,email,3,ember,0.054,catch_all,catch_all
+C00707,Nigeria,email,1,beacon,0.0,,miss
+C00707,Nigeria,email,2,forge,0.0,,miss
+C00707,Nigeria,email,3,ember,0.0,,miss
+C00707,Nigeria,email,4,drift,0.008,,miss
+C00707,Nigeria,email,5,cobalt,0.1,,miss
+C00707,Nigeria,email,6,atlas,0.044,catch_all,catch_all
+C01036,Ghana,email,1,beacon,0.0,,miss
+C01036,Ghana,email,2,forge,0.034,valid,hit
+C00935,Kenya,email,1,beacon,0.0,,miss
+C00935,Kenya,email,2,forge,0.0,,miss
+C00935,Kenya,email,3,ember,0.0,,miss
+C00935,Kenya,email,4,drift,0.008,,miss
+C00935,Kenya,email,5,cobalt,0.104,valid,hit
+C01127,Nigeria,email,1,beacon,0.024,valid,hit
+C00302,Ghana,email,1,beacon,0.0,,miss
+C00302,Ghana,email,2,forge,0.0,,miss
+C00302,Ghana,email,3,ember,0.0,,miss
+C00302,Ghana,email,4,drift,0.008,,miss
+C00302,Ghana,email,5,cobalt,0.1,,miss
+C00302,Ghana,email,6,atlas,0.04,,miss
+C00708,Nigeria,email,1,beacon,0.0,,miss
+C00708,Nigeria,email,2,forge,0.0,,miss
+C00708,Nigeria,email,3,ember,0.0,,miss
+C00708,Nigeria,email,4,drift,0.008,,miss
+C00708,Nigeria,email,5,cobalt,0.1,,miss
+C00708,Nigeria,email,6,atlas,0.04,,miss
+C00497,Ghana,email,1,beacon,0.0,,miss
+C00497,Ghana,email,2,forge,0.034,valid,hit
+C00459,South Africa,email,1,beacon,0.0,,miss
+C00459,South Africa,email,2,forge,0.0,,miss
+C00459,South Africa,email,3,ember,0.054,valid,hit
+C00097,Nigeria,email,1,beacon,0.024,valid,hit
+C00717,South Africa,email,1,beacon,0.024,valid,hit
+C00717,South Africa,phone,1,savanna_tel,0.0,,miss
+C00717,South Africa,phone,2,orbit_tel,0.0,,miss
+C00717,South Africa,phone,3,relay_tel,0.12,,miss
+C00819,Kenya,email,1,beacon,0.0,,miss
+C00819,Kenya,email,2,forge,0.0,,miss
+C00819,Kenya,email,3,ember,0.0,,miss
+C00819,Kenya,email,4,drift,0.012,invalid,invalid
+C00819,Kenya,email,5,cobalt,0.1,,miss
+C00819,Kenya,email,6,atlas,0.04,,miss
+C01140,Ghana,email,1,beacon,0.0,,miss
+C01140,Ghana,email,2,forge,0.0,,miss
+C01140,Ghana,email,3,ember,0.054,valid,hit
+C00997,Ghana,email,1,beacon,0.0,,miss
+C00997,Ghana,email,2,forge,0.0,,miss
+C00997,Ghana,email,3,ember,0.054,valid,hit
+C00997,Ghana,phone,1,savanna_tel,0.0,,miss
+C00997,Ghana,phone,2,orbit_tel,0.26,live,hit
+C00938,Nigeria,email,1,beacon,0.0,,miss
+C00938,Nigeria,email,2,forge,0.034,valid,hit
+C00591,Nigeria,email,1,beacon,0.0,,miss
+C00591,Nigeria,email,2,forge,0.0,,miss
+C00591,Nigeria,email,3,ember,0.054,invalid,invalid
+C00591,Nigeria,email,4,drift,0.008,,miss
+C00591,Nigeria,email,5,cobalt,0.1,,miss
+C00591,Nigeria,email,6,atlas,0.04,,miss
+C00661,Ghana,email,1,beacon,0.0,,miss
+C00661,Ghana,email,2,forge,0.0,,miss
+C00661,Ghana,email,3,ember,0.054,valid,hit
+C00108,Ghana,email,1,beacon,0.0,,miss
+C00108,Ghana,email,2,forge,0.034,valid,hit
+C00536,Kenya,email,1,beacon,0.0,,miss
+C00536,Kenya,email,2,forge,0.034,valid,hit
+C00407,Ghana,email,1,beacon,0.0,,miss
+C00407,Ghana,email,2,forge,0.034,valid,hit
+C00407,Ghana,phone,1,savanna_tel,0.0,,miss
+C00407,Ghana,phone,2,orbit_tel,0.0,,miss
+C00407,Ghana,phone,3,relay_tel,0.12,,miss
+C00957,South Africa,email,1,beacon,0.0,,miss
+C00957,South Africa,email,2,forge,0.0,,miss
+C00957,South Africa,email,3,ember,0.054,valid,hit
+C01145,Ghana,email,1,beacon,0.024,valid,hit
+C00451,Ghana,email,1,beacon,0.0,,miss
+C00451,Ghana,email,2,forge,0.0,,miss
+C00451,Ghana,email,3,ember,0.0,,miss
+C00451,Ghana,email,4,drift,0.008,,miss
+C00451,Ghana,email,5,cobalt,0.1,,miss
+C00451,Ghana,email,6,atlas,0.04,,miss
+C01142,South Africa,email,1,beacon,0.0,,miss
+C01142,South Africa,email,2,forge,0.034,valid,hit
+C00722,Kenya,email,1,beacon,0.024,valid,hit
+C00828,South Africa,email,1,beacon,0.0,,miss
+C00828,South Africa,email,2,forge,0.0,,miss
+C00828,South Africa,email,3,ember,0.0,,miss
+C00828,South Africa,email,4,drift,0.008,,miss
+C00828,South Africa,email,5,cobalt,0.1,,miss
+C00828,South Africa,email,6,atlas,0.04,,miss
+C00698,South Africa,email,1,beacon,0.0,,miss
+C00698,South Africa,email,2,forge,0.034,valid,hit
+C01185,Nigeria,email,1,beacon,0.0,,miss
+C01185,Nigeria,email,2,forge,0.034,valid,hit
+C01166,Nigeria,email,1,beacon,0.024,valid,hit
+C01166,Nigeria,phone,1,savanna_tel,0.0,,miss
+C01166,Nigeria,phone,2,orbit_tel,0.26,live,hit
+C00322,Kenya,email,1,beacon,0.024,valid,hit
+C00674,Nigeria,email,1,beacon,0.0,,miss
+C00674,Nigeria,email,2,forge,0.0,,miss
+C00674,Nigeria,email,3,ember,0.054,valid,hit
+C01014,Ghana,email,1,beacon,0.0,,miss
+C01014,Ghana,email,2,forge,0.0,,miss
+C01014,Ghana,email,3,ember,0.054,valid,hit
+C01179,Kenya,email,1,beacon,0.0,,miss
+C01179,Kenya,email,2,forge,0.0,,miss
+C01179,Kenya,email,3,ember,0.0,,miss
+C01179,Kenya,email,4,drift,0.008,,miss
+C01179,Kenya,email,5,cobalt,0.1,,miss
+C01179,Kenya,email,6,atlas,0.04,,miss
+C00160,Kenya,email,1,beacon,0.024,valid,hit
+C00551,Kenya,email,1,beacon,0.0,,miss
+C00551,Kenya,email,2,forge,0.0,,miss
+C00551,Kenya,email,3,ember,0.0,,miss
+C00551,Kenya,email,4,drift,0.008,,miss
+C00551,Kenya,email,5,cobalt,0.1,,miss
+C00551,Kenya,email,6,atlas,0.04,,miss
+C00455,Kenya,email,1,beacon,0.0,,miss
+C00455,Kenya,email,2,forge,0.0,,miss
+C00455,Kenya,email,3,ember,0.054,valid,hit
+C00455,Kenya,phone,1,savanna_tel,0.16,dead,dead
+C00455,Kenya,phone,2,orbit_tel,0.0,,miss
+C00455,Kenya,phone,3,relay_tel,0.12,,miss
+C00420,Nigeria,email,1,beacon,0.0,,miss
+C00420,Nigeria,email,2,forge,0.0,,miss
+C00420,Nigeria,email,3,ember,0.054,valid,hit
+C00778,Nigeria,email,1,beacon,0.024,invalid,invalid
+C00778,Nigeria,email,2,forge,0.0,,miss
+C00778,Nigeria,email,3,ember,0.054,valid,hit
+C01152,Ghana,email,1,beacon,0.0,,miss
+C01152,Ghana,email,2,forge,0.0,,miss
+C01152,Ghana,email,3,ember,0.054,valid,hit
+C00692,Ghana,email,1,beacon,0.0,,miss
+C00692,Ghana,email,2,forge,0.0,,miss
+C00692,Ghana,email,3,ember,0.0,,miss
+C00692,Ghana,email,4,drift,0.008,,miss
+C00692,Ghana,email,5,cobalt,0.1,,miss
+C00692,Ghana,email,6,atlas,0.04,,miss
+C00692,Ghana,phone,1,savanna_tel,0.0,,miss
+C00692,Ghana,phone,2,orbit_tel,0.0,,miss
+C00692,Ghana,phone,3,relay_tel,0.12,,miss
+C00761,Kenya,email,1,beacon,0.0,,miss
+C00761,Kenya,email,2,forge,0.0,,miss
+C00761,Kenya,email,3,ember,0.054,valid,hit
+C00734,South Africa,email,1,beacon,0.0,,miss
+C00734,South Africa,email,2,forge,0.034,invalid,invalid
+C00734,South Africa,email,3,ember,0.0,,miss
+C00734,South Africa,email,4,drift,0.008,,miss
+C00734,South Africa,email,5,cobalt,0.1,,miss
+C00734,South Africa,email,6,atlas,0.044,valid,hit
+C00734,South Africa,phone,1,savanna_tel,0.0,,miss
+C00734,South Africa,phone,2,orbit_tel,0.0,,miss
+C00734,South Africa,phone,3,relay_tel,0.12,,miss
+C00157,Nigeria,email,1,beacon,0.024,valid,hit
+C00756,South Africa,email,1,beacon,0.024,valid,hit
+C00222,Ghana,email,1,beacon,0.0,,miss
+C00222,Ghana,email,2,forge,0.0,,miss
+C00222,Ghana,email,3,ember,0.054,invalid,invalid
+C00222,Ghana,email,4,drift,0.008,,miss
+C00222,Ghana,email,5,cobalt,0.1,,miss
+C00222,Ghana,email,6,atlas,0.04,,miss
+C00910,Nigeria,email,1,beacon,0.0,,miss
+C00910,Nigeria,email,2,forge,0.0,,miss
+C00910,Nigeria,email,3,ember,0.0,,miss
+C00910,Nigeria,email,4,drift,0.008,,miss
+C00910,Nigeria,email,5,cobalt,0.104,invalid,invalid
+C00910,Nigeria,email,6,atlas,0.04,,miss
+C00037,Kenya,email,1,beacon,0.0,,miss
+C00037,Kenya,email,2,forge,0.0,,miss
+C00037,Kenya,email,3,ember,0.054,valid,hit
+C00763,Kenya,email,1,beacon,0.0,,miss
+C00763,Kenya,email,2,forge,0.0,,miss
+C00763,Kenya,email,3,ember,0.0,,miss
+C00763,Kenya,email,4,drift,0.008,,miss
+C00763,Kenya,email,5,cobalt,0.1,,miss
+C00763,Kenya,email,6,atlas,0.04,,miss
+C01188,South Africa,email,1,beacon,0.0,,miss
+C01188,South Africa,email,2,forge,0.0,,miss
+C01188,South Africa,email,3,ember,0.054,valid,hit
+C00534,South Africa,email,1,beacon,0.0,,miss
+C00534,South Africa,email,2,forge,0.0,,miss
+C00534,South Africa,email,3,ember,0.0,,miss
+C00534,South Africa,email,4,drift,0.008,,miss
+C00534,South Africa,email,5,cobalt,0.1,,miss
+C00534,South Africa,email,6,atlas,0.04,,miss
+C00584,South Africa,email,1,beacon,0.0,,miss
+C00584,South Africa,email,2,forge,0.0,,miss
+C00584,South Africa,email,3,ember,0.0,,miss
+C00584,South Africa,email,4,drift,0.008,,miss
+C00584,South Africa,email,5,cobalt,0.1,,miss
+C00584,South Africa,email,6,atlas,0.04,,miss
+C01243,South Africa,email,1,beacon,0.0,,miss
+C01243,South Africa,email,2,forge,0.0,,miss
+C01243,South Africa,email,3,ember,0.054,valid,hit
+C01243,South Africa,phone,1,savanna_tel,0.0,,miss
+C01243,South Africa,phone,2,orbit_tel,0.0,,miss
+C01243,South Africa,phone,3,relay_tel,0.12,,miss
+C01187,South Africa,email,1,beacon,0.0,,miss
+C01187,South Africa,email,2,forge,0.0,,miss
+C01187,South Africa,email,3,ember,0.0,,miss
+C01187,South Africa,email,4,drift,0.008,,miss
+C01187,South Africa,email,5,cobalt,0.104,valid,hit
+C00865,Ghana,email,1,beacon,0.0,,miss
+C00865,Ghana,email,2,forge,0.0,,miss
+C00865,Ghana,email,3,ember,0.0,,miss
+C00865,Ghana,email,4,drift,0.008,,miss
+C00865,Ghana,email,5,cobalt,0.104,valid,hit
+C00294,Ghana,email,1,beacon,0.024,valid,hit
+C00866,Ghana,email,1,beacon,0.0,,miss
+C00866,Ghana,email,2,forge,0.034,invalid,invalid
+C00866,Ghana,email,3,ember,0.054,valid,hit
+C01123,Nigeria,email,1,beacon,0.0,,miss
+C01123,Nigeria,email,2,forge,0.034,catch_all,catch_all
+C00408,Ghana,email,1,beacon,0.0,,miss
+C00408,Ghana,email,2,forge,0.0,,miss
+C00408,Ghana,email,3,ember,0.0,,miss
+C00408,Ghana,email,4,drift,0.008,,miss
+C00408,Ghana,email,5,cobalt,0.104,valid,hit
+C00408,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00255,South Africa,email,1,beacon,0.024,valid,hit
+C00604,Ghana,email,1,beacon,0.0,,miss
+C00604,Ghana,email,2,forge,0.0,,miss
+C00604,Ghana,email,3,ember,0.0,,miss
+C00604,Ghana,email,4,drift,0.008,,miss
+C00604,Ghana,email,5,cobalt,0.1,,miss
+C00604,Ghana,email,6,atlas,0.04,,miss
+C00663,South Africa,email,1,beacon,0.0,,miss
+C00663,South Africa,email,2,forge,0.0,,miss
+C00663,South Africa,email,3,ember,0.0,,miss
+C00663,South Africa,email,4,drift,0.008,,miss
+C00663,South Africa,email,5,cobalt,0.104,catch_all,catch_all
+C00363,Nigeria,email,1,beacon,0.0,,miss
+C00363,Nigeria,email,2,forge,0.034,valid,hit
+C00974,South Africa,email,1,beacon,0.0,,miss
+C00974,South Africa,email,2,forge,0.0,,miss
+C00974,South Africa,email,3,ember,0.054,valid,hit
+C00671,South Africa,email,1,beacon,0.024,valid,hit
+C00693,Ghana,email,1,beacon,0.0,,miss
+C00693,Ghana,email,2,forge,0.034,valid,hit
+C00240,Nigeria,email,1,beacon,0.0,,miss
+C00240,Nigeria,email,2,forge,0.034,catch_all,catch_all
+C01151,Ghana,email,1,beacon,0.024,valid,hit
+C00936,Kenya,email,1,beacon,0.0,,miss
+C00936,Kenya,email,2,forge,0.0,,miss
+C00936,Kenya,email,3,ember,0.0,,miss
+C00936,Kenya,email,4,drift,0.008,,miss
+C00936,Kenya,email,5,cobalt,0.104,valid,hit
+C01238,Nigeria,email,1,beacon,0.0,,miss
+C01238,Nigeria,email,2,forge,0.034,invalid,invalid
+C01238,Nigeria,email,3,ember,0.0,,miss
+C01238,Nigeria,email,4,drift,0.008,,miss
+C01238,Nigeria,email,5,cobalt,0.1,,miss
+C01238,Nigeria,email,6,atlas,0.04,,miss
+C00038,Kenya,email,1,beacon,0.0,,miss
+C00038,Kenya,email,2,forge,0.0,,miss
+C00038,Kenya,email,3,ember,0.0,,miss
+C00038,Kenya,email,4,drift,0.008,,miss
+C00038,Kenya,email,5,cobalt,0.1,,miss
+C00038,Kenya,email,6,atlas,0.04,,miss
+C00655,Nigeria,email,1,beacon,0.0,,miss
+C00655,Nigeria,email,2,forge,0.0,,miss
+C00655,Nigeria,email,3,ember,0.0,,miss
+C00655,Nigeria,email,4,drift,0.008,,miss
+C00655,Nigeria,email,5,cobalt,0.1,,miss
+C00655,Nigeria,email,6,atlas,0.044,valid,hit
+C00747,South Africa,email,1,beacon,0.0,,miss
+C00747,South Africa,email,2,forge,0.0,,miss
+C00747,South Africa,email,3,ember,0.0,,miss
+C00747,South Africa,email,4,drift,0.008,,miss
+C00747,South Africa,email,5,cobalt,0.104,valid,hit
+C00747,South Africa,phone,1,savanna_tel,0.0,,miss
+C00747,South Africa,phone,2,orbit_tel,0.0,,miss
+C00747,South Africa,phone,3,relay_tel,0.12,,miss
+C00596,Kenya,email,1,beacon,0.0,,miss
+C00596,Kenya,email,2,forge,0.0,,miss
+C00596,Kenya,email,3,ember,0.0,,miss
+C00596,Kenya,email,4,drift,0.008,,miss
+C00596,Kenya,email,5,cobalt,0.1,,miss
+C00596,Kenya,email,6,atlas,0.04,,miss
+C01008,South Africa,email,1,beacon,0.0,,miss
+C01008,South Africa,email,2,forge,0.0,,miss
+C01008,South Africa,email,3,ember,0.0,,miss
+C01008,South Africa,email,4,drift,0.008,,miss
+C01008,South Africa,email,5,cobalt,0.1,,miss
+C01008,South Africa,email,6,atlas,0.044,valid,hit
+C00607,Ghana,email,1,beacon,0.0,,miss
+C00607,Ghana,email,2,forge,0.0,,miss
+C00607,Ghana,email,3,ember,0.0,,miss
+C00607,Ghana,email,4,drift,0.008,,miss
+C00607,Ghana,email,5,cobalt,0.1,,miss
+C00607,Ghana,email,6,atlas,0.04,,miss
+C00498,Ghana,email,1,beacon,0.0,,miss
+C00498,Ghana,email,2,forge,0.0,,miss
+C00498,Ghana,email,3,ember,0.054,valid,hit
+C00114,South Africa,email,1,beacon,0.0,,miss
+C00114,South Africa,email,2,forge,0.0,,miss
+C00114,South Africa,email,3,ember,0.0,,miss
+C00114,South Africa,email,4,drift,0.008,,miss
+C00114,South Africa,email,5,cobalt,0.1,,miss
+C00114,South Africa,email,6,atlas,0.04,,miss
+C00460,South Africa,email,1,beacon,0.024,valid,hit
+C00392,South Africa,email,1,beacon,0.0,,miss
+C00392,South Africa,email,2,forge,0.0,,miss
+C00392,South Africa,email,3,ember,0.0,,miss
+C00392,South Africa,email,4,drift,0.008,,miss
+C00392,South Africa,email,5,cobalt,0.1,,miss
+C00392,South Africa,email,6,atlas,0.04,,miss
+C00856,Kenya,email,1,beacon,0.0,,miss
+C00856,Kenya,email,2,forge,0.0,,miss
+C00856,Kenya,email,3,ember,0.0,,miss
+C00856,Kenya,email,4,drift,0.008,,miss
+C00856,Kenya,email,5,cobalt,0.1,,miss
+C00856,Kenya,email,6,atlas,0.04,,miss
+C00233,Kenya,email,1,beacon,0.0,,miss
+C00233,Kenya,email,2,forge,0.0,,miss
+C00233,Kenya,email,3,ember,0.054,valid,hit
+C00233,Kenya,phone,1,savanna_tel,0.16,live,hit
+C01168,Nigeria,email,1,beacon,0.0,,miss
+C01168,Nigeria,email,2,forge,0.0,,miss
+C01168,Nigeria,email,3,ember,0.0,,miss
+C01168,Nigeria,email,4,drift,0.008,,miss
+C01168,Nigeria,email,5,cobalt,0.104,valid,hit
+C01168,Nigeria,phone,1,savanna_tel,0.0,,miss
+C01168,Nigeria,phone,2,orbit_tel,0.0,,miss
+C01168,Nigeria,phone,3,relay_tel,0.13,dead,dead
+C00664,South Africa,email,1,beacon,0.024,catch_all,catch_all
+C00647,Nigeria,email,1,beacon,0.0,,miss
+C00647,Nigeria,email,2,forge,0.034,valid,hit
+C01108,Ghana,email,1,beacon,0.024,catch_all,catch_all
+C00182,Kenya,email,1,beacon,0.0,,miss
+C00182,Kenya,email,2,forge,0.0,,miss
+C00182,Kenya,email,3,ember,0.054,valid,hit
+C00683,Kenya,email,1,beacon,0.0,,miss
+C00683,Kenya,email,2,forge,0.0,,miss
+C00683,Kenya,email,3,ember,0.0,,miss
+C00683,Kenya,email,4,drift,0.008,,miss
+C00683,Kenya,email,5,cobalt,0.104,valid,hit
+C01098,Nigeria,email,1,beacon,0.024,invalid,invalid
+C01098,Nigeria,email,2,forge,0.0,,miss
+C01098,Nigeria,email,3,ember,0.054,valid,hit
+C00107,Ghana,email,1,beacon,0.0,,miss
+C00107,Ghana,email,2,forge,0.0,,miss
+C00107,Ghana,email,3,ember,0.0,,miss
+C00107,Ghana,email,4,drift,0.008,,miss
+C00107,Ghana,email,5,cobalt,0.1,,miss
+C00107,Ghana,email,6,atlas,0.04,,miss
+C00207,Ghana,email,1,beacon,0.024,invalid,invalid
+C00207,Ghana,email,2,forge,0.034,valid,hit
+C00281,South Africa,email,1,beacon,0.0,,miss
+C00281,South Africa,email,2,forge,0.0,,miss
+C00281,South Africa,email,3,ember,0.054,valid,hit
+C00242,Kenya,email,1,beacon,0.0,,miss
+C00242,Kenya,email,2,forge,0.0,,miss
+C00242,Kenya,email,3,ember,0.054,catch_all,catch_all
+C00300,Ghana,email,1,beacon,0.0,,miss
+C00300,Ghana,email,2,forge,0.0,,miss
+C00300,Ghana,email,3,ember,0.054,valid,hit
+C00127,Nigeria,email,1,beacon,0.024,valid,hit
+C00127,Nigeria,phone,1,savanna_tel,0.16,live,hit
+C00079,Nigeria,email,1,beacon,0.0,,miss
+C00079,Nigeria,email,2,forge,0.0,,miss
+C00079,Nigeria,email,3,ember,0.0,,miss
+C00079,Nigeria,email,4,drift,0.008,,miss
+C00079,Nigeria,email,5,cobalt,0.104,valid,hit
+C00079,Nigeria,phone,1,savanna_tel,0.0,,miss
+C00079,Nigeria,phone,2,orbit_tel,0.0,,miss
+C00079,Nigeria,phone,3,relay_tel,0.13,live,hit
+C00878,Nigeria,email,1,beacon,0.0,,miss
+C00878,Nigeria,email,2,forge,0.0,,miss
+C00878,Nigeria,email,3,ember,0.0,,miss
+C00878,Nigeria,email,4,drift,0.008,,miss
+C00878,Nigeria,email,5,cobalt,0.104,catch_all,catch_all
+C00862,Ghana,email,1,beacon,0.0,,miss
+C00862,Ghana,email,2,forge,0.0,,miss
+C00862,Ghana,email,3,ember,0.0,,miss
+C00862,Ghana,email,4,drift,0.008,,miss
+C00862,Ghana,email,5,cobalt,0.1,,miss
+C00862,Ghana,email,6,atlas,0.04,,miss
+C00217,Nigeria,email,1,beacon,0.0,,miss
+C00217,Nigeria,email,2,forge,0.0,,miss
+C00217,Nigeria,email,3,ember,0.0,,miss
+C00217,Nigeria,email,4,drift,0.008,,miss
+C00217,Nigeria,email,5,cobalt,0.104,valid,hit
+C00941,Kenya,email,1,beacon,0.024,valid,hit
+C00941,Kenya,phone,1,savanna_tel,0.0,,miss
+C00941,Kenya,phone,2,orbit_tel,0.0,,miss
+C00941,Kenya,phone,3,relay_tel,0.12,,miss
+C00479,Nigeria,email,1,beacon,0.024,valid,hit
+C00246,Ghana,email,1,beacon,0.0,,miss
+C00246,Ghana,email,2,forge,0.0,,miss
+C00246,Ghana,email,3,ember,0.054,invalid,invalid
+C00246,Ghana,email,4,drift,0.008,,miss
+C00246,Ghana,email,5,cobalt,0.1,,miss
+C00246,Ghana,email,6,atlas,0.04,,miss
+C00101,Nigeria,email,1,beacon,0.0,,miss
+C00101,Nigeria,email,2,forge,0.0,,miss
+C00101,Nigeria,email,3,ember,0.054,catch_all,catch_all
+C00439,Kenya,email,1,beacon,0.0,,miss
+C00439,Kenya,email,2,forge,0.0,,miss
+C00439,Kenya,email,3,ember,0.054,valid,hit
+C00495,South Africa,email,1,beacon,0.0,,miss
+C00495,South Africa,email,2,forge,0.0,,miss
+C00495,South Africa,email,3,ember,0.054,valid,hit
+C00203,Nigeria,email,1,beacon,0.0,,miss
+C00203,Nigeria,email,2,forge,0.0,,miss
+C00203,Nigeria,email,3,ember,0.054,invalid,invalid
+C00203,Nigeria,email,4,drift,0.008,,miss
+C00203,Nigeria,email,5,cobalt,0.1,,miss
+C00203,Nigeria,email,6,atlas,0.04,,miss
+C00201,Nigeria,email,1,beacon,0.024,valid,hit
+C00177,Nigeria,email,1,beacon,0.0,,miss
+C00177,Nigeria,email,2,forge,0.0,,miss
+C00177,Nigeria,email,3,ember,0.0,,miss
+C00177,Nigeria,email,4,drift,0.012,catch_all,catch_all
+C01093,Ghana,email,1,beacon,0.024,valid,hit
+C01093,Ghana,phone,1,savanna_tel,0.0,,miss
+C01093,Ghana,phone,2,orbit_tel,0.0,,miss
+C01093,Ghana,phone,3,relay_tel,0.12,,miss
+C00501,Nigeria,email,1,beacon,0.024,catch_all,catch_all
+C01219,Kenya,email,1,beacon,0.0,,miss
+C01219,Kenya,email,2,forge,0.0,,miss
+C01219,Kenya,email,3,ember,0.0,,miss
+C01219,Kenya,email,4,drift,0.008,,miss
+C01219,Kenya,email,5,cobalt,0.1,,miss
+C01219,Kenya,email,6,atlas,0.04,,miss
+C01219,Kenya,phone,1,savanna_tel,0.0,,miss
+C01219,Kenya,phone,2,orbit_tel,0.0,,miss
+C01219,Kenya,phone,3,relay_tel,0.12,,miss
+C00751,Nigeria,email,1,beacon,0.024,valid,hit
+C00672,South Africa,email,1,beacon,0.0,,miss
+C00672,South Africa,email,2,forge,0.0,,miss
+C00672,South Africa,email,3,ember,0.0,,miss
+C00672,South Africa,email,4,drift,0.008,,miss
+C00672,South Africa,email,5,cobalt,0.1,,miss
+C00672,South Africa,email,6,atlas,0.04,,miss
+C00877,Nigeria,email,1,beacon,0.0,,miss
+C00877,Nigeria,email,2,forge,0.0,,miss
+C00877,Nigeria,email,3,ember,0.0,,miss
+C00877,Nigeria,email,4,drift,0.008,,miss
+C00877,Nigeria,email,5,cobalt,0.1,,miss
+C00877,Nigeria,email,6,atlas,0.04,,miss
+C00346,Ghana,email,1,beacon,0.0,,miss
+C00346,Ghana,email,2,forge,0.0,,miss
+C00346,Ghana,email,3,ember,0.054,valid,hit
+C01005,Ghana,email,1,beacon,0.0,,miss
+C01005,Ghana,email,2,forge,0.0,,miss
+C01005,Ghana,email,3,ember,0.0,,miss
+C01005,Ghana,email,4,drift,0.008,,miss
+C01005,Ghana,email,5,cobalt,0.1,,miss
+C01005,Ghana,email,6,atlas,0.044,valid,hit
+C00565,Ghana,email,1,beacon,0.024,valid,hit
+C00915,South Africa,email,1,beacon,0.0,,miss
+C00915,South Africa,email,2,forge,0.0,,miss
+C00915,South Africa,email,3,ember,0.0,,miss
+C00915,South Africa,email,4,drift,0.008,,miss
+C00915,South Africa,email,5,cobalt,0.1,,miss
+C00915,South Africa,email,6,atlas,0.04,,miss
+C00391,South Africa,email,1,beacon,0.0,,miss
+C00391,South Africa,email,2,forge,0.0,,miss
+C00391,South Africa,email,3,ember,0.0,,miss
+C00391,South Africa,email,4,drift,0.008,,miss
+C00391,South Africa,email,5,cobalt,0.1,,miss
+C00391,South Africa,email,6,atlas,0.044,valid,hit
+C00516,South Africa,email,1,beacon,0.0,,miss
+C00516,South Africa,email,2,forge,0.0,,miss
+C00516,South Africa,email,3,ember,0.054,catch_all,catch_all
+C01052,Kenya,email,1,beacon,0.0,,miss
+C01052,Kenya,email,2,forge,0.034,invalid,invalid
+C01052,Kenya,email,3,ember,0.054,valid,hit
+C01203,South Africa,email,1,beacon,0.0,,miss
+C01203,South Africa,email,2,forge,0.0,,miss
+C01203,South Africa,email,3,ember,0.0,,miss
+C01203,South Africa,email,4,drift,0.008,,miss
+C01203,South Africa,email,5,cobalt,0.1,,miss
+C01203,South Africa,email,6,atlas,0.04,,miss
+C00005,Ghana,email,1,beacon,0.024,invalid,invalid
+C00005,Ghana,email,2,forge,0.0,,miss
+C00005,Ghana,email,3,ember,0.0,,miss
+C00005,Ghana,email,4,drift,0.012,valid,hit
+C00312,Kenya,email,1,beacon,0.0,,miss
+C00312,Kenya,email,2,forge,0.0,,miss
+C00312,Kenya,email,3,ember,0.054,invalid,invalid
+C00312,Kenya,email,4,drift,0.008,,miss
+C00312,Kenya,email,5,cobalt,0.104,invalid,invalid
+C00312,Kenya,email,6,atlas,0.04,,miss
+C00845,Nigeria,email,1,beacon,0.0,,miss
+C00845,Nigeria,email,2,forge,0.0,,miss
+C00845,Nigeria,email,3,ember,0.0,,miss
+C00845,Nigeria,email,4,drift,0.008,,miss
+C00845,Nigeria,email,5,cobalt,0.104,valid,hit
+C00805,South Africa,email,1,beacon,0.0,,miss
+C00805,South Africa,email,2,forge,0.0,,miss
+C00805,South Africa,email,3,ember,0.0,,miss
+C00805,South Africa,email,4,drift,0.008,,miss
+C00805,South Africa,email,5,cobalt,0.1,,miss
+C00805,South Africa,email,6,atlas,0.04,,miss
+C00276,South Africa,email,1,beacon,0.0,,miss
+C00276,South Africa,email,2,forge,0.0,,miss
+C00276,South Africa,email,3,ember,0.054,invalid,invalid
+C00276,South Africa,email,4,drift,0.008,,miss
+C00276,South Africa,email,5,cobalt,0.104,valid,hit
+C00471,Ghana,email,1,beacon,0.0,,miss
+C00471,Ghana,email,2,forge,0.0,,miss
+C00471,Ghana,email,3,ember,0.0,,miss
+C00471,Ghana,email,4,drift,0.008,,miss
+C00471,Ghana,email,5,cobalt,0.1,,miss
+C00471,Ghana,email,6,atlas,0.04,,miss
+C01111,Nigeria,email,1,beacon,0.0,,miss
+C01111,Nigeria,email,2,forge,0.0,,miss
+C01111,Nigeria,email,3,ember,0.0,,miss
+C01111,Nigeria,email,4,drift,0.008,,miss
+C01111,Nigeria,email,5,cobalt,0.104,catch_all,catch_all
+C00716,Ghana,email,1,beacon,0.0,,miss
+C00716,Ghana,email,2,forge,0.034,valid,hit
+C00256,South Africa,email,1,beacon,0.0,,miss
+C00256,South Africa,email,2,forge,0.0,,miss
+C00256,South Africa,email,3,ember,0.054,valid,hit
+C00453,Ghana,email,1,beacon,0.024,valid,hit
+C00818,Nigeria,email,1,beacon,0.0,,miss
+C00818,Nigeria,email,2,forge,0.0,,miss
+C00818,Nigeria,email,3,ember,0.0,,miss
+C00818,Nigeria,email,4,drift,0.008,,miss
+C00818,Nigeria,email,5,cobalt,0.1,,miss
+C00818,Nigeria,email,6,atlas,0.04,,miss
+C00795,Nigeria,email,1,beacon,0.0,,miss
+C00795,Nigeria,email,2,forge,0.0,,miss
+C00795,Nigeria,email,3,ember,0.054,valid,hit
+C00573,Kenya,email,1,beacon,0.0,,miss
+C00573,Kenya,email,2,forge,0.0,,miss
+C00573,Kenya,email,3,ember,0.0,,miss
+C00573,Kenya,email,4,drift,0.008,,miss
+C00573,Kenya,email,5,cobalt,0.1,,miss
+C00573,Kenya,email,6,atlas,0.044,valid,hit
+C01135,South Africa,email,1,beacon,0.0,,miss
+C01135,South Africa,email,2,forge,0.0,,miss
+C01135,South Africa,email,3,ember,0.0,,miss
+C01135,South Africa,email,4,drift,0.008,,miss
+C01135,South Africa,email,5,cobalt,0.104,valid,hit
+C01212,Ghana,email,1,beacon,0.024,invalid,invalid
+C01212,Ghana,email,2,forge,0.0,,miss
+C01212,Ghana,email,3,ember,0.0,,miss
+C01212,Ghana,email,4,drift,0.008,,miss
+C01212,Ghana,email,5,cobalt,0.1,,suppressed
+C00401,South Africa,email,1,beacon,0.0,,miss
+C00401,South Africa,email,2,forge,0.0,,miss
+C00401,South Africa,email,3,ember,0.054,valid,hit
+C01191,South Africa,email,1,beacon,0.0,,miss
+C01191,South Africa,email,2,forge,0.0,,miss
+C01191,South Africa,email,3,ember,0.054,valid,hit
+C00742,Nigeria,email,1,beacon,0.0,,miss
+C00742,Nigeria,email,2,forge,0.0,,miss
+C00742,Nigeria,email,3,ember,0.054,valid,hit
+C00947,South Africa,email,1,beacon,0.0,,miss
+C00947,South Africa,email,2,forge,0.0,,miss
+C00947,South Africa,email,3,ember,0.054,valid,hit
+C00434,Nigeria,email,1,beacon,0.0,,miss
+C00434,Nigeria,email,2,forge,0.0,,miss
+C00434,Nigeria,email,3,ember,0.0,,miss
+C00434,Nigeria,email,4,drift,0.008,,miss
+C00434,Nigeria,email,5,cobalt,0.104,valid,hit
+C00262,Nigeria,email,1,beacon,0.0,,miss
+C00262,Nigeria,email,2,forge,0.0,,miss
+C00262,Nigeria,email,3,ember,0.0,,miss
+C00262,Nigeria,email,4,drift,0.008,,miss
+C00262,Nigeria,email,5,cobalt,0.1,,miss
+C00262,Nigeria,email,6,atlas,0.04,,miss
+C00823,Kenya,email,1,beacon,0.024,valid,hit
+C00026,Ghana,email,1,beacon,0.0,,miss
+C00026,Ghana,email,2,forge,0.0,,miss
+C00026,Ghana,email,3,ember,0.054,catch_all,catch_all
+C01015,Nigeria,email,1,beacon,0.024,valid,hit
+C00626,Ghana,email,1,beacon,0.0,,miss
+C00626,Ghana,email,2,forge,0.0,,miss
+C00626,Ghana,email,3,ember,0.054,valid,hit
+C01096,Ghana,email,1,beacon,0.024,valid,hit
+C00219,Kenya,email,1,beacon,0.0,,miss
+C00219,Kenya,email,2,forge,0.0,,miss
+C00219,Kenya,email,3,ember,0.0,,miss
+C00219,Kenya,email,4,drift,0.008,,miss
+C00219,Kenya,email,5,cobalt,0.1,,miss
+C00219,Kenya,email,6,atlas,0.04,,miss
+C01051,Kenya,email,1,beacon,0.024,invalid,invalid
+C01051,Kenya,email,2,forge,0.034,valid,hit
+C00220,Kenya,email,1,beacon,0.024,valid,hit
+C00502,Nigeria,email,1,beacon,0.0,,miss
+C00502,Nigeria,email,2,forge,0.0,,miss
+C00502,Nigeria,email,3,ember,0.0,,miss
+C00502,Nigeria,email,4,drift,0.008,,miss
+C00502,Nigeria,email,5,cobalt,0.1,,miss
+C00502,Nigeria,email,6,atlas,0.04,,miss
+C00594,Nigeria,email,1,beacon,0.0,,miss
+C00594,Nigeria,email,2,forge,0.034,valid,hit
+C00128,Nigeria,email,1,beacon,0.0,,miss
+C00128,Nigeria,email,2,forge,0.0,,miss
+C00128,Nigeria,email,3,ember,0.0,,miss
+C00128,Nigeria,email,4,drift,0.008,,miss
+C00128,Nigeria,email,5,cobalt,0.104,valid,hit
+C00128,Nigeria,phone,1,savanna_tel,0.16,live,hit
+C00449,Nigeria,email,1,beacon,0.0,,miss
+C00449,Nigeria,email,2,forge,0.0,,miss
+C00449,Nigeria,email,3,ember,0.0,,miss
+C00449,Nigeria,email,4,drift,0.008,,miss
+C00449,Nigeria,email,5,cobalt,0.104,valid,hit
+C00970,Ghana,email,1,beacon,0.024,valid,hit
+C00087,Nigeria,email,1,beacon,0.0,,miss
+C00087,Nigeria,email,2,forge,0.0,,miss
+C00087,Nigeria,email,3,ember,0.0,,miss
+C00087,Nigeria,email,4,drift,0.008,,miss
+C00087,Nigeria,email,5,cobalt,0.1,,miss
+C00087,Nigeria,email,6,atlas,0.04,,miss
+C00385,South Africa,email,1,beacon,0.0,,miss
+C00385,South Africa,email,2,forge,0.0,,miss
+C00385,South Africa,email,3,ember,0.054,valid,hit
+C01240,Ghana,email,1,beacon,0.0,,miss
+C01240,Ghana,email,2,forge,0.0,,miss
+C01240,Ghana,email,3,ember,0.054,valid,hit
+C00790,Nigeria,email,1,beacon,0.0,,miss
+C00790,Nigeria,email,2,forge,0.0,,miss
+C00790,Nigeria,email,3,ember,0.0,,miss
+C00790,Nigeria,email,4,drift,0.008,,miss
+C00790,Nigeria,email,5,cobalt,0.1,,miss
+C00790,Nigeria,email,6,atlas,0.04,,miss
+C00950,Kenya,email,1,beacon,0.0,,miss
+C00950,Kenya,email,2,forge,0.0,,miss
+C00950,Kenya,email,3,ember,0.054,valid,hit
+C01182,Nigeria,email,1,beacon,0.0,,miss
+C01182,Nigeria,email,2,forge,0.0,,miss
+C01182,Nigeria,email,3,ember,0.054,valid,hit
+C00285,Kenya,email,1,beacon,0.0,,miss
+C00285,Kenya,email,2,forge,0.0,,miss
+C00285,Kenya,email,3,ember,0.0,,miss
+C00285,Kenya,email,4,drift,0.008,,miss
+C00285,Kenya,email,5,cobalt,0.1,,miss
+C00285,Kenya,email,6,atlas,0.04,,miss
+C00641,Ghana,email,1,beacon,0.0,,miss
+C00641,Ghana,email,2,forge,0.0,,miss
+C00641,Ghana,email,3,ember,0.0,,miss
+C00641,Ghana,email,4,drift,0.008,,miss
+C00641,Ghana,email,5,cobalt,0.1,,miss
+C00641,Ghana,email,6,atlas,0.044,valid,hit
+C00886,Nigeria,email,1,beacon,0.0,,miss
+C00886,Nigeria,email,2,forge,0.0,,miss
+C00886,Nigeria,email,3,ember,0.0,,miss
+C00886,Nigeria,email,4,drift,0.008,,miss
+C00886,Nigeria,email,5,cobalt,0.1,,miss
+C00886,Nigeria,email,6,atlas,0.04,,miss
+C00500,Ghana,email,1,beacon,0.024,valid,hit
+C00500,Ghana,phone,1,savanna_tel,0.16,dead,dead
+C00500,Ghana,phone,2,orbit_tel,0.0,,miss
+C00500,Ghana,phone,3,relay_tel,0.12,,miss
+C00752,Nigeria,email,1,beacon,0.0,,miss
+C00752,Nigeria,email,2,forge,0.0,,miss
+C00752,Nigeria,email,3,ember,0.0,,miss
+C00752,Nigeria,email,4,drift,0.008,,miss
+C00752,Nigeria,email,5,cobalt,0.1,,miss
+C00752,Nigeria,email,6,atlas,0.04,,miss
+C00512,Ghana,email,1,beacon,0.0,,miss
+C00512,Ghana,email,2,forge,0.034,valid,hit
+C00813,Kenya,email,1,beacon,0.0,,miss
+C00813,Kenya,email,2,forge,0.034,valid,hit
+C00041,South Africa,email,1,beacon,0.0,,miss
+C00041,South Africa,email,2,forge,0.034,valid,hit
+C00180,Ghana,email,1,beacon,0.0,,miss
+C00180,Ghana,email,2,forge,0.0,,miss
+C00180,Ghana,email,3,ember,0.0,,miss
+C00180,Ghana,email,4,drift,0.012,invalid,invalid
+C00180,Ghana,email,5,cobalt,0.104,valid,hit
+C00376,Nigeria,email,1,beacon,0.0,,miss
+C00376,Nigeria,email,2,forge,0.0,,miss
+C00376,Nigeria,email,3,ember,0.054,valid,hit
+C00762,Kenya,email,1,beacon,0.0,,miss
+C00762,Kenya,email,2,forge,0.0,,miss
+C00762,Kenya,email,3,ember,0.054,invalid,invalid
+C00762,Kenya,email,4,drift,0.008,,miss
+C00762,Kenya,email,5,cobalt,0.104,valid,hit
+C00529,South Africa,email,1,beacon,0.0,,miss
+C00529,South Africa,email,2,forge,0.0,,miss
+C00529,South Africa,email,3,ember,0.054,valid,hit
+C00490,Kenya,email,1,beacon,0.024,valid,hit
+C00369,South Africa,email,1,beacon,0.024,catch_all,catch_all
+C00960,Kenya,email,1,beacon,0.0,,miss
+C00960,Kenya,email,2,forge,0.0,,miss
+C00960,Kenya,email,3,ember,0.0,,miss
+C00960,Kenya,email,4,drift,0.008,,miss
+C00960,Kenya,email,5,cobalt,0.104,valid,hit
+C00056,Kenya,email,1,beacon,0.024,valid,hit
+C00268,Ghana,email,1,beacon,0.024,valid,hit
+C00803,Nigeria,email,1,beacon,0.024,valid,hit
+C00214,South Africa,email,1,beacon,0.0,,miss
+C00214,South Africa,email,2,forge,0.0,,miss
+C00214,South Africa,email,3,ember,0.054,valid,hit
+C01062,South Africa,email,1,beacon,0.0,,miss
+C01062,South Africa,email,2,forge,0.0,,miss
+C01062,South Africa,email,3,ember,0.0,,miss
+C01062,South Africa,email,4,drift,0.008,,miss
+C01062,South Africa,email,5,cobalt,0.1,,miss
+C01062,South Africa,email,6,atlas,0.04,,miss
+C01062,South Africa,phone,1,savanna_tel,0.0,,miss
+C01062,South Africa,phone,2,orbit_tel,0.0,,miss
+C01062,South Africa,phone,3,relay_tel,0.12,,miss
+C00057,South Africa,email,1,beacon,0.0,,miss
+C00057,South Africa,email,2,forge,0.0,,miss
+C00057,South Africa,email,3,ember,0.054,valid,hit
+C00969,Ghana,email,1,beacon,0.024,valid,hit
+C00535,Kenya,email,1,beacon,0.0,,miss
+C00535,Kenya,email,2,forge,0.0,,miss
+C00535,Kenya,email,3,ember,0.0,,miss
+C00535,Kenya,email,4,drift,0.008,,miss
+C00535,Kenya,email,5,cobalt,0.1,,miss
+C00535,Kenya,email,6,atlas,0.04,,miss
+C00301,Ghana,email,1,beacon,0.0,,miss
+C00301,Ghana,email,2,forge,0.0,,miss
+C00301,Ghana,email,3,ember,0.054,valid,hit
+C00245,Ghana,email,1,beacon,0.0,,miss
+C00245,Ghana,email,2,forge,0.034,valid,hit
+C01128,Nigeria,email,1,beacon,0.0,,miss
+C01128,Nigeria,email,2,forge,0.0,,miss
+C01128,Nigeria,email,3,ember,0.054,valid,hit
+C00070,Ghana,email,1,beacon,0.0,,miss
+C00070,Ghana,email,2,forge,0.0,,miss
+C00070,Ghana,email,3,ember,0.0,,miss
+C00070,Ghana,email,4,drift,0.008,,miss
+C00070,Ghana,email,5,cobalt,0.1,,miss
+C00070,Ghana,email,6,atlas,0.04,,miss
+C01174,Kenya,email,1,beacon,0.024,valid,hit
+C01076,Kenya,email,1,beacon,0.0,,miss
+C01076,Kenya,email,2,forge,0.0,,miss
+C01076,Kenya,email,3,ember,0.05,,suppressed
+C01132,Nigeria,email,1,beacon,0.0,,miss
+C01132,Nigeria,email,2,forge,0.0,,miss
+C01132,Nigeria,email,3,ember,0.0,,miss
+C01132,Nigeria,email,4,drift,0.008,,miss
+C01132,Nigeria,email,5,cobalt,0.1,,miss
+C01132,Nigeria,email,6,atlas,0.04,,miss
+C00726,Kenya,email,1,beacon,0.0,,miss
+C00726,Kenya,email,2,forge,0.0,,miss
+C00726,Kenya,email,3,ember,0.054,valid,hit
+C01189,Ghana,email,1,beacon,0.0,,miss
+C01189,Ghana,email,2,forge,0.0,,miss
+C01189,Ghana,email,3,ember,0.054,invalid,invalid
+C01189,Ghana,email,4,drift,0.008,,miss
+C01189,Ghana,email,5,cobalt,0.1,,miss
+C01189,Ghana,email,6,atlas,0.04,,miss
+C00228,Nigeria,email,1,beacon,0.0,,miss
+C00228,Nigeria,email,2,forge,0.034,valid,hit
+C00753,South Africa,email,1,beacon,0.0,,miss
+C00753,South Africa,email,2,forge,0.0,,miss
+C00753,South Africa,email,3,ember,0.054,valid,hit
+C00261,Nigeria,email,1,beacon,0.0,,miss
+C00261,Nigeria,email,2,forge,0.0,,miss
+C00261,Nigeria,email,3,ember,0.054,catch_all,catch_all
+C00370,South Africa,email,1,beacon,0.0,,miss
+C00370,South Africa,email,2,forge,0.0,,miss
+C00370,South Africa,email,3,ember,0.054,catch_all,catch_all
+C00755,South Africa,email,1,beacon,0.0,,miss
+C00755,South Africa,email,2,forge,0.0,,miss
+C00755,South Africa,email,3,ember,0.0,,miss
+C00755,South Africa,email,4,drift,0.008,,miss
+C00755,South Africa,email,5,cobalt,0.104,valid,hit
+C00750,Ghana,email,1,beacon,0.0,,miss
+C00750,Ghana,email,2,forge,0.0,,miss
+C00750,Ghana,email,3,ember,0.054,valid,hit
+C00894,Kenya,email,1,beacon,0.0,,miss
+C00894,Kenya,email,2,forge,0.0,,miss
+C00894,Kenya,email,3,ember,0.0,,miss
+C00894,Kenya,email,4,drift,0.008,,miss
+C00894,Kenya,email,5,cobalt,0.1,,miss
+C00894,Kenya,email,6,atlas,0.04,,miss
+C00637,Nigeria,email,1,beacon,0.0,,miss
+C00637,Nigeria,email,2,forge,0.0,,miss
+C00637,Nigeria,email,3,ember,0.0,,miss
+C00637,Nigeria,email,4,drift,0.008,,miss
+C00637,Nigeria,email,5,cobalt,0.1,,miss
+C00637,Nigeria,email,6,atlas,0.044,valid,hit
+C00080,Nigeria,email,1,beacon,0.0,,miss
+C00080,Nigeria,email,2,forge,0.0,,miss
+C00080,Nigeria,email,3,ember,0.054,valid,hit
+C00080,Nigeria,phone,1,savanna_tel,0.0,,miss
+C00080,Nigeria,phone,2,orbit_tel,0.0,,miss
+C00080,Nigeria,phone,3,relay_tel,0.12,,miss
+C00436,Ghana,email,1,beacon,0.0,,miss
+C00436,Ghana,email,2,forge,0.0,,miss
+C00436,Ghana,email,3,ember,0.054,valid,hit
+C00436,Ghana,phone,1,savanna_tel,0.16,dead,dead
+C00436,Ghana,phone,2,orbit_tel,0.0,,miss
+C00436,Ghana,phone,3,relay_tel,0.13,dead,dead
+C01035,Ghana,email,1,beacon,0.024,valid,hit
+C00480,Nigeria,email,1,beacon,0.024,valid,hit
+C01147,Kenya,email,1,beacon,0.0,,miss
+C01147,Kenya,email,2,forge,0.0,,miss
+C01147,Kenya,email,3,ember,0.0,,miss
+C01147,Kenya,email,4,drift,0.008,,miss
+C01147,Kenya,email,5,cobalt,0.104,valid,hit
+C01012,Ghana,email,1,beacon,0.0,,miss
+C01012,Ghana,email,2,forge,0.0,,miss
+C01012,Ghana,email,3,ember,0.0,,miss
+C01012,Ghana,email,4,drift,0.008,,miss
+C01012,Ghana,email,5,cobalt,0.104,valid,hit
+C00132,Ghana,email,1,beacon,0.0,,miss
+C00132,Ghana,email,2,forge,0.0,,miss
+C00132,Ghana,email,3,ember,0.0,,miss
+C00132,Ghana,email,4,drift,0.008,,miss
+C00132,Ghana,email,5,cobalt,0.104,valid,hit
+C00347,Kenya,email,1,beacon,0.0,,miss
+C00347,Kenya,email,2,forge,0.034,valid,hit
+C00360,Nigeria,email,1,beacon,0.024,valid,hit
+C00039,South Africa,email,1,beacon,0.0,,miss
+C00039,South Africa,email,2,forge,0.034,valid,hit
+C00972,Ghana,email,1,beacon,0.024,valid,hit
+C01102,Kenya,email,1,beacon,0.0,,miss
+C01102,Kenya,email,2,forge,0.0,,miss
+C01102,Kenya,email,3,ember,0.0,,miss
+C01102,Kenya,email,4,drift,0.012,valid,hit
+C01161,Nigeria,email,1,beacon,0.0,,miss
+C01161,Nigeria,email,2,forge,0.0,,miss
+C01161,Nigeria,email,3,ember,0.054,valid,hit
+C00084,Ghana,email,1,beacon,0.0,,miss
+C00084,Ghana,email,2,forge,0.0,,miss
+C00084,Ghana,email,3,ember,0.0,,miss
+C00084,Ghana,email,4,drift,0.008,,miss
+C00084,Ghana,email,5,cobalt,0.1,,miss
+C00084,Ghana,email,6,atlas,0.044,valid,hit
+C00885,Nigeria,email,1,beacon,0.0,,miss
+C00885,Nigeria,email,2,forge,0.0,,miss
+C00885,Nigeria,email,3,ember,0.0,,miss
+C00885,Nigeria,email,4,drift,0.008,,miss
+C00885,Nigeria,email,5,cobalt,0.104,valid,hit
+C00530,South Africa,email,1,beacon,0.024,invalid,invalid
+C00530,South Africa,email,2,forge,0.0,,miss
+C00530,South Africa,email,3,ember,0.054,valid,hit
+C01013,Ghana,email,1,beacon,0.0,,miss
+C01013,Ghana,email,2,forge,0.0,,miss
+C01013,Ghana,email,3,ember,0.054,valid,hit
+C00563,Kenya,email,1,beacon,0.024,catch_all,catch_all
+C00764,Kenya,email,1,beacon,0.0,,miss
+C00764,Kenya,email,2,forge,0.0,,miss
+C00764,Kenya,email,3,ember,0.054,valid,hit
+C00113,South Africa,email,1,beacon,0.0,,miss
+C00113,South Africa,email,2,forge,0.0,,miss
+C00113,South Africa,email,3,ember,0.054,catch_all,catch_all
+C00435,Ghana,email,1,beacon,0.0,,miss
+C00435,Ghana,email,2,forge,0.0,,miss
+C00435,Ghana,email,3,ember,0.054,valid,hit
+C00435,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00908,Kenya,email,1,beacon,0.024,valid,hit
+C00564,Kenya,email,1,beacon,0.0,,miss
+C00564,Kenya,email,2,forge,0.0,,miss
+C00564,Kenya,email,3,ember,0.054,catch_all,catch_all
+C00092,Nigeria,email,1,beacon,0.0,,miss
+C00092,Nigeria,email,2,forge,0.0,,miss
+C00092,Nigeria,email,3,ember,0.054,valid,hit
+C00400,Kenya,email,1,beacon,0.0,,miss
+C00400,Kenya,email,2,forge,0.0,,miss
+C00400,Kenya,email,3,ember,0.054,valid,hit
+C00161,South Africa,email,1,beacon,0.0,,miss
+C00161,South Africa,email,2,forge,0.0,,miss
+C00161,South Africa,email,3,ember,0.0,,miss
+C00161,South Africa,email,4,drift,0.008,,miss
+C00161,South Africa,email,5,cobalt,0.104,valid,hit
+C00930,Kenya,email,1,beacon,0.024,invalid,invalid
+C00930,Kenya,email,2,forge,0.0,,miss
+C00930,Kenya,email,3,ember,0.0,,miss
+C00930,Kenya,email,4,drift,0.008,,miss
+C00930,Kenya,email,5,cobalt,0.1,,miss
+C00930,Kenya,email,6,atlas,0.04,,miss
+C01181,Nigeria,email,1,beacon,0.0,,miss
+C01181,Nigeria,email,2,forge,0.0,,miss
+C01181,Nigeria,email,3,ember,0.0,,miss
+C01181,Nigeria,email,4,drift,0.008,,miss
+C01181,Nigeria,email,5,cobalt,0.104,valid,hit
+C00275,South Africa,email,1,beacon,0.0,,miss
+C00275,South Africa,email,2,forge,0.0,,miss
+C00275,South Africa,email,3,ember,0.054,valid,hit
+C00454,Ghana,email,1,beacon,0.024,valid,hit
+C00731,Kenya,email,1,beacon,0.024,valid,hit
+C00002,Nigeria,email,1,beacon,0.0,,miss
+C00002,Nigeria,email,2,forge,0.0,,miss
+C00002,Nigeria,email,3,ember,0.0,,miss
+C00002,Nigeria,email,4,drift,0.008,,miss
+C00002,Nigeria,email,5,cobalt,0.1,,miss
+C00002,Nigeria,email,6,atlas,0.04,,miss
+C00419,Nigeria,email,1,beacon,0.0,,miss
+C00419,Nigeria,email,2,forge,0.0,,miss
+C00419,Nigeria,email,3,ember,0.0,,miss
+C00419,Nigeria,email,4,drift,0.008,,miss
+C00419,Nigeria,email,5,cobalt,0.1,,miss
+C00419,Nigeria,email,6,atlas,0.04,,miss
+C00916,South Africa,email,1,beacon,0.0,,miss
+C00916,South Africa,email,2,forge,0.0,,miss
+C00916,South Africa,email,3,ember,0.054,valid,hit
+C00110,Ghana,email,1,beacon,0.0,,miss
+C00110,Ghana,email,2,forge,0.0,,miss
+C00110,Ghana,email,3,ember,0.0,,miss
+C00110,Ghana,email,4,drift,0.008,,miss
+C00110,Ghana,email,5,cobalt,0.1,,miss
+C00110,Ghana,email,6,atlas,0.044,valid,hit
+C00696,South Africa,email,1,beacon,0.0,,miss
+C00696,South Africa,email,2,forge,0.0,,miss
+C00696,South Africa,email,3,ember,0.0,,miss
+C00696,South Africa,email,4,drift,0.008,,miss
+C00696,South Africa,email,5,cobalt,0.1,,miss
+C00696,South Africa,email,6,atlas,0.04,,miss
+C01024,Ghana,email,1,beacon,0.024,valid,hit
+C00359,Nigeria,email,1,beacon,0.024,valid,hit
+C00575,Ghana,email,1,beacon,0.0,,miss
+C00575,Ghana,email,2,forge,0.0,,miss
+C00575,Ghana,email,3,ember,0.0,,miss
+C00575,Ghana,email,4,drift,0.008,,miss
+C00575,Ghana,email,5,cobalt,0.1,,miss
+C00575,Ghana,email,6,atlas,0.04,,miss
+C00046,Kenya,email,1,beacon,0.0,,miss
+C00046,Kenya,email,2,forge,0.034,valid,hit
+C00578,Kenya,email,1,beacon,0.0,,miss
+C00578,Kenya,email,2,forge,0.0,,miss
+C00578,Kenya,email,3,ember,0.054,valid,hit
+C00748,South Africa,email,1,beacon,0.0,,miss
+C00748,South Africa,email,2,forge,0.0,,miss
+C00748,South Africa,email,3,ember,0.0,,miss
+C00748,South Africa,email,4,drift,0.008,,miss
+C00748,South Africa,email,5,cobalt,0.104,valid,hit
+C00748,South Africa,phone,1,savanna_tel,0.0,,miss
+C00748,South Africa,phone,2,orbit_tel,0.0,,miss
+C00748,South Africa,phone,3,relay_tel,0.13,live,hit
+C00248,Nigeria,email,1,beacon,0.024,valid,hit
+C00131,Ghana,email,1,beacon,0.0,,miss
+C00131,Ghana,email,2,forge,0.0,,miss
+C00131,Ghana,email,3,ember,0.0,,miss
+C00131,Ghana,email,4,drift,0.008,,miss
+C00131,Ghana,email,5,cobalt,0.1,,miss
+C00131,Ghana,email,6,atlas,0.04,,miss
+C01094,Ghana,email,1,beacon,0.024,valid,hit
+C01094,Ghana,phone,1,savanna_tel,0.0,,miss
+C01094,Ghana,phone,2,orbit_tel,0.0,,miss
+C01094,Ghana,phone,3,relay_tel,0.12,,miss
+C00846,Nigeria,email,1,beacon,0.024,valid,hit
+C00737,Ghana,email,1,beacon,0.024,valid,hit
+C00323,Kenya,email,1,beacon,0.0,,miss
+C00323,Kenya,email,2,forge,0.0,,miss
+C00323,Kenya,email,3,ember,0.0,,miss
+C00323,Kenya,email,4,drift,0.008,,miss
+C00323,Kenya,email,5,cobalt,0.1,,miss
+C00323,Kenya,email,6,atlas,0.04,,miss
+C01196,Ghana,email,1,beacon,0.024,valid,hit
+C00091,Nigeria,email,1,beacon,0.0,,miss
+C00091,Nigeria,email,2,forge,0.0,,miss
+C00091,Nigeria,email,3,ember,0.054,valid,hit
+C01038,Ghana,email,1,beacon,0.024,catch_all,catch_all
+C00515,South Africa,email,1,beacon,0.0,,miss
+C00515,South Africa,email,2,forge,0.0,,miss
+C00515,South Africa,email,3,ember,0.054,catch_all,catch_all
+C00186,Kenya,email,1,beacon,0.0,,miss
+C00186,Kenya,email,2,forge,0.0,,miss
+C00186,Kenya,email,3,ember,0.0,,miss
+C00186,Kenya,email,4,drift,0.008,,miss
+C00186,Kenya,email,5,cobalt,0.104,valid,hit
+C00048,Kenya,email,1,beacon,0.024,catch_all,catch_all
+C00550,Ghana,email,1,beacon,0.024,valid,hit
+C00550,Ghana,phone,1,savanna_tel,0.16,dead,dead
+C00550,Ghana,phone,2,orbit_tel,0.0,,miss
+C00550,Ghana,phone,3,relay_tel,0.12,,miss
+C00364,Nigeria,email,1,beacon,0.0,,miss
+C00364,Nigeria,email,2,forge,0.0,,miss
+C00364,Nigeria,email,3,ember,0.054,valid,hit
+C01141,South Africa,email,1,beacon,0.0,,miss
+C01141,South Africa,email,2,forge,0.0,,miss
+C01141,South Africa,email,3,ember,0.0,,miss
+C01141,South Africa,email,4,drift,0.008,,miss
+C01141,South Africa,email,5,cobalt,0.104,valid,hit
+C00984,Ghana,email,1,beacon,0.0,,miss
+C00984,Ghana,email,2,forge,0.0,,miss
+C00984,Ghana,email,3,ember,0.0,,miss
+C00984,Ghana,email,4,drift,0.008,,miss
+C00984,Ghana,email,5,cobalt,0.1,,miss
+C00984,Ghana,email,6,atlas,0.04,,miss
+C00303,Nigeria,email,1,beacon,0.024,valid,hit
+C00948,South Africa,email,1,beacon,0.024,valid,hit
+C00909,Nigeria,email,1,beacon,0.0,,miss
+C00909,Nigeria,email,2,forge,0.0,,miss
+C00909,Nigeria,email,3,ember,0.0,,miss
+C00909,Nigeria,email,4,drift,0.008,,miss
+C00909,Nigeria,email,5,cobalt,0.104,valid,hit
+C00848,South Africa,email,1,beacon,0.0,,miss
+C00848,South Africa,email,2,forge,0.034,valid,hit
+C00804,Nigeria,email,1,beacon,0.024,valid,hit
+C00283,Nigeria,email,1,beacon,0.0,,miss
+C00283,Nigeria,email,2,forge,0.0,,miss
+C00283,Nigeria,email,3,ember,0.054,catch_all,catch_all
+C00368,Nigeria,email,1,beacon,0.0,,miss
+C00368,Nigeria,email,2,forge,0.0,,miss
+C00368,Nigeria,email,3,ember,0.0,,miss
+C00368,Nigeria,email,4,drift,0.008,,miss
+C00368,Nigeria,email,5,cobalt,0.1,,miss
+C00368,Nigeria,email,6,atlas,0.04,,miss
+C00620,Ghana,email,1,beacon,0.0,,miss
+C00620,Ghana,email,2,forge,0.0,,miss
+C00620,Ghana,email,3,ember,0.054,valid,hit
+C00824,Kenya,email,1,beacon,0.024,invalid,invalid
+C00824,Kenya,email,2,forge,0.0,,miss
+C00824,Kenya,email,3,ember,0.0,,miss
+C00824,Kenya,email,4,drift,0.008,,miss
+C00824,Kenya,email,5,cobalt,0.104,valid,hit
+C01242,Ghana,email,1,beacon,0.0,,miss
+C01242,Ghana,email,2,forge,0.0,,miss
+C01242,Ghana,email,3,ember,0.054,valid,hit
+C00835,Nigeria,email,1,beacon,0.0,,miss
+C00835,Nigeria,email,2,forge,0.0,,miss
+C00835,Nigeria,email,3,ember,0.0,,miss
+C00835,Nigeria,email,4,drift,0.008,,miss
+C00835,Nigeria,email,5,cobalt,0.1,,miss
+C00835,Nigeria,email,6,atlas,0.04,,miss
+C00450,Nigeria,email,1,beacon,0.0,,miss
+C00450,Nigeria,email,2,forge,0.0,,miss
+C00450,Nigeria,email,3,ember,0.054,valid,hit
+C00685,South Africa,email,1,beacon,0.024,valid,hit
+C00499,Ghana,email,1,beacon,0.0,,miss
+C00499,Ghana,email,2,forge,0.0,,miss
+C00499,Ghana,email,3,ember,0.054,valid,hit
+C00499,Ghana,phone,1,savanna_tel,0.0,,miss
+C00499,Ghana,phone,2,orbit_tel,0.0,,miss
+C00499,Ghana,phone,3,relay_tel,0.12,,miss
+C00064,Nigeria,email,1,beacon,0.0,,miss
+C00064,Nigeria,email,2,forge,0.0,,miss
+C00064,Nigeria,email,3,ember,0.0,,miss
+C00064,Nigeria,email,4,drift,0.008,,miss
+C00064,Nigeria,email,5,cobalt,0.104,valid,hit
+C00064,Nigeria,phone,1,savanna_tel,0.16,live,hit
+C00348,Kenya,email,1,beacon,0.0,,miss
+C00348,Kenya,email,2,forge,0.0,,miss
+C00348,Kenya,email,3,ember,0.054,valid,hit
+C00653,Nigeria,email,1,beacon,0.0,,miss
+C00653,Nigeria,email,2,forge,0.0,,miss
+C00653,Nigeria,email,3,ember,0.054,valid,hit
+C00410,South Africa,email,1,beacon,0.0,,miss
+C00410,South Africa,email,2,forge,0.0,,miss
+C00410,South Africa,email,3,ember,0.054,invalid,invalid
+C00410,South Africa,email,4,drift,0.008,,miss
+C00410,South Africa,email,5,cobalt,0.1,,miss
+C00410,South Africa,email,6,atlas,0.044,valid,hit
+C00306,Kenya,email,1,beacon,0.024,valid,hit
+C00045,Kenya,email,1,beacon,0.024,valid,hit
+C00380,Kenya,email,1,beacon,0.0,,miss
+C00380,Kenya,email,2,forge,0.0,,miss
+C00380,Kenya,email,3,ember,0.054,invalid,invalid
+C00380,Kenya,email,4,drift,0.008,,miss
+C00380,Kenya,email,5,cobalt,0.1,,miss
+C00380,Kenya,email,6,atlas,0.04,,miss
+C00162,South Africa,email,1,beacon,0.0,,miss
+C00162,South Africa,email,2,forge,0.0,,miss
+C00162,South Africa,email,3,ember,0.054,valid,hit
+C00705,South Africa,email,1,beacon,0.0,,miss
+C00705,South Africa,email,2,forge,0.034,valid,hit
+C00355,Ghana,email,1,beacon,0.0,,miss
+C00355,Ghana,email,2,forge,0.034,valid,hit
+C00691,Ghana,email,1,beacon,0.0,,miss
+C00691,Ghana,email,2,forge,0.0,,miss
+C00691,Ghana,email,3,ember,0.054,valid,hit
+C00691,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00789,Nigeria,email,1,beacon,0.0,,miss
+C00789,Nigeria,email,2,forge,0.0,,miss
+C00789,Nigeria,email,3,ember,0.054,valid,hit
+C00343,South Africa,email,1,beacon,0.024,invalid,invalid
+C00343,South Africa,email,2,forge,0.034,valid,hit
+C00271,Kenya,email,1,beacon,0.0,,miss
+C00271,Kenya,email,2,forge,0.0,,miss
+C00271,Kenya,email,3,ember,0.054,invalid,invalid
+C00271,Kenya,email,4,drift,0.008,,miss
+C00271,Kenya,email,5,cobalt,0.104,valid,hit
+C00042,South Africa,email,1,beacon,0.0,,miss
+C00042,South Africa,email,2,forge,0.0,,miss
+C00042,South Africa,email,3,ember,0.0,,miss
+C00042,South Africa,email,4,drift,0.008,,miss
+C00042,South Africa,email,5,cobalt,0.104,valid,hit
+C00185,Kenya,email,1,beacon,0.0,,miss
+C00185,Kenya,email,2,forge,0.0,,miss
+C00185,Kenya,email,3,ember,0.054,valid,hit
+C01126,Ghana,email,1,beacon,0.024,invalid,invalid
+C01126,Ghana,email,2,forge,0.0,,miss
+C01126,Ghana,email,3,ember,0.05,,suppressed
+C00223,Ghana,email,1,beacon,0.0,,miss
+C00223,Ghana,email,2,forge,0.0,,miss
+C00223,Ghana,email,3,ember,0.0,,miss
+C00223,Ghana,email,4,drift,0.008,,miss
+C00223,Ghana,email,5,cobalt,0.104,valid,hit
+C00062,Ghana,email,1,beacon,0.0,,miss
+C00062,Ghana,email,2,forge,0.0,,miss
+C00062,Ghana,email,3,ember,0.054,valid,hit
+C00958,South Africa,email,1,beacon,0.0,,miss
+C00958,South Africa,email,2,forge,0.0,,miss
+C00958,South Africa,email,3,ember,0.054,valid,hit
+C00058,South Africa,email,1,beacon,0.024,valid,hit
+C00251,Ghana,email,1,beacon,0.0,,miss
+C00251,Ghana,email,2,forge,0.0,,miss
+C00251,Ghana,email,3,ember,0.0,,miss
+C00251,Ghana,email,4,drift,0.012,valid,hit
+C00321,Kenya,email,1,beacon,0.0,,miss
+C00321,Kenya,email,2,forge,0.0,,miss
+C00321,Kenya,email,3,ember,0.0,,miss
+C00321,Kenya,email,4,drift,0.008,,miss
+C00321,Kenya,email,5,cobalt,0.1,,miss
+C00321,Kenya,email,6,atlas,0.04,,miss
+C00991,Kenya,email,1,beacon,0.0,,miss
+C00991,Kenya,email,2,forge,0.0,,miss
+C00991,Kenya,email,3,ember,0.0,,miss
+C00991,Kenya,email,4,drift,0.012,invalid,invalid
+C00991,Kenya,email,5,cobalt,0.1,,miss
+C00991,Kenya,email,6,atlas,0.04,,miss
+C00264,Ghana,email,1,beacon,0.0,,miss
+C00264,Ghana,email,2,forge,0.0,,miss
+C00264,Ghana,email,3,ember,0.0,,miss
+C00264,Ghana,email,4,drift,0.008,,miss
+C00264,Ghana,email,5,cobalt,0.1,,miss
+C00264,Ghana,email,6,atlas,0.04,,miss
+C00263,Ghana,email,1,beacon,0.0,,miss
+C00263,Ghana,email,2,forge,0.0,,miss
+C00263,Ghana,email,3,ember,0.0,,miss
+C00263,Ghana,email,4,drift,0.008,,miss
+C00263,Ghana,email,5,cobalt,0.104,valid,hit
+C00115,South Africa,email,1,beacon,0.0,,miss
+C00115,South Africa,email,2,forge,0.0,,miss
+C00115,South Africa,email,3,ember,0.054,valid,hit
+C00340,Ghana,email,1,beacon,0.0,,miss
+C00340,Ghana,email,2,forge,0.0,,miss
+C00340,Ghana,email,3,ember,0.0,,miss
+C00340,Ghana,email,4,drift,0.008,,miss
+C00340,Ghana,email,5,cobalt,0.1,,miss
+C00340,Ghana,email,6,atlas,0.04,,miss
+C01220,Nigeria,email,1,beacon,0.0,,miss
+C01220,Nigeria,email,2,forge,0.0,,miss
+C01220,Nigeria,email,3,ember,0.054,catch_all,catch_all
+C00395,Ghana,email,1,beacon,0.0,,miss
+C00395,Ghana,email,2,forge,0.0,,miss
+C00395,Ghana,email,3,ember,0.054,valid,hit
+C00496,South Africa,email,1,beacon,0.0,,miss
+C00496,South Africa,email,2,forge,0.0,,miss
+C00496,South Africa,email,3,ember,0.054,valid,hit
+C00295,Kenya,email,1,beacon,0.0,,miss
+C00295,Kenya,email,2,forge,0.0,,miss
+C00295,Kenya,email,3,ember,0.054,invalid,invalid
+C00295,Kenya,email,4,drift,0.008,,miss
+C00295,Kenya,email,5,cobalt,0.1,,miss
+C00295,Kenya,email,6,atlas,0.04,,miss
+C00625,Ghana,email,1,beacon,0.0,,miss
+C00625,Ghana,email,2,forge,0.0,,miss
+C00625,Ghana,email,3,ember,0.0,,miss
+C00625,Ghana,email,4,drift,0.008,,miss
+C00625,Ghana,email,5,cobalt,0.1,,miss
+C00625,Ghana,email,6,atlas,0.04,,miss
+C00643,Nigeria,email,1,beacon,0.0,,miss
+C00643,Nigeria,email,2,forge,0.0,,miss
+C00643,Nigeria,email,3,ember,0.054,valid,hit
+C00983,Ghana,email,1,beacon,0.0,,miss
+C00983,Ghana,email,2,forge,0.0,,miss
+C00983,Ghana,email,3,ember,0.054,valid,hit
+C01162,Nigeria,email,1,beacon,0.0,,miss
+C01162,Nigeria,email,2,forge,0.0,,miss
+C01162,Nigeria,email,3,ember,0.054,valid,hit
+C00576,Ghana,email,1,beacon,0.024,valid,hit
+C00083,Ghana,email,1,beacon,0.0,,miss
+C00083,Ghana,email,2,forge,0.0,,miss
+C00083,Ghana,email,3,ember,0.054,valid,hit
+C00959,Kenya,email,1,beacon,0.0,,miss
+C00959,Kenya,email,2,forge,0.0,,miss
+C00959,Kenya,email,3,ember,0.0,,miss
+C00959,Kenya,email,4,drift,0.008,,miss
+C00959,Kenya,email,5,cobalt,0.104,invalid,invalid
+C00959,Kenya,email,6,atlas,0.04,,miss
+C00821,Nigeria,email,1,beacon,0.0,,miss
+C00821,Nigeria,email,2,forge,0.0,,miss
+C00821,Nigeria,email,3,ember,0.0,,miss
+C00821,Nigeria,email,4,drift,0.008,,miss
+C00821,Nigeria,email,5,cobalt,0.1,,miss
+C00821,Nigeria,email,6,atlas,0.04,,miss
+C00733,South Africa,email,1,beacon,0.024,valid,hit
+C00733,South Africa,phone,1,savanna_tel,0.16,live,hit
+C00985,Nigeria,email,1,beacon,0.0,,miss
+C00985,Nigeria,email,2,forge,0.0,,miss
+C00985,Nigeria,email,3,ember,0.0,,miss
+C00985,Nigeria,email,4,drift,0.008,,miss
+C00985,Nigeria,email,5,cobalt,0.104,valid,hit
+C00221,Ghana,email,1,beacon,0.024,valid,hit
+C00844,Ghana,email,1,beacon,0.0,,miss
+C00844,Ghana,email,2,forge,0.0,,miss
+C00844,Ghana,email,3,ember,0.054,valid,hit
+C00967,Kenya,email,1,beacon,0.0,,miss
+C00967,Kenya,email,2,forge,0.0,,miss
+C00967,Kenya,email,3,ember,0.0,,miss
+C00967,Kenya,email,4,drift,0.008,,miss
+C00967,Kenya,email,5,cobalt,0.1,,miss
+C00967,Kenya,email,6,atlas,0.04,,miss
+C00797,Nigeria,email,1,beacon,0.0,,miss
+C00797,Nigeria,email,2,forge,0.0,,miss
+C00797,Nigeria,email,3,ember,0.0,,miss
+C00797,Nigeria,email,4,drift,0.008,,miss
+C00797,Nigeria,email,5,cobalt,0.104,invalid,invalid
+C00797,Nigeria,email,6,atlas,0.04,,miss
+C00697,South Africa,email,1,beacon,0.0,,miss
+C00697,South Africa,email,2,forge,0.0,,miss
+C00697,South Africa,email,3,ember,0.054,valid,hit
+C00861,Ghana,email,1,beacon,0.0,,miss
+C00861,Ghana,email,2,forge,0.0,,miss
+C00861,Ghana,email,3,ember,0.054,valid,hit
+C00855,Kenya,email,1,beacon,0.0,,miss
+C00855,Kenya,email,2,forge,0.0,,miss
+C00855,Kenya,email,3,ember,0.054,invalid,invalid
+C00855,Kenya,email,4,drift,0.008,,miss
+C00855,Kenya,email,5,cobalt,0.1,,miss
+C00855,Kenya,email,6,atlas,0.04,,miss
+C00226,Nigeria,email,1,beacon,0.0,,miss
+C00226,Nigeria,email,2,forge,0.0,,miss
+C00226,Nigeria,email,3,ember,0.0,,miss
+C00226,Nigeria,email,4,drift,0.008,,miss
+C00226,Nigeria,email,5,cobalt,0.1,,miss
+C00226,Nigeria,email,6,atlas,0.04,,miss
+C00082,Kenya,email,1,beacon,0.0,,miss
+C00082,Kenya,email,2,forge,0.0,,miss
+C00082,Kenya,email,3,ember,0.054,valid,hit
+C00847,South Africa,email,1,beacon,0.0,,miss
+C00847,South Africa,email,2,forge,0.0,,miss
+C00847,South Africa,email,3,ember,0.0,,miss
+C00847,South Africa,email,4,drift,0.008,,miss
+C00847,South Africa,email,5,cobalt,0.1,,miss
+C00847,South Africa,email,6,atlas,0.04,,miss
+C00181,Kenya,email,1,beacon,0.0,,miss
+C00181,Kenya,email,2,forge,0.034,valid,hit
+C01186,Nigeria,email,1,beacon,0.024,valid,hit
+C00224,Ghana,email,1,beacon,0.0,,miss
+C00224,Ghana,email,2,forge,0.0,,miss
+C00224,Ghana,email,3,ember,0.0,,miss
+C00224,Ghana,email,4,drift,0.008,,miss
+C00224,Ghana,email,5,cobalt,0.104,valid,hit
+C00243,Nigeria,email,1,beacon,0.024,invalid,invalid
+C00243,Nigeria,email,2,forge,0.0,,miss
+C00243,Nigeria,email,3,ember,0.0,,miss
+C00243,Nigeria,email,4,drift,0.008,,miss
+C00243,Nigeria,email,5,cobalt,0.1,,miss
+C00243,Nigeria,email,6,atlas,0.04,,miss
+C00760,Kenya,email,1,beacon,0.024,catch_all,catch_all
+C00247,Nigeria,email,1,beacon,0.0,,miss
+C00247,Nigeria,email,2,forge,0.0,,miss
+C00247,Nigeria,email,3,ember,0.054,valid,hit
+C00679,Ghana,email,1,beacon,0.0,,miss
+C00679,Ghana,email,2,forge,0.0,,miss
+C00679,Ghana,email,3,ember,0.0,,miss
+C00679,Ghana,email,4,drift,0.008,,miss
+C00679,Ghana,email,5,cobalt,0.104,valid,hit
+C00796,Nigeria,email,1,beacon,0.0,,miss
+C00796,Nigeria,email,2,forge,0.0,,miss
+C00796,Nigeria,email,3,ember,0.054,valid,hit
+C00779,South Africa,email,1,beacon,0.0,,miss
+C00779,South Africa,email,2,forge,0.0,,miss
+C00779,South Africa,email,3,ember,0.054,valid,hit
+C00159,Kenya,email,1,beacon,0.0,,miss
+C00159,Kenya,email,2,forge,0.034,invalid,invalid
+C00159,Kenya,email,3,ember,0.0,,miss
+C00159,Kenya,email,4,drift,0.012,valid,hit
+C00383,Kenya,email,1,beacon,0.0,,miss
+C00383,Kenya,email,2,forge,0.0,,miss
+C00383,Kenya,email,3,ember,0.0,,miss
+C00383,Kenya,email,4,drift,0.008,,miss
+C00383,Kenya,email,5,cobalt,0.1,,miss
+C00383,Kenya,email,6,atlas,0.044,valid,hit
+C00798,Nigeria,email,1,beacon,0.024,valid,hit
+C00212,Kenya,email,1,beacon,0.024,invalid,invalid
+C00212,Kenya,email,2,forge,0.034,valid,hit
+C01107,Ghana,email,1,beacon,0.0,,miss
+C01107,Ghana,email,2,forge,0.0,,miss
+C01107,Ghana,email,3,ember,0.054,catch_all,catch_all
+C01030,South Africa,email,1,beacon,0.0,,miss
+C01030,South Africa,email,2,forge,0.0,,miss
+C01030,South Africa,email,3,ember,0.0,,miss
+C01030,South Africa,email,4,drift,0.012,invalid,invalid
+C01030,South Africa,email,5,cobalt,0.104,valid,hit
+C00808,Ghana,email,1,beacon,0.0,,miss
+C00808,Ghana,email,2,forge,0.0,,miss
+C00808,Ghana,email,3,ember,0.054,valid,hit
+C00808,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00305,Kenya,email,1,beacon,0.0,,miss
+C00305,Kenya,email,2,forge,0.0,,miss
+C00305,Kenya,email,3,ember,0.0,,miss
+C00305,Kenya,email,4,drift,0.008,,miss
+C00305,Kenya,email,5,cobalt,0.104,valid,hit
+C00859,Kenya,email,1,beacon,0.0,,miss
+C00859,Kenya,email,2,forge,0.0,,miss
+C00859,Kenya,email,3,ember,0.054,valid,hit
+C00257,Kenya,email,1,beacon,0.024,valid,hit
+C00257,Kenya,phone,1,savanna_tel,0.0,,miss
+C00257,Kenya,phone,2,orbit_tel,0.0,,miss
+C00257,Kenya,phone,3,relay_tel,0.13,live,hit
+C00356,Ghana,email,1,beacon,0.0,,miss
+C00356,Ghana,email,2,forge,0.0,,miss
+C00356,Ghana,email,3,ember,0.0,,miss
+C00356,Ghana,email,4,drift,0.008,,miss
+C00356,Ghana,email,5,cobalt,0.104,valid,hit
+C00358,Ghana,email,1,beacon,0.0,,miss
+C00358,Ghana,email,2,forge,0.0,,miss
+C00358,Ghana,email,3,ember,0.054,valid,hit
+C00777,Nigeria,email,1,beacon,0.0,,miss
+C00777,Nigeria,email,2,forge,0.0,,miss
+C00777,Nigeria,email,3,ember,0.054,valid,hit
+C01165,Nigeria,email,1,beacon,0.0,,miss
+C01165,Nigeria,email,2,forge,0.0,,miss
+C01165,Nigeria,email,3,ember,0.0,,miss
+C01165,Nigeria,email,4,drift,0.008,,miss
+C01165,Nigeria,email,5,cobalt,0.104,valid,hit
+C01165,Nigeria,phone,1,savanna_tel,0.0,,miss
+C01165,Nigeria,phone,2,orbit_tel,0.0,,miss
+C01165,Nigeria,phone,3,relay_tel,0.12,,miss
+C00807,Ghana,email,1,beacon,0.024,valid,hit
+C00807,Ghana,phone,1,savanna_tel,0.16,live,hit
+C00165,Ghana,email,1,beacon,0.0,,miss
+C00165,Ghana,email,2,forge,0.0,,miss
+C00165,Ghana,email,3,ember,0.0,,miss
+C00165,Ghana,email,4,drift,0.008,,miss
+C00165,Ghana,email,5,cobalt,0.1,,miss
+C00165,Ghana,email,6,atlas,0.04,,miss
+C01075,Kenya,email,1,beacon,0.0,,miss
+C01075,Kenya,email,2,forge,0.0,,miss
+C01075,Kenya,email,3,ember,0.054,valid,hit
+C00689,Nigeria,email,1,beacon,0.0,,miss
+C00689,Nigeria,email,2,forge,0.0,,miss
+C00689,Nigeria,email,3,ember,0.0,,miss
+C00689,Nigeria,email,4,drift,0.008,,miss
+C00689,Nigeria,email,5,cobalt,0.104,valid,hit
+C00992,Kenya,email,1,beacon,0.0,,miss
+C00992,Kenya,email,2,forge,0.0,,miss
+C00992,Kenya,email,3,ember,0.054,invalid,invalid
+C00992,Kenya,email,4,drift,0.008,,miss
+C00992,Kenya,email,5,cobalt,0.1,,miss
+C00992,Kenya,email,6,atlas,0.04,,miss
+C01148,Kenya,email,1,beacon,0.0,,miss
+C01148,Kenya,email,2,forge,0.0,,miss
+C01148,Kenya,email,3,ember,0.0,,miss
+C01148,Kenya,email,4,drift,0.008,,miss
+C01148,Kenya,email,5,cobalt,0.104,valid,hit
+C00509,Ghana,email,1,beacon,0.0,,miss
+C00509,Ghana,email,2,forge,0.0,,miss
+C00509,Ghana,email,3,ember,0.0,,miss
+C00509,Ghana,email,4,drift,0.008,,miss
+C00509,Ghana,email,5,cobalt,0.104,valid,hit
+C00415,Kenya,email,1,beacon,0.024,valid,hit
+C00415,Kenya,phone,1,savanna_tel,0.16,live,hit
+C00639,Nigeria,email,1,beacon,0.0,,miss
+C00639,Nigeria,email,2,forge,0.034,valid,hit
+C01088,Nigeria,email,1,beacon,0.0,,miss
+C01088,Nigeria,email,2,forge,0.034,valid,hit
+C01086,Ghana,email,1,beacon,0.0,,miss
+C01086,Ghana,email,2,forge,0.0,,miss
+C01086,Ghana,email,3,ember,0.0,,miss
+C01086,Ghana,email,4,drift,0.008,,miss
+C01086,Ghana,email,5,cobalt,0.1,,miss
+C01086,Ghana,email,6,atlas,0.04,,miss
+C00250,Kenya,email,1,beacon,0.0,,miss
+C00250,Kenya,email,2,forge,0.0,,miss
+C00250,Kenya,email,3,ember,0.054,valid,hit
+C01125,Ghana,email,1,beacon,0.0,,miss
+C01125,Ghana,email,2,forge,0.0,,miss
+C01125,Ghana,email,3,ember,0.0,,miss
+C01125,Ghana,email,4,drift,0.008,,miss
+C01125,Ghana,email,5,cobalt,0.104,valid,hit
+C00244,Nigeria,email,1,beacon,0.0,,miss
+C00244,Nigeria,email,2,forge,0.0,,miss
+C00244,Nigeria,email,3,ember,0.0,,miss
+C00244,Nigeria,email,4,drift,0.008,,miss
+C00244,Nigeria,email,5,cobalt,0.104,valid,hit
+C00377,Nigeria,email,1,beacon,0.024,valid,hit
+C00377,Nigeria,phone,1,savanna_tel,0.16,live,hit
+C01173,Kenya,email,1,beacon,0.0,,miss
+C01173,Kenya,email,2,forge,0.0,,miss
+C01173,Kenya,email,3,ember,0.054,valid,hit
+C01072,Nigeria,email,1,beacon,0.024,valid,hit
+C00063,Nigeria,email,1,beacon,0.0,,miss
+C00063,Nigeria,email,2,forge,0.0,,miss
+C00063,Nigeria,email,3,ember,0.0,,miss
+C00063,Nigeria,email,4,drift,0.012,valid,hit
+C00063,Nigeria,phone,1,savanna_tel,0.16,live,hit
+C00102,Nigeria,email,1,beacon,0.0,,miss
+C00102,Nigeria,email,2,forge,0.0,,miss
+C00102,Nigeria,email,3,ember,0.0,,miss
+C00102,Nigeria,email,4,drift,0.008,,miss
+C00102,Nigeria,email,5,cobalt,0.1,,miss
+C00102,Nigeria,email,6,atlas,0.04,,miss
+C00272,Kenya,email,1,beacon,0.0,,miss
+C00272,Kenya,email,2,forge,0.0,,miss
+C00272,Kenya,email,3,ember,0.0,,miss
+C00272,Kenya,email,4,drift,0.008,,miss
+C00272,Kenya,email,5,cobalt,0.1,,miss
+C00272,Kenya,email,6,atlas,0.04,,miss
+C00345,Ghana,email,1,beacon,0.0,,miss
+C00345,Ghana,email,2,forge,0.0,,miss
+C00345,Ghana,email,3,ember,0.054,valid,hit
+C00179,Ghana,email,1,beacon,0.0,,miss
+C00179,Ghana,email,2,forge,0.0,,miss
+C00179,Ghana,email,3,ember,0.054,valid,hit
+C00282,South Africa,email,1,beacon,0.0,,miss
+C00282,South Africa,email,2,forge,0.0,,miss
+C00282,South Africa,email,3,ember,0.054,valid,hit
+C00069,Ghana,email,1,beacon,0.0,,miss
+C00069,Ghana,email,2,forge,0.0,,miss
+C00069,Ghana,email,3,ember,0.054,valid,hit
+C00899,South Africa,email,1,beacon,0.0,,miss
+C00899,South Africa,email,2,forge,0.0,,miss
+C00899,South Africa,email,3,ember,0.0,,miss
+C00899,South Africa,email,4,drift,0.008,,miss
+C00899,South Africa,email,5,cobalt,0.104,catch_all,catch_all
+C00286,Kenya,email,1,beacon,0.024,valid,hit
+C00125,Nigeria,email,1,beacon,0.0,,miss
+C00125,Nigeria,email,2,forge,0.0,,miss
+C00125,Nigeria,email,3,ember,0.0,,miss
+C00125,Nigeria,email,4,drift,0.008,,miss
+C00125,Nigeria,email,5,cobalt,0.104,valid,hit
+C01146,Ghana,email,1,beacon,0.0,,miss
+C01146,Ghana,email,2,forge,0.034,valid,hit
+C00489,Kenya,email,1,beacon,0.0,,miss
+C00489,Kenya,email,2,forge,0.0,,miss
+C00489,Kenya,email,3,ember,0.054,valid,hit
+C01029,South Africa,email,1,beacon,0.0,,miss
+C01029,South Africa,email,2,forge,0.0,,miss
+C01029,South Africa,email,3,ember,0.054,invalid,invalid
+C01029,South Africa,email,4,drift,0.008,,miss
+C01029,South Africa,email,5,cobalt,0.104,valid,hit
+C01167,Nigeria,email,1,beacon,0.0,,miss
+C01167,Nigeria,email,2,forge,0.0,,miss
+C01167,Nigeria,email,3,ember,0.054,valid,hit
+C01167,Nigeria,phone,1,savanna_tel,0.0,,miss
+C01167,Nigeria,phone,2,orbit_tel,0.0,,miss
+C01167,Nigeria,phone,3,relay_tel,0.12,,miss
+C00651,South Africa,email,1,beacon,0.0,,miss
+C00651,South Africa,email,2,forge,0.0,,miss
+C00651,South Africa,email,3,ember,0.054,valid,hit
+C00252,Ghana,email,1,beacon,0.0,,miss
+C00252,Ghana,email,2,forge,0.0,,miss
+C00252,Ghana,email,3,ember,0.054,valid,hit
+C00006,Ghana,email,1,beacon,0.0,,miss
+C00006,Ghana,email,2,forge,0.034,valid,hit
+C00690,Nigeria,email,1,beacon,0.0,,miss
+C00690,Nigeria,email,2,forge,0.034,valid,hit
+C00860,Kenya,email,1,beacon,0.0,,miss
+C00860,Kenya,email,2,forge,0.0,,miss
+C00860,Kenya,email,3,ember,0.0,,miss
+C00860,Kenya,email,4,drift,0.012,valid,hit
+C00900,South Africa,email,1,beacon,0.0,,miss
+C00900,South Africa,email,2,forge,0.03,,suppressed
+C00973,South Africa,email,1,beacon,0.0,,miss
+C00973,South Africa,email,2,forge,0.0,,miss
+C00973,South Africa,email,3,ember,0.0,,miss
+C00973,South Africa,email,4,drift,0.008,,miss
+C00973,South Africa,email,5,cobalt,0.1,,miss
+C00973,South Africa,email,6,atlas,0.04,,miss
+C00299,Ghana,email,1,beacon,0.0,,miss
+C00299,Ghana,email,2,forge,0.0,,miss
+C00299,Ghana,email,3,ember,0.054,valid,hit
+C00241,Kenya,email,1,beacon,0.024,catch_all,catch_all
+C00279,Nigeria,email,1,beacon,0.0,,miss
+C00279,Nigeria,email,2,forge,0.0,,miss
+C00279,Nigeria,email,3,ember,0.054,valid,hit
+C00611,South Africa,email,1,beacon,0.0,,miss
+C00611,South Africa,email,2,forge,0.0,,miss
+C00611,South Africa,email,3,ember,0.0,,miss
+C00611,South Africa,email,4,drift,0.008,,miss
+C00611,South Africa,email,5,cobalt,0.104,valid,hit
+C01037,Ghana,email,1,beacon,0.024,catch_all,catch_all
+C00870,Nigeria,email,1,beacon,0.0,,miss
+C00870,Nigeria,email,2,forge,0.0,,miss
+C00870,Nigeria,email,3,ember,0.054,valid,hit
+C00510,Ghana,email,1,beacon,0.0,,miss
+C00510,Ghana,email,2,forge,0.0,,miss
+C00510,Ghana,email,3,ember,0.054,valid,hit
+C01016,Nigeria,email,1,beacon,0.0,,miss
+C01016,Nigeria,email,2,forge,0.0,,miss
+C01016,Nigeria,email,3,ember,0.054,valid,hit
+C00009,Kenya,email,1,beacon,0.0,,miss
+C00009,Kenya,email,2,forge,0.0,,miss
+C00009,Kenya,email,3,ember,0.054,valid,hit
+C00239,Nigeria,email,1,beacon,0.0,,miss
+C00239,Nigeria,email,2,forge,0.0,,miss
+C00239,Nigeria,email,3,ember,0.0,,miss
+C00239,Nigeria,email,4,drift,0.008,,miss
+C00239,Nigeria,email,5,cobalt,0.1,,miss
+C00239,Nigeria,email,6,atlas,0.04,,miss
+C00055,Kenya,email,1,beacon,0.0,,miss
+C00055,Kenya,email,2,forge,0.0,,miss
+C00055,Kenya,email,3,ember,0.0,,miss
+C00055,Kenya,email,4,drift,0.012,valid,hit
+C00519,Ghana,email,1,beacon,0.0,,miss
+C00519,Ghana,email,2,forge,0.0,,miss
+C00519,Ghana,email,3,ember,0.054,valid,hit
+C00519,Ghana,phone,1,savanna_tel,0.0,,miss
+C00519,Ghana,phone,2,orbit_tel,0.0,,miss
+C00519,Ghana,phone,3,relay_tel,0.12,,miss
+C00541,Kenya,email,1,beacon,0.0,,miss
+C00541,Kenya,email,2,forge,0.0,,miss
+C00541,Kenya,email,3,ember,0.054,valid,hit
+C00694,Ghana,email,1,beacon,0.024,valid,hit
+C00357,Ghana,email,1,beacon,0.0,,miss
+C00357,Ghana,email,2,forge,0.0,,miss
+C00357,Ghana,email,3,ember,0.0,,miss
+C00357,Ghana,email,4,drift,0.008,,miss
+C00357,Ghana,email,5,cobalt,0.1,,miss
+C00357,Ghana,email,6,atlas,0.04,,miss
+C00741,Nigeria,email,1,beacon,0.0,,miss
+C00741,Nigeria,email,2,forge,0.0,,miss
+C00741,Nigeria,email,3,ember,0.054,invalid,invalid
+C00741,Nigeria,email,4,drift,0.008,,miss
+C00741,Nigeria,email,5,cobalt,0.1,,miss
+C00741,Nigeria,email,6,atlas,0.04,,miss
+C00198,US,email,1,beacon,0.0,,miss
+C00198,US,email,2,forge,0.034,valid,hit
+C00198,US,phone,1,savanna_tel,0.0,,miss
+C00198,US,phone,2,orbit_tel,0.26,live,hit
+C00553,EU,email,1,beacon,0.024,valid,hit
+C00556,EU,email,1,beacon,0.024,valid,hit
+C00176,US,email,1,beacon,0.0,,miss
+C00176,US,email,2,forge,0.034,valid,hit
+C00627,EU,email,1,beacon,0.024,valid,hit
+C01237,US,email,1,beacon,0.0,,miss
+C01237,US,email,2,forge,0.0,,miss
+C01237,US,email,3,drift,0.008,,miss
+C01237,US,email,4,ember,0.0,,miss
+C01237,US,email,5,atlas,0.04,,miss
+C01237,US,email,6,cobalt,0.1,,miss
+C01197,EU,email,1,beacon,0.024,invalid,invalid
+C01197,EU,email,2,forge,0.0,,miss
+C01197,EU,email,3,drift,0.008,,miss
+C01197,EU,email,4,ember,0.0,,miss
+C01197,EU,email,5,atlas,0.044,valid,hit
+C00589,UK,email,1,beacon,0.0,,miss
+C00589,UK,email,2,forge,0.0,,miss
+C00589,UK,email,3,drift,0.008,,miss
+C00589,UK,email,4,ember,0.0,,miss
+C00589,UK,email,5,atlas,0.04,,miss
+C00589,UK,email,6,cobalt,0.104,valid,hit
+C00926,UK,email,1,beacon,0.024,valid,hit
+C00016,EU,email,1,beacon,0.024,valid,hit
+C00183,UK,email,1,beacon,0.024,valid,hit
+C00183,UK,phone,1,savanna_tel,0.0,,miss
+C00183,UK,phone,2,orbit_tel,0.0,,miss
+C00183,UK,phone,3,relay_tel,0.12,,miss
+C01070,UK,email,1,beacon,0.0,,miss
+C01070,UK,email,2,forge,0.0,,miss
+C01070,UK,email,3,drift,0.008,,miss
+C01070,UK,email,4,ember,0.0,,miss
+C01070,UK,email,5,atlas,0.04,,miss
+C01070,UK,email,6,cobalt,0.1,,miss
+C00667,EU,email,1,beacon,0.024,valid,hit
+C00072,UK,email,1,beacon,0.024,valid,hit
+C00381,US,email,1,beacon,0.0,,miss
+C00381,US,email,2,forge,0.034,valid,hit
+C00099,EU,email,1,beacon,0.0,,miss
+C00099,EU,email,2,forge,0.0,,miss
+C00099,EU,email,3,drift,0.008,,miss
+C00099,EU,email,4,ember,0.054,valid,hit
+C00918,UK,email,1,beacon,0.0,,miss
+C00918,UK,email,2,forge,0.0,,miss
+C00918,UK,email,3,drift,0.008,,miss
+C00918,UK,email,4,ember,0.0,,miss
+C00918,UK,email,5,atlas,0.044,valid,hit
+C00582,US,email,1,beacon,0.0,,miss
+C00582,US,email,2,forge,0.0,,miss
+C00582,US,email,3,drift,0.008,,miss
+C00582,US,email,4,ember,0.0,,miss
+C00582,US,email,5,atlas,0.04,,miss
+C00582,US,email,6,cobalt,0.1,,miss
+C01044,UK,email,1,beacon,0.0,,miss
+C01044,UK,email,2,forge,0.034,catch_all,catch_all
+C00156,US,email,1,beacon,0.024,invalid,invalid
+C00156,US,email,2,forge,0.0,,miss
+C00156,US,email,3,drift,0.012,invalid,invalid
+C00156,US,email,4,ember,0.0,,miss
+C00156,US,email,5,atlas,0.044,valid,hit
+C00253,US,email,1,beacon,0.0,,miss
+C00253,US,email,2,forge,0.0,,miss
+C00253,US,email,3,drift,0.008,,miss
+C00253,US,email,4,ember,0.0,,miss
+C00253,US,email,5,atlas,0.044,valid,hit
+C00602,US,email,1,beacon,0.024,invalid,invalid
+C00602,US,email,2,forge,0.034,valid,hit
+C00867,EU,email,1,beacon,0.024,valid,hit
+C00601,US,email,1,beacon,0.0,,miss
+C00601,US,email,2,forge,0.0,,miss
+C00601,US,email,3,drift,0.008,,miss
+C00601,US,email,4,ember,0.0,,miss
+C00601,US,email,5,atlas,0.04,,miss
+C00601,US,email,6,cobalt,0.104,valid,hit
+C01049,UK,email,1,beacon,0.0,,miss
+C01049,UK,email,2,forge,0.0,,miss
+C01049,UK,email,3,drift,0.012,valid,hit
+C01213,UK,email,1,beacon,0.0,,miss
+C01213,UK,email,2,forge,0.034,catch_all,catch_all
+C00030,US,email,1,beacon,0.024,valid,hit
+C00030,US,phone,1,savanna_tel,0.0,,miss
+C00030,US,phone,2,orbit_tel,0.26,live,hit
+C00054,EU,email,1,beacon,0.024,catch_all,catch_all
+C00315,UK,email,1,beacon,0.0,,miss
+C00315,UK,email,2,forge,0.0,,miss
+C00315,UK,email,3,drift,0.008,,miss
+C00315,UK,email,4,ember,0.0,,miss
+C00315,UK,email,5,atlas,0.044,valid,hit
+C00051,UK,email,1,beacon,0.0,,miss
+C00051,UK,email,2,forge,0.0,,miss
+C00051,UK,email,3,drift,0.008,,miss
+C00051,UK,email,4,ember,0.054,valid,hit
+C00514,UK,email,1,beacon,0.0,,miss
+C00514,UK,email,2,forge,0.0,,miss
+C00514,UK,email,3,drift,0.008,,miss
+C00514,UK,email,4,ember,0.0,,miss
+C00514,UK,email,5,atlas,0.044,invalid,invalid
+C00514,UK,email,6,cobalt,0.104,valid,hit
+C00514,UK,phone,1,savanna_tel,0.0,,miss
+C00514,UK,phone,2,orbit_tel,0.26,dead,dead
+C00514,UK,phone,3,relay_tel,0.12,,miss
+C00964,UK,email,1,beacon,0.0,,miss
+C00964,UK,email,2,forge,0.0,,miss
+C00964,UK,email,3,drift,0.008,,miss
+C00964,UK,email,4,ember,0.054,valid,hit
+C00660,EU,email,1,beacon,0.024,valid,hit
+C01241,US,email,1,beacon,0.0,,miss
+C01241,US,email,2,forge,0.0,,miss
+C01241,US,email,3,drift,0.008,,miss
+C01241,US,email,4,ember,0.0,,miss
+C01241,US,email,5,atlas,0.044,catch_all,catch_all
+C00879,UK,email,1,beacon,0.0,,miss
+C00879,UK,email,2,forge,0.0,,miss
+C00879,UK,email,3,drift,0.008,,miss
+C00879,UK,email,4,ember,0.0,,miss
+C00879,UK,email,5,atlas,0.044,catch_all,catch_all
+C00143,US,email,1,beacon,0.0,,miss
+C00143,US,email,2,forge,0.0,,miss
+C00143,US,email,3,drift,0.008,,miss
+C00143,US,email,4,ember,0.0,,miss
+C00143,US,email,5,atlas,0.04,,miss
+C00143,US,email,6,cobalt,0.1,,miss
+C00143,US,phone,1,savanna_tel,0.0,,miss
+C00143,US,phone,2,orbit_tel,0.0,,miss
+C00143,US,phone,3,relay_tel,0.12,,miss
+C00426,EU,email,1,beacon,0.024,invalid,invalid
+C00426,EU,email,2,forge,0.034,valid,hit
+C00864,US,email,1,beacon,0.0,,miss
+C00864,US,email,2,forge,0.034,catch_all,catch_all
+C00277,EU,email,1,beacon,0.0,,miss
+C00277,EU,email,2,forge,0.0,,miss
+C00277,EU,email,3,drift,0.008,,miss
+C00277,EU,email,4,ember,0.0,,miss
+C00277,EU,email,5,atlas,0.04,,miss
+C00277,EU,email,6,cobalt,0.1,,miss
+C00124,UK,email,1,beacon,0.024,invalid,invalid
+C00124,UK,email,2,forge,0.0,,miss
+C00124,UK,email,3,drift,0.012,valid,hit
+C01021,US,email,1,beacon,0.0,,miss
+C01021,US,email,2,forge,0.0,,miss
+C01021,US,email,3,drift,0.012,valid,hit
+C00629,EU,email,1,beacon,0.0,,miss
+C00629,EU,email,2,forge,0.034,valid,hit
+C00800,US,email,1,beacon,0.024,valid,hit
+C00987,UK,email,1,beacon,0.0,,miss
+C00987,UK,email,2,forge,0.0,,miss
+C00987,UK,email,3,drift,0.008,,miss
+C00987,UK,email,4,ember,0.054,catch_all,catch_all
+C00331,EU,email,1,beacon,0.024,invalid,invalid
+C00331,EU,email,2,forge,0.034,valid,hit
+C00482,US,email,1,beacon,0.0,,miss
+C00482,US,email,2,forge,0.0,,miss
+C00482,US,email,3,drift,0.008,,miss
+C00482,US,email,4,ember,0.0,,miss
+C00482,US,email,5,atlas,0.04,,miss
+C00482,US,email,6,cobalt,0.1,,miss
+C00193,US,email,1,beacon,0.024,catch_all,catch_all
+C01066,EU,email,1,beacon,0.0,,miss
+C01066,EU,email,2,forge,0.034,invalid,invalid
+C01066,EU,email,3,drift,0.008,,miss
+C01066,EU,email,4,ember,0.0,,miss
+C01066,EU,email,5,atlas,0.04,,miss
+C01066,EU,email,6,cobalt,0.1,,miss
+C00978,UK,email,1,beacon,0.0,,miss
+C00978,UK,email,2,forge,0.0,,miss
+C00978,UK,email,3,drift,0.008,,miss
+C00978,UK,email,4,ember,0.0,,miss
+C00978,UK,email,5,atlas,0.04,,miss
+C00978,UK,email,6,cobalt,0.104,valid,hit
+C01042,US,email,1,beacon,0.0,,miss
+C01042,US,email,2,forge,0.0,,miss
+C01042,US,email,3,drift,0.008,,miss
+C01042,US,email,4,ember,0.0,,miss
+C01042,US,email,5,atlas,0.04,,miss
+C01042,US,email,6,cobalt,0.104,valid,hit
+C00229,EU,email,1,beacon,0.0,,miss
+C00229,EU,email,2,forge,0.0,,miss
+C00229,EU,email,3,drift,0.012,valid,hit
+C01122,US,email,1,beacon,0.0,,miss
+C01122,US,email,2,forge,0.034,valid,hit
+C00191,US,email,1,beacon,0.0,,miss
+C00191,US,email,2,forge,0.0,,miss
+C00191,US,email,3,drift,0.008,,miss
+C00191,US,email,4,ember,0.0,,miss
+C00191,US,email,5,atlas,0.04,,miss
+C00191,US,email,6,cobalt,0.1,,miss
+C00771,US,email,1,beacon,0.0,,miss
+C00771,US,email,2,forge,0.034,valid,hit
+C01205,US,email,1,beacon,0.024,valid,hit
+C01211,US,email,1,beacon,0.024,valid,hit
+C00310,UK,email,1,beacon,0.0,,miss
+C00310,UK,email,2,forge,0.0,,miss
+C00310,UK,email,3,drift,0.008,,miss
+C00310,UK,email,4,ember,0.0,,miss
+C00310,UK,email,5,atlas,0.04,,miss
+C00310,UK,email,6,cobalt,0.104,catch_all,catch_all
+C00362,US,email,1,beacon,0.0,,miss
+C00362,US,email,2,forge,0.0,,miss
+C00362,US,email,3,drift,0.008,,miss
+C00362,US,email,4,ember,0.0,,miss
+C00362,US,email,5,atlas,0.04,,miss
+C00362,US,email,6,cobalt,0.104,valid,hit
+C00461,UK,email,1,beacon,0.0,,miss
+C00461,UK,email,2,forge,0.0,,miss
+C00461,UK,email,3,drift,0.008,,miss
+C00461,UK,email,4,ember,0.0,,miss
+C00461,UK,email,5,atlas,0.04,,miss
+C00461,UK,email,6,cobalt,0.1,,miss
+C00168,EU,email,1,beacon,0.0,,miss
+C00168,EU,email,2,forge,0.0,,miss
+C00168,EU,email,3,drift,0.012,invalid,invalid
+C00168,EU,email,4,ember,0.0,,miss
+C00168,EU,email,5,atlas,0.044,valid,hit
+C01121,US,email,1,beacon,0.024,valid,hit
+C00103,EU,email,1,beacon,0.024,invalid,invalid
+C00103,EU,email,2,forge,0.034,valid,hit
+C00103,EU,phone,1,savanna_tel,0.0,,miss
+C00103,EU,phone,2,orbit_tel,0.26,dead,dead
+C00103,EU,phone,3,relay_tel,0.12,,miss
+C00852,US,email,1,beacon,0.024,valid,hit
+C01178,US,email,1,beacon,0.0,,miss
+C01178,US,email,2,forge,0.0,,miss
+C01178,US,email,3,drift,0.008,,miss
+C01178,US,email,4,ember,0.0,,miss
+C01178,US,email,5,atlas,0.044,valid,hit
+C01178,US,phone,1,savanna_tel,0.0,,miss
+C01178,US,phone,2,orbit_tel,0.0,,miss
+C01178,US,phone,3,relay_tel,0.12,,miss
+C00811,US,email,1,beacon,0.0,,miss
+C00811,US,email,2,forge,0.0,,miss
+C00811,US,email,3,drift,0.012,valid,hit
+C01027,EU,email,1,beacon,0.0,,miss
+C01027,EU,email,2,forge,0.034,catch_all,catch_all
+C00274,US,email,1,beacon,0.0,,miss
+C00274,US,email,2,forge,0.0,,miss
+C00274,US,email,3,drift,0.012,valid,hit
+C00274,US,phone,1,savanna_tel,0.0,,miss
+C00274,US,phone,2,orbit_tel,0.0,,miss
+C00274,US,phone,3,relay_tel,0.12,,miss
+C00724,US,email,1,beacon,0.0,,miss
+C00724,US,email,2,forge,0.0,,miss
+C00724,US,email,3,drift,0.012,catch_all,catch_all
+C00325,UK,email,1,beacon,0.0,,miss
+C00325,UK,email,2,forge,0.0,,miss
+C00325,UK,email,3,drift,0.012,valid,hit
+C00314,EU,email,1,beacon,0.0,,miss
+C00314,EU,email,2,forge,0.0,,miss
+C00314,EU,email,3,drift,0.008,,miss
+C00314,EU,email,4,ember,0.0,,miss
+C00314,EU,email,5,atlas,0.044,valid,hit
+C00617,US,email,1,beacon,0.0,,miss
+C00617,US,email,2,forge,0.0,,miss
+C00617,US,email,3,drift,0.008,,miss
+C00617,US,email,4,ember,0.0,,miss
+C00617,US,email,5,atlas,0.044,valid,hit
+C00682,UK,email,1,beacon,0.0,,miss
+C00682,UK,email,2,forge,0.0,,miss
+C00682,UK,email,3,drift,0.008,,miss
+C00682,UK,email,4,ember,0.0,,miss
+C00682,UK,email,5,atlas,0.044,valid,hit
+C00504,UK,email,1,beacon,0.0,,miss
+C00504,UK,email,2,forge,0.034,valid,hit
+C00932,US,email,1,beacon,0.0,,miss
+C00932,US,email,2,forge,0.0,,miss
+C00932,US,email,3,drift,0.008,,miss
+C00932,US,email,4,ember,0.0,,miss
+C00932,US,email,5,atlas,0.044,valid,hit
+C01115,EU,email,1,beacon,0.0,,miss
+C01115,EU,email,2,forge,0.0,,miss
+C01115,EU,email,3,drift,0.008,,miss
+C01115,EU,email,4,ember,0.0,,miss
+C01115,EU,email,5,atlas,0.04,,miss
+C01115,EU,email,6,cobalt,0.104,valid,hit
+C00736,US,email,1,beacon,0.024,valid,hit
+C01054,UK,email,1,beacon,0.024,valid,hit
+C00931,US,email,1,beacon,0.024,valid,hit
+C00266,UK,email,1,beacon,0.024,invalid,invalid
+C00266,UK,email,2,forge,0.0,,miss
+C00266,UK,email,3,drift,0.008,,miss
+C00266,UK,email,4,ember,0.0,,miss
+C00266,UK,email,5,atlas,0.044,valid,hit
+C00007,EU,email,1,beacon,0.0,,miss
+C00007,EU,email,2,forge,0.034,valid,hit
+C00966,EU,email,1,beacon,0.024,valid,hit
+C01150,EU,email,1,beacon,0.0,,miss
+C01150,EU,email,2,forge,0.0,,miss
+C01150,EU,email,3,drift,0.008,,miss
+C01150,EU,email,4,ember,0.0,,miss
+C01150,EU,email,5,atlas,0.044,valid,hit
+C01150,EU,phone,1,savanna_tel,0.0,,miss
+C01150,EU,phone,2,orbit_tel,0.26,live,hit
+C00776,US,email,1,beacon,0.024,valid,hit
+C00681,UK,email,1,beacon,0.024,valid,hit
+C00735,US,email,1,beacon,0.024,valid,hit
+C00254,US,email,1,beacon,0.0,,miss
+C00254,US,email,2,forge,0.034,valid,hit
+C00546,UK,email,1,beacon,0.024,valid,hit
+C00953,UK,email,1,beacon,0.0,,miss
+C00953,UK,email,2,forge,0.034,valid,hit
+C00940,US,email,1,beacon,0.024,catch_all,catch_all
+C00140,US,email,1,beacon,0.024,valid,hit
+C01055,US,email,1,beacon,0.0,,miss
+C01055,US,email,2,forge,0.0,,miss
+C01055,US,email,3,drift,0.008,,miss
+C01055,US,email,4,ember,0.0,,miss
+C01055,US,email,5,atlas,0.04,,miss
+C01055,US,email,6,cobalt,0.104,valid,hit
+C00801,EU,email,1,beacon,0.024,valid,hit
+C00889,UK,email,1,beacon,0.0,,miss
+C00889,UK,email,2,forge,0.0,,miss
+C00889,UK,email,3,drift,0.008,,miss
+C00889,UK,email,4,ember,0.0,,miss
+C00889,UK,email,5,atlas,0.04,,miss
+C00889,UK,email,6,cobalt,0.1,,miss
+C00169,US,email,1,beacon,0.024,invalid,invalid
+C00169,US,email,2,forge,0.034,valid,hit
+C01113,UK,email,1,beacon,0.024,valid,hit
+C00429,US,email,1,beacon,0.0,,miss
+C00429,US,email,2,forge,0.0,,miss
+C00429,US,email,3,drift,0.008,,miss
+C00429,US,email,4,ember,0.0,,miss
+C00429,US,email,5,atlas,0.04,,miss
+C00429,US,email,6,cobalt,0.1,,miss
+C00525,US,email,1,beacon,0.024,valid,hit
+C00624,US,email,1,beacon,0.024,valid,hit
+C01032,US,email,1,beacon,0.0,,miss
+C01032,US,email,2,forge,0.0,,miss
+C01032,US,email,3,drift,0.008,,miss
+C01032,US,email,4,ember,0.0,,miss
+C01032,US,email,5,atlas,0.044,valid,hit
+C00352,US,email,1,beacon,0.0,,miss
+C00352,US,email,2,forge,0.034,valid,hit
+C01041,US,email,1,beacon,0.024,invalid,invalid
+C01041,US,email,2,forge,0.0,,miss
+C01041,US,email,3,drift,0.008,,miss
+C01041,US,email,4,ember,0.0,,miss
+C01041,US,email,5,atlas,0.04,,miss
+C01041,US,email,6,cobalt,0.1,,miss
+C00628,EU,email,1,beacon,0.0,,miss
+C00628,EU,email,2,forge,0.0,,miss
+C00628,EU,email,3,drift,0.008,,miss
+C00628,EU,email,4,ember,0.0,,miss
+C00628,EU,email,5,atlas,0.04,,miss
+C00628,EU,email,6,cobalt,0.1,,miss
+C00868,EU,email,1,beacon,0.0,,miss
+C00868,EU,email,2,forge,0.034,valid,hit
+C00018,US,email,1,beacon,0.024,invalid,invalid
+C00018,US,email,2,forge,0.0,,miss
+C00018,US,email,3,drift,0.008,,miss
+C00018,US,email,4,ember,0.0,,miss
+C00018,US,email,5,atlas,0.044,invalid,invalid
+C00018,US,email,6,cobalt,0.104,valid,hit
+C01157,EU,email,1,beacon,0.024,valid,hit
+C00119,UK,email,1,beacon,0.024,valid,hit
+C01078,EU,email,1,beacon,0.0,,miss
+C01078,EU,email,2,forge,0.0,,miss
+C01078,EU,email,3,drift,0.012,valid,hit
+C01200,US,email,1,beacon,0.0,,miss
+C01200,US,email,2,forge,0.0,,miss
+C01200,US,email,3,drift,0.008,,miss
+C01200,US,email,4,ember,0.0,,miss
+C01200,US,email,5,atlas,0.044,valid,hit
+C00060,UK,email,1,beacon,0.0,,miss
+C00060,UK,email,2,forge,0.0,,miss
+C00060,UK,email,3,drift,0.008,,miss
+C00060,UK,email,4,ember,0.0,,miss
+C00060,UK,email,5,atlas,0.04,,miss
+C00060,UK,email,6,cobalt,0.1,,miss
+C00052,UK,email,1,beacon,0.0,,miss
+C00052,UK,email,2,forge,0.0,,miss
+C00052,UK,email,3,drift,0.012,valid,hit
+C00068,US,email,1,beacon,0.0,,miss
+C00068,US,email,2,forge,0.0,,miss
+C00068,US,email,3,drift,0.008,,miss
+C00068,US,email,4,ember,0.0,,miss
+C00068,US,email,5,atlas,0.04,,miss
+C00068,US,email,6,cobalt,0.1,,miss
+C00483,UK,email,1,beacon,0.0,,miss
+C00483,UK,email,2,forge,0.0,,miss
+C00483,UK,email,3,drift,0.008,,miss
+C00483,UK,email,4,ember,0.0,,miss
+C00483,UK,email,5,atlas,0.044,valid,hit
+C01214,UK,email,1,beacon,0.0,,miss
+C01214,UK,email,2,forge,0.034,valid,hit
+C00382,US,email,1,beacon,0.02,,suppressed
+C00387,US,email,1,beacon,0.0,,miss
+C00387,US,email,2,forge,0.034,valid,hit
+C00478,EU,email,1,beacon,0.024,valid,hit
+C00144,US,email,1,beacon,0.024,valid,hit
+C00144,US,phone,1,savanna_tel,0.0,,miss
+C00144,US,phone,2,orbit_tel,0.26,live,hit
+C00524,UK,email,1,beacon,0.0,,miss
+C00524,UK,email,2,forge,0.0,,miss
+C00524,UK,email,3,drift,0.008,,miss
+C00524,UK,email,4,ember,0.0,,miss
+C00524,UK,email,5,atlas,0.04,,miss
+C00524,UK,email,6,cobalt,0.104,valid,hit
+C00524,UK,phone,1,savanna_tel,0.0,,miss
+C00524,UK,phone,2,orbit_tel,0.0,,miss
+C00524,UK,phone,3,relay_tel,0.13,live,hit
+C00554,EU,email,1,beacon,0.024,valid,hit
+C00506,UK,email,1,beacon,0.0,,miss
+C00506,UK,email,2,forge,0.034,valid,hit
+C00326,UK,email,1,beacon,0.0,,miss
+C00326,UK,email,2,forge,0.034,valid,hit
+C01082,EU,email,1,beacon,0.024,valid,hit
+C01040,EU,email,1,beacon,0.0,,miss
+C01040,EU,email,2,forge,0.0,,miss
+C01040,EU,email,3,drift,0.008,,miss
+C01040,EU,email,4,ember,0.0,,miss
+C01040,EU,email,5,atlas,0.04,,miss
+C01040,EU,email,6,cobalt,0.104,valid,hit
+C00783,US,email,1,beacon,0.024,invalid,invalid
+C00783,US,email,2,forge,0.034,valid,hit
+C01236,EU,email,1,beacon,0.0,,miss
+C01236,EU,email,2,forge,0.0,,miss
+C01236,EU,email,3,drift,0.008,,miss
+C01236,EU,email,4,ember,0.0,,miss
+C01236,EU,email,5,atlas,0.04,,miss
+C01236,EU,email,6,cobalt,0.1,,miss
+C00631,EU,email,1,beacon,0.0,,miss
+C00631,EU,email,2,forge,0.0,,miss
+C00631,EU,email,3,drift,0.008,,miss
+C00631,EU,email,4,ember,0.0,,miss
+C00631,EU,email,5,atlas,0.04,,miss
+C00631,EU,email,6,cobalt,0.104,catch_all,catch_all
+C01133,EU,email,1,beacon,0.024,invalid,invalid
+C01133,EU,email,2,forge,0.0,,miss
+C01133,EU,email,3,drift,0.008,,miss
+C01133,EU,email,4,ember,0.0,,miss
+C01133,EU,email,5,atlas,0.04,,miss
+C01133,EU,email,6,cobalt,0.104,invalid,invalid
+C01109,EU,email,1,beacon,0.0,,miss
+C01109,EU,email,2,forge,0.0,,miss
+C01109,EU,email,3,drift,0.012,valid,hit
+C00148,US,email,1,beacon,0.0,,miss
+C00148,US,email,2,forge,0.0,,miss
+C00148,US,email,3,drift,0.008,,miss
+C00148,US,email,4,ember,0.0,,miss
+C00148,US,email,5,atlas,0.04,,miss
+C00148,US,email,6,cobalt,0.1,,miss
+C00888,US,email,1,beacon,0.0,,miss
+C00888,US,email,2,forge,0.034,valid,hit
+C01118,EU,email,1,beacon,0.0,,miss
+C01118,EU,email,2,forge,0.0,,miss
+C01118,EU,email,3,drift,0.008,,miss
+C01118,EU,email,4,ember,0.0,,miss
+C01118,EU,email,5,atlas,0.044,valid,hit
+C00488,UK,email,1,beacon,0.024,catch_all,catch_all
+C00120,UK,email,1,beacon,0.0,,miss
+C00120,UK,email,2,forge,0.0,,miss
+C00120,UK,email,3,drift,0.008,,miss
+C00120,UK,email,4,ember,0.0,,miss
+C00120,UK,email,5,atlas,0.04,,miss
+C00120,UK,email,6,cobalt,0.104,valid,hit
+C00505,UK,email,1,beacon,0.024,valid,hit
+C00545,UK,email,1,beacon,0.0,,miss
+C00545,UK,email,2,forge,0.034,valid,hit
+C00687,US,email,1,beacon,0.0,,miss
+C00687,US,email,2,forge,0.0,,miss
+C00687,US,email,3,drift,0.012,valid,hit
+C01045,EU,email,1,beacon,0.0,,miss
+C01045,EU,email,2,forge,0.034,valid,hit
+C00825,EU,email,1,beacon,0.024,valid,hit
+C00825,EU,phone,1,savanna_tel,0.0,,miss
+C00825,EU,phone,2,orbit_tel,0.0,,miss
+C00825,EU,phone,3,relay_tel,0.13,live,hit
+C00457,US,email,1,beacon,0.0,,miss
+C00457,US,email,2,forge,0.034,valid,hit
+C00881,EU,email,1,beacon,0.024,valid,hit
+C00404,EU,email,1,beacon,0.0,,miss
+C00404,EU,email,2,forge,0.034,valid,hit
+C00170,US,email,1,beacon,0.0,,miss
+C00170,US,email,2,forge,0.0,,miss
+C00170,US,email,3,drift,0.008,,miss
+C00170,US,email,4,ember,0.0,,miss
+C00170,US,email,5,atlas,0.044,valid,hit
+C00523,UK,email,1,beacon,0.0,,miss
+C00523,UK,email,2,forge,0.034,valid,hit
+C00523,UK,phone,1,savanna_tel,0.0,,miss
+C00523,UK,phone,2,orbit_tel,0.26,live,hit
+C01043,UK,email,1,beacon,0.024,catch_all,catch_all
+C00599,EU,email,1,beacon,0.0,,miss
+C00599,EU,email,2,forge,0.0,,miss
+C00599,EU,email,3,drift,0.012,valid,hit
+C01001,EU,email,1,beacon,0.0,,miss
+C01001,EU,email,2,forge,0.0,,miss
+C01001,EU,email,3,drift,0.008,,miss
+C01001,EU,email,4,ember,0.0,,miss
+C01001,EU,email,5,atlas,0.044,valid,hit
+C01001,EU,phone,1,savanna_tel,0.0,,miss
+C01001,EU,phone,2,orbit_tel,0.26,live,hit
+C00462,UK,email,1,beacon,0.024,valid,hit
+C00184,UK,email,1,beacon,0.024,valid,hit
+C00184,UK,phone,1,savanna_tel,0.0,,miss
+C00184,UK,phone,2,orbit_tel,0.0,,miss
+C00184,UK,phone,3,relay_tel,0.12,,miss
+C00071,UK,email,1,beacon,0.0,,miss
+C00071,UK,email,2,forge,0.034,invalid,invalid
+C00071,UK,email,3,drift,0.008,,miss
+C00071,UK,email,4,ember,0.0,,miss
+C00071,UK,email,5,atlas,0.044,valid,hit
+C00076,US,email,1,beacon,0.0,,miss
+C00076,US,email,2,forge,0.034,valid,hit
+C00027,US,email,1,beacon,0.024,valid,hit
+C01158,EU,email,1,beacon,0.024,valid,hit
+C00598,UK,email,1,beacon,0.0,,miss
+C00598,UK,email,2,forge,0.034,valid,hit
+C00781,US,email,1,beacon,0.024,valid,hit
+C01002,EU,email,1,beacon,0.0,,miss
+C01002,EU,email,2,forge,0.0,,miss
+C01002,EU,email,3,drift,0.008,,miss
+C01002,EU,email,4,ember,0.0,,miss
+C01002,EU,email,5,atlas,0.04,,miss
+C01002,EU,email,6,cobalt,0.1,,miss
+C01002,EU,phone,1,savanna_tel,0.0,,miss
+C01002,EU,phone,2,orbit_tel,0.0,,miss
+C01002,EU,phone,3,relay_tel,0.12,,miss
+C00831,EU,email,1,beacon,0.0,,miss
+C00831,EU,email,2,forge,0.034,valid,hit
+C00155,US,email,1,beacon,0.024,invalid,invalid
+C00155,US,email,2,forge,0.0,,miss
+C00155,US,email,3,drift,0.008,,miss
+C00155,US,email,4,ember,0.0,,miss
+C00155,US,email,5,atlas,0.044,valid,hit
+C01223,UK,email,1,beacon,0.0,,miss
+C01223,UK,email,2,forge,0.0,,miss
+C01223,UK,email,3,drift,0.008,,miss
+C01223,UK,email,4,ember,0.0,,miss
+C01223,UK,email,5,atlas,0.044,valid,hit
+C00171,EU,email,1,beacon,0.0,,miss
+C00171,EU,email,2,forge,0.0,,miss
+C00171,EU,email,3,drift,0.008,,miss
+C00171,EU,email,4,ember,0.0,,miss
+C00171,EU,email,5,atlas,0.044,valid,hit
+C00491,US,email,1,beacon,0.024,catch_all,catch_all
+C00491,US,phone,1,savanna_tel,0.16,dead,dead
+C00491,US,phone,2,orbit_tel,0.0,,miss
+C00491,US,phone,3,relay_tel,0.12,,miss
+C00630,EU,email,1,beacon,0.0,,miss
+C00630,EU,email,2,forge,0.0,,miss
+C00630,EU,email,3,drift,0.008,,miss
+C00630,EU,email,4,ember,0.0,,miss
+C00630,EU,email,5,atlas,0.044,valid,hit
+C00141,UK,email,1,beacon,0.0,,miss
+C00141,UK,email,2,forge,0.0,,miss
+C00141,UK,email,3,drift,0.008,,miss
+C00141,UK,email,4,ember,0.0,,miss
+C00141,UK,email,5,atlas,0.044,valid,hit
+C00911,UK,email,1,beacon,0.024,valid,hit
+C00961,US,email,1,beacon,0.0,,miss
+C00961,US,email,2,forge,0.0,,miss
+C00961,US,email,3,drift,0.008,,miss
+C00961,US,email,4,ember,0.0,,miss
+C00961,US,email,5,atlas,0.04,,miss
+C00961,US,email,6,cobalt,0.1,,miss
+C00961,US,phone,1,savanna_tel,0.0,,miss
+C00961,US,phone,2,orbit_tel,0.26,live,hit
+C00730,EU,email,1,beacon,0.0,,miss
+C00730,EU,email,2,forge,0.034,valid,hit
+C00962,US,email,1,beacon,0.024,valid,hit
+C00962,US,phone,1,savanna_tel,0.0,,miss
+C00962,US,phone,2,orbit_tel,0.0,,miss
+C00962,US,phone,3,relay_tel,0.12,,miss
+C01009,EU,email,1,beacon,0.024,valid,hit
+C01065,EU,email,1,beacon,0.024,invalid,invalid
+C01065,EU,email,2,forge,0.0,,miss
+C01065,EU,email,3,drift,0.008,,miss
+C01065,EU,email,4,ember,0.0,,miss
+C01065,EU,email,5,atlas,0.04,,miss
+C01065,EU,email,6,cobalt,0.1,,miss
+C00816,US,email,1,beacon,0.0,,miss
+C00816,US,email,2,forge,0.0,,miss
+C00816,US,email,3,drift,0.008,,miss
+C00816,US,email,4,ember,0.0,,miss
+C00816,US,email,5,atlas,0.044,valid,hit
+C00033,EU,email,1,beacon,0.0,,miss
+C00033,EU,email,2,forge,0.0,,miss
+C00033,EU,email,3,drift,0.008,,miss
+C00033,EU,email,4,ember,0.054,valid,hit
+C00775,US,email,1,beacon,0.0,,miss
+C00775,US,email,2,forge,0.0,,miss
+C00775,US,email,3,drift,0.008,,miss
+C00775,US,email,4,ember,0.0,,miss
+C00775,US,email,5,atlas,0.04,,miss
+C00775,US,email,6,cobalt,0.1,,miss
+C00328,EU,email,1,beacon,0.0,,miss
+C00328,EU,email,2,forge,0.0,,miss
+C00328,EU,email,3,drift,0.012,valid,hit
+C00441,UK,email,1,beacon,0.0,,miss
+C00441,UK,email,2,forge,0.0,,miss
+C00441,UK,email,3,drift,0.008,,miss
+C00441,UK,email,4,ember,0.054,valid,hit
+C01222,US,email,1,beacon,0.024,invalid,invalid
+C01222,US,email,2,forge,0.0,,miss
+C01222,US,email,3,drift,0.008,,miss
+C01222,US,email,4,ember,0.0,,miss
+C01222,US,email,5,atlas,0.04,,miss
+C01222,US,email,6,cobalt,0.104,valid,hit
+C00925,UK,email,1,beacon,0.0,,miss
+C00925,UK,email,2,forge,0.034,valid,hit
+C00902,US,email,1,beacon,0.024,catch_all,catch_all
+C00902,US,phone,1,savanna_tel,0.0,,miss
+C00902,US,phone,2,orbit_tel,0.0,,miss
+C00902,US,phone,3,relay_tel,0.12,,miss
+C00059,UK,email,1,beacon,0.0,,miss
+C00059,UK,email,2,forge,0.0,,miss
+C00059,UK,email,3,drift,0.008,,miss
+C00059,UK,email,4,ember,0.0,,miss
+C00059,UK,email,5,atlas,0.044,valid,hit
+C01218,UK,email,1,beacon,0.024,catch_all,catch_all
+C00590,UK,email,1,beacon,0.024,valid,hit
+C01116,EU,email,1,beacon,0.0,,miss
+C01116,EU,email,2,forge,0.0,,miss
+C01116,EU,email,3,drift,0.012,invalid,invalid
+C01116,EU,email,4,ember,0.0,,miss
+C01116,EU,email,5,atlas,0.044,valid,hit
+C00074,UK,email,1,beacon,0.024,valid,hit
+C00849,EU,email,1,beacon,0.0,,miss
+C00849,EU,email,2,forge,0.0,,miss
+C00849,EU,email,3,drift,0.012,invalid,invalid
+C00849,EU,email,4,ember,0.0,,miss
+C00849,EU,email,5,atlas,0.04,,miss
+C00849,EU,email,6,cobalt,0.1,,miss
+C00316,UK,email,1,beacon,0.024,valid,hit
+C01206,UK,email,1,beacon,0.0,,miss
+C01206,UK,email,2,forge,0.0,,miss
+C01206,UK,email,3,drift,0.008,,miss
+C01206,UK,email,4,ember,0.0,,miss
+C01206,UK,email,5,atlas,0.04,,miss
+C01206,UK,email,6,cobalt,0.1,,miss
+C00105,US,email,1,beacon,0.024,valid,hit
+C00105,US,phone,1,savanna_tel,0.0,,miss
+C00105,US,phone,2,orbit_tel,0.26,live,hit
+C00658,UK,email,1,beacon,0.0,,miss
+C00658,UK,email,2,forge,0.0,,miss
+C00658,UK,email,3,drift,0.008,,miss
+C00658,UK,email,4,ember,0.0,,miss
+C00658,UK,email,5,atlas,0.04,,miss
+C00658,UK,email,6,cobalt,0.104,valid,hit
+C00875,EU,email,1,beacon,0.0,,miss
+C00875,EU,email,2,forge,0.0,,miss
+C00875,EU,email,3,drift,0.008,,miss
+C00875,EU,email,4,ember,0.0,,miss
+C00875,EU,email,5,atlas,0.04,,miss
+C00875,EU,email,6,cobalt,0.1,,miss
+C00145,US,email,1,beacon,0.0,,miss
+C00145,US,email,2,forge,0.0,,miss
+C00145,US,email,3,drift,0.008,,miss
+C00145,US,email,4,ember,0.0,,miss
+C00145,US,email,5,atlas,0.044,valid,hit
+C00990,UK,email,1,beacon,0.024,valid,hit
+C00990,UK,phone,1,savanna_tel,0.0,,miss
+C00990,UK,phone,2,orbit_tel,0.0,,miss
+C00990,UK,phone,3,relay_tel,0.13,live,hit
+C01046,EU,email,1,beacon,0.0,,miss
+C01046,EU,email,2,forge,0.0,,miss
+C01046,EU,email,3,drift,0.008,,miss
+C01046,EU,email,4,ember,0.0,,miss
+C01046,EU,email,5,atlas,0.044,valid,hit
+C01069,UK,email,1,beacon,0.0,,miss
+C01069,UK,email,2,forge,0.034,catch_all,catch_all
+C00568,UK,email,1,beacon,0.0,,miss
+C00568,UK,email,2,forge,0.0,,miss
+C00568,UK,email,3,drift,0.008,,miss
+C00568,UK,email,4,ember,0.0,,miss
+C00568,UK,email,5,atlas,0.044,valid,hit
+C00568,UK,phone,1,savanna_tel,0.0,,miss
+C00568,UK,phone,2,orbit_tel,0.0,,miss
+C00568,UK,phone,3,relay_tel,0.12,,miss
+C00677,US,email,1,beacon,0.0,,miss
+C00677,US,email,2,forge,0.034,valid,hit
+C00487,UK,email,1,beacon,0.0,,miss
+C00487,UK,email,2,forge,0.0,,miss
+C00487,UK,email,3,drift,0.012,catch_all,catch_all
+C00623,US,email,1,beacon,0.0,,miss
+C00623,US,email,2,forge,0.034,valid,hit
+C00412,UK,email,1,beacon,0.024,catch_all,catch_all
+C00890,UK,email,1,beacon,0.024,valid,hit
+C00270,US,email,1,beacon,0.0,,miss
+C00270,US,email,2,forge,0.034,valid,hit
+C00350,UK,email,1,beacon,0.0,,miss
+C00350,UK,email,2,forge,0.0,,miss
+C00350,UK,email,3,drift,0.012,valid,hit
+C00329,EU,email,1,beacon,0.0,,miss
+C00329,EU,email,2,forge,0.0,,miss
+C00329,EU,email,3,drift,0.008,,miss
+C00329,EU,email,4,ember,0.0,,miss
+C00329,EU,email,5,atlas,0.04,,miss
+C00329,EU,email,6,cobalt,0.1,,miss
+C00723,US,email,1,beacon,0.0,,miss
+C00723,US,email,2,forge,0.034,catch_all,catch_all
+C00609,EU,email,1,beacon,0.0,,miss
+C00609,EU,email,2,forge,0.034,valid,hit
+C00307,UK,email,1,beacon,0.0,,miss
+C00307,UK,email,2,forge,0.0,,miss
+C00307,UK,email,3,drift,0.008,,miss
+C00307,UK,email,4,ember,0.054,catch_all,catch_all
+C00906,US,email,1,beacon,0.0,,miss
+C00906,US,email,2,forge,0.034,valid,hit
+C00669,US,email,1,beacon,0.0,,miss
+C00669,US,email,2,forge,0.0,,miss
+C00669,US,email,3,drift,0.008,,miss
+C00669,US,email,4,ember,0.0,,miss
+C00669,US,email,5,atlas,0.044,valid,hit
+C00526,US,email,1,beacon,0.0,,miss
+C00526,US,email,2,forge,0.0,,miss
+C00526,US,email,3,drift,0.008,,miss
+C00526,US,email,4,ember,0.0,,miss
+C00526,US,email,5,atlas,0.044,valid,hit
+C00895,US,email,1,beacon,0.0,,miss
+C00895,US,email,2,forge,0.034,valid,hit
+C00605,UK,email,1,beacon,0.024,valid,hit
+C00999,US,email,1,beacon,0.0,,miss
+C00999,US,email,2,forge,0.0,,miss
+C00999,US,email,3,drift,0.008,,miss
+C00999,US,email,4,ember,0.0,,miss
+C00999,US,email,5,atlas,0.044,valid,hit
+C00023,EU,email,1,beacon,0.0,,miss
+C00023,EU,email,2,forge,0.0,,miss
+C00023,EU,email,3,drift,0.008,,miss
+C00023,EU,email,4,ember,0.0,,miss
+C00023,EU,email,5,atlas,0.044,valid,hit
+C00540,UK,email,1,beacon,0.024,valid,hit
+C01134,EU,email,1,beacon,0.0,,miss
+C01134,EU,email,2,forge,0.0,,miss
+C01134,EU,email,3,drift,0.012,valid,hit
+C01017,EU,email,1,beacon,0.0,,miss
+C01017,EU,email,2,forge,0.0,,miss
+C01017,EU,email,3,drift,0.008,,miss
+C01017,EU,email,4,ember,0.0,,miss
+C01017,EU,email,5,atlas,0.044,valid,hit
+C00710,US,email,1,beacon,0.0,,miss
+C00710,US,email,2,forge,0.034,invalid,invalid
+C00710,US,email,3,drift,0.008,,miss
+C00710,US,email,4,ember,0.0,,miss
+C00710,US,email,5,atlas,0.044,valid,hit
+C01018,EU,email,1,beacon,0.024,valid,hit
+C00851,US,email,1,beacon,0.024,valid,hit
+C00130,EU,email,1,beacon,0.0,,miss
+C00130,EU,email,2,forge,0.0,,miss
+C00130,EU,email,3,drift,0.008,,miss
+C00130,EU,email,4,ember,0.0,,miss
+C00130,EU,email,5,atlas,0.04,,miss
+C00130,EU,email,6,cobalt,0.1,,miss
+C00837,UK,email,1,beacon,0.0,,miss
+C00837,UK,email,2,forge,0.0,,miss
+C00837,UK,email,3,drift,0.008,,miss
+C00837,UK,email,4,ember,0.0,,miss
+C00837,UK,email,5,atlas,0.04,,miss
+C00837,UK,email,6,cobalt,0.104,valid,hit
+C00297,US,email,1,beacon,0.0,,miss
+C00297,US,email,2,forge,0.034,invalid,invalid
+C00297,US,email,3,drift,0.008,,miss
+C00297,US,email,4,ember,0.0,,miss
+C00297,US,email,5,atlas,0.044,valid,hit
+C01081,EU,email,1,beacon,0.0,,miss
+C01081,EU,email,2,forge,0.0,,miss
+C01081,EU,email,3,drift,0.012,valid,hit
+C00265,UK,email,1,beacon,0.0,,miss
+C00265,UK,email,2,forge,0.034,valid,hit
+C00486,UK,email,1,beacon,0.0,,miss
+C00486,UK,email,2,forge,0.034,catch_all,catch_all
+C00659,EU,email,1,beacon,0.0,,miss
+C00659,EU,email,2,forge,0.0,,miss
+C00659,EU,email,3,drift,0.008,,miss
+C00659,EU,email,4,ember,0.054,valid,hit
+C00397,UK,email,1,beacon,0.024,valid,hit
+C00146,US,email,1,beacon,0.0,,miss
+C00146,US,email,2,forge,0.034,valid,hit
+C00372,UK,email,1,beacon,0.0,,miss
+C00372,UK,email,2,forge,0.0,,miss
+C00372,UK,email,3,drift,0.012,valid,hit
+C00988,UK,email,1,beacon,0.0,,miss
+C00988,UK,email,2,forge,0.034,catch_all,catch_all
+C00832,EU,email,1,beacon,0.024,valid,hit
+C00812,US,email,1,beacon,0.0,,miss
+C00812,US,email,2,forge,0.034,valid,hit
+C00421,UK,email,1,beacon,0.024,valid,hit
+C01114,UK,email,1,beacon,0.0,,miss
+C01114,UK,email,2,forge,0.0,,miss
+C01114,UK,email,3,drift,0.008,,miss
+C01114,UK,email,4,ember,0.0,,miss
+C01114,UK,email,5,atlas,0.04,,miss
+C01114,UK,email,6,cobalt,0.1,,miss
+C00034,EU,email,1,beacon,0.024,invalid,invalid
+C00034,EU,email,2,forge,0.0,,miss
+C00034,EU,email,3,drift,0.008,,miss
+C00034,EU,email,4,ember,0.0,,miss
+C00034,EU,email,5,atlas,0.044,valid,hit
+C00147,US,email,1,beacon,0.024,valid,hit
+C01199,US,email,1,beacon,0.0,,miss
+C01199,US,email,2,forge,0.0,,miss
+C01199,US,email,3,drift,0.008,,miss
+C01199,US,email,4,ember,0.0,,miss
+C01199,US,email,5,atlas,0.044,valid,hit
+C00269,US,email,1,beacon,0.0,,miss
+C00269,US,email,2,forge,0.034,valid,hit
+C00121,UK,email,1,beacon,0.024,catch_all,catch_all
+C00729,EU,email,1,beacon,0.024,invalid,invalid
+C00729,EU,email,2,forge,0.0,,miss
+C00729,EU,email,3,drift,0.012,valid,hit
+C00912,UK,email,1,beacon,0.024,valid,hit
+C00194,US,email,1,beacon,0.0,,miss
+C00194,US,email,2,forge,0.0,,miss
+C00194,US,email,3,drift,0.008,,miss
+C00194,US,email,4,ember,0.0,,miss
+C00194,US,email,5,atlas,0.04,,miss
+C00194,US,email,6,cobalt,0.1,,miss
+C00464,EU,email,1,beacon,0.0,,miss
+C00464,EU,email,2,forge,0.034,valid,hit
+C00112,US,email,1,beacon,0.0,,miss
+C00112,US,email,2,forge,0.034,valid,hit
+C00035,UK,email,1,beacon,0.024,valid,hit
+C00035,UK,phone,1,savanna_tel,0.0,,miss
+C00035,UK,phone,2,orbit_tel,0.0,,miss
+C00035,UK,phone,3,relay_tel,0.12,,miss
+C00572,UK,email,1,beacon,0.0,,miss
+C00572,UK,email,2,forge,0.034,invalid,invalid
+C00572,UK,email,3,drift,0.008,,miss
+C00572,UK,email,4,ember,0.054,valid,hit
+C00012,UK,email,1,beacon,0.0,,miss
+C00012,UK,email,2,forge,0.0,,miss
+C00012,UK,email,3,drift,0.008,,miss
+C00012,UK,email,4,ember,0.0,,miss
+C00012,UK,email,5,atlas,0.044,valid,hit
+C00135,UK,email,1,beacon,0.0,,miss
+C00135,UK,email,2,forge,0.0,,miss
+C00135,UK,email,3,drift,0.008,,miss
+C00135,UK,email,4,ember,0.0,,miss
+C00135,UK,email,5,atlas,0.04,,miss
+C00135,UK,email,6,cobalt,0.104,catch_all,catch_all
+C00073,UK,email,1,beacon,0.024,valid,hit
+C00403,EU,email,1,beacon,0.0,,miss
+C00403,EU,email,2,forge,0.034,valid,hit
+C01149,EU,email,1,beacon,0.0,,miss
+C01149,EU,email,2,forge,0.034,valid,hit
+C01149,EU,phone,1,savanna_tel,0.0,,miss
+C01149,EU,phone,2,orbit_tel,0.0,,miss
+C01149,EU,phone,3,relay_tel,0.12,,miss
+C00422,UK,email,1,beacon,0.0,,miss
+C00422,UK,email,2,forge,0.0,,miss
+C00422,UK,email,3,drift,0.008,,miss
+C00422,UK,email,4,ember,0.0,,miss
+C00422,UK,email,5,atlas,0.04,,miss
+C00422,UK,email,6,cobalt,0.104,valid,hit
+C00569,US,email,1,beacon,0.024,valid,hit
+C01120,EU,email,1,beacon,0.0,,miss
+C01120,EU,email,2,forge,0.034,valid,hit
+C01050,UK,email,1,beacon,0.0,,miss
+C01050,UK,email,2,forge,0.034,valid,hit
+C01153,US,email,1,beacon,0.0,,miss
+C01153,US,email,2,forge,0.0,,miss
+C01153,US,email,3,drift,0.008,,miss
+C01153,US,email,4,ember,0.0,,miss
+C01153,US,email,5,atlas,0.044,valid,hit
+C00802,EU,email,1,beacon,0.0,,miss
+C00802,EU,email,2,forge,0.0,,miss
+C00802,EU,email,3,drift,0.008,,miss
+C00802,EU,email,4,ember,0.054,valid,hit
+C00559,US,email,1,beacon,0.0,,miss
+C00559,US,email,2,forge,0.0,,miss
+C00559,US,email,3,drift,0.012,valid,hit
+C00142,UK,email,1,beacon,0.0,,miss
+C00142,UK,email,2,forge,0.034,valid,hit
+C00273,US,email,1,beacon,0.0,,miss
+C00273,US,email,2,forge,0.0,,miss
+C00273,US,email,3,drift,0.008,,miss
+C00273,US,email,4,ember,0.0,,miss
+C00273,US,email,5,atlas,0.04,,miss
+C00273,US,email,6,cobalt,0.1,,suppressed
+C00288,US,email,1,beacon,0.024,valid,hit
+C00237,EU,email,1,beacon,0.0,,miss
+C00237,EU,email,2,forge,0.0,,miss
+C00237,EU,email,3,drift,0.008,,miss
+C00237,EU,email,4,ember,0.0,,miss
+C00237,EU,email,5,atlas,0.04,,miss
+C00237,EU,email,6,cobalt,0.104,valid,hit
+C00649,EU,email,1,beacon,0.0,,miss
+C00649,EU,email,2,forge,0.034,valid,hit
+C00327,EU,email,1,beacon,0.0,,miss
+C00327,EU,email,2,forge,0.034,valid,hit
+C00053,EU,email,1,beacon,0.0,,miss
+C00053,EU,email,2,forge,0.0,,miss
+C00053,EU,email,3,drift,0.008,,miss
+C00053,EU,email,4,ember,0.054,catch_all,catch_all
+C00337,US,email,1,beacon,0.024,valid,hit
+C00431,UK,email,1,beacon,0.0,,miss
+C00431,UK,email,2,forge,0.0,,miss
+C00431,UK,email,3,drift,0.008,,miss
+C00431,UK,email,4,ember,0.0,,miss
+C00431,UK,email,5,atlas,0.044,valid,hit
+C00287,US,email,1,beacon,0.024,valid,hit
+C00445,US,email,1,beacon,0.024,valid,hit
+C00587,US,email,1,beacon,0.024,invalid,invalid
+C00587,US,email,2,forge,0.034,valid,hit
+C00278,EU,email,1,beacon,0.024,catch_all,catch_all
+C00513,UK,email,1,beacon,0.0,,miss
+C00513,UK,email,2,forge,0.0,,miss
+C00513,UK,email,3,drift,0.008,,miss
+C00513,UK,email,4,ember,0.0,,miss
+C00513,UK,email,5,atlas,0.04,,miss
+C00513,UK,email,6,cobalt,0.1,,miss
+C00513,UK,phone,1,savanna_tel,0.0,,miss
+C00513,UK,phone,2,orbit_tel,0.0,,miss
+C00513,UK,phone,3,relay_tel,0.12,,miss
+C01056,US,email,1,beacon,0.0,,miss
+C01056,US,email,2,forge,0.0,,miss
+C01056,US,email,3,drift,0.008,,miss
+C01056,US,email,4,ember,0.0,,miss
+C01056,US,email,5,atlas,0.04,,miss
+C01056,US,email,6,cobalt,0.1,,miss
+C00891,US,email,1,beacon,0.0,,miss
+C00891,US,email,2,forge,0.034,valid,hit
+C00635,UK,email,1,beacon,0.024,catch_all,catch_all
+C00896,US,email,1,beacon,0.024,valid,hit
+C01080,EU,email,1,beacon,0.0,,miss
+C01080,EU,email,2,forge,0.0,,miss
+C01080,EU,email,3,drift,0.008,,miss
+C01080,EU,email,4,ember,0.0,,miss
+C01080,EU,email,5,atlas,0.04,,miss
+C01080,EU,email,6,cobalt,0.1,,miss
+C00829,EU,email,1,beacon,0.0,,miss
+C00829,EU,email,2,forge,0.0,,miss
+C00829,EU,email,3,drift,0.008,,miss
+C00829,EU,email,4,ember,0.0,,miss
+C00829,EU,email,5,atlas,0.044,valid,hit
+C00829,EU,phone,1,savanna_tel,0.16,live,hit
+C00567,UK,email,1,beacon,0.0,,miss
+C00567,UK,email,2,forge,0.034,valid,hit
+C00567,UK,phone,1,savanna_tel,0.0,,miss
+C00567,UK,phone,2,orbit_tel,0.0,,miss
+C00567,UK,phone,3,relay_tel,0.12,,miss
+C01091,EU,email,1,beacon,0.0,,miss
+C01091,EU,email,2,forge,0.0,,miss
+C01091,EU,email,3,drift,0.008,,miss
+C01091,EU,email,4,ember,0.0,,miss
+C01091,EU,email,5,atlas,0.044,valid,hit
+C00701,US,email,1,beacon,0.0,,miss
+C00701,US,email,2,forge,0.0,,miss
+C00701,US,email,3,drift,0.008,,miss
+C00701,US,email,4,ember,0.0,,miss
+C00701,US,email,5,atlas,0.044,valid,hit
+C00077,US,email,1,beacon,0.024,invalid,invalid
+C00077,US,email,2,forge,0.034,invalid,invalid
+C00077,US,email,3,drift,0.008,,miss
+C00077,US,email,4,ember,0.0,,miss
+C00077,US,email,5,atlas,0.044,valid,hit
+C00077,US,phone,1,savanna_tel,0.0,,miss
+C00077,US,phone,2,orbit_tel,0.0,,miss
+C00077,US,phone,3,relay_tel,0.12,,miss
+C00688,US,email,1,beacon,0.024,valid,hit
+C00784,US,email,1,beacon,0.0,,miss
+C00784,US,email,2,forge,0.0,,miss
+C00784,US,email,3,drift,0.008,,miss
+C00784,US,email,4,ember,0.0,,miss
+C00784,US,email,5,atlas,0.044,valid,hit
+C00632,EU,email,1,beacon,0.0,,miss
+C00632,EU,email,2,forge,0.034,catch_all,catch_all
+C00709,US,email,1,beacon,0.0,,miss
+C00709,US,email,2,forge,0.0,,miss
+C00709,US,email,3,drift,0.008,,miss
+C00709,US,email,4,ember,0.0,,miss
+C00709,US,email,5,atlas,0.044,valid,hit
+C00031,EU,email,1,beacon,0.0,,miss
+C00031,EU,email,2,forge,0.0,,miss
+C00031,EU,email,3,drift,0.012,catch_all,catch_all
+C00503,UK,email,1,beacon,0.024,valid,hit
+C00371,UK,email,1,beacon,0.0,,miss
+C00371,UK,email,2,forge,0.0,,miss
+C00371,UK,email,3,drift,0.008,,miss
+C00371,UK,email,4,ember,0.0,,miss
+C00371,UK,email,5,atlas,0.044,valid,hit
+C01053,UK,email,1,beacon,0.0,,miss
+C01053,UK,email,2,forge,0.0,,miss
+C01053,UK,email,3,drift,0.008,,miss
+C01053,UK,email,4,ember,0.0,,miss
+C01053,UK,email,5,atlas,0.04,,miss
+C01053,UK,email,6,cobalt,0.104,valid,hit
+C00309,UK,email,1,beacon,0.0,,miss
+C00309,UK,email,2,forge,0.0,,miss
+C00309,UK,email,3,drift,0.008,,miss
+C00309,UK,email,4,ember,0.0,,miss
+C00309,UK,email,5,atlas,0.04,,miss
+C00309,UK,email,6,cobalt,0.104,catch_all,catch_all
+C00954,UK,email,1,beacon,0.0,,miss
+C00954,UK,email,2,forge,0.03,,suppressed
+C00458,US,email,1,beacon,0.024,valid,hit
+C00678,US,email,1,beacon,0.0,,miss
+C00678,US,email,2,forge,0.034,valid,hit
+C00615,UK,email,1,beacon,0.024,valid,hit
+C00308,UK,email,1,beacon,0.0,,miss
+C00308,UK,email,2,forge,0.0,,miss
+C00308,UK,email,3,drift,0.008,,miss
+C00308,UK,email,4,ember,0.0,,miss
+C00308,UK,email,5,atlas,0.044,catch_all,catch_all
+C00094,US,email,1,beacon,0.0,,miss
+C00094,US,email,2,forge,0.0,,miss
+C00094,US,email,3,drift,0.008,,miss
+C00094,US,email,4,ember,0.0,,miss
+C00094,US,email,5,atlas,0.04,,miss
+C00094,US,email,6,cobalt,0.1,,miss
+C00570,US,email,1,beacon,0.0,,miss
+C00570,US,email,2,forge,0.0,,miss
+C00570,US,email,3,drift,0.008,,miss
+C00570,US,email,4,ember,0.0,,miss
+C00570,US,email,5,atlas,0.04,,miss
+C00570,US,email,6,cobalt,0.1,,miss
+C00017,US,email,1,beacon,0.0,,miss
+C00017,US,email,2,forge,0.0,,miss
+C00017,US,email,3,drift,0.008,,miss
+C00017,US,email,4,ember,0.054,valid,hit
+C00876,EU,email,1,beacon,0.0,,miss
+C00876,EU,email,2,forge,0.034,catch_all,catch_all
+C00235,EU,email,1,beacon,0.0,,miss
+C00235,EU,email,2,forge,0.0,,miss
+C00235,EU,email,3,drift,0.008,,miss
+C00235,EU,email,4,ember,0.0,,miss
+C00235,EU,email,5,atlas,0.044,invalid,invalid
+C00235,EU,email,6,cobalt,0.1,,miss
+C00463,EU,email,1,beacon,0.024,valid,hit
+C01119,EU,email,1,beacon,0.0,,miss
+C01119,EU,email,2,forge,0.034,valid,hit
+C00398,UK,email,1,beacon,0.0,,miss
+C00398,UK,email,2,forge,0.0,,miss
+C00398,UK,email,3,drift,0.008,,miss
+C00398,UK,email,4,ember,0.0,,miss
+C00398,UK,email,5,atlas,0.04,,miss
+C00398,UK,email,6,cobalt,0.104,valid,hit
+C00548,UK,email,1,beacon,0.0,,miss
+C00548,UK,email,2,forge,0.0,,miss
+C00548,UK,email,3,drift,0.008,,miss
+C00548,UK,email,4,ember,0.0,,miss
+C00548,UK,email,5,atlas,0.04,,miss
+C00548,UK,email,6,cobalt,0.104,valid,hit
+C00830,EU,email,1,beacon,0.0,,miss
+C00830,EU,email,2,forge,0.034,valid,hit
+C00830,EU,phone,1,savanna_tel,0.0,,miss
+C00830,EU,phone,2,orbit_tel,0.0,,miss
+C00830,EU,phone,3,relay_tel,0.13,live,hit
+C00521,UK,email,1,beacon,0.0,,miss
+C00521,UK,email,2,forge,0.034,valid,hit
+C00485,UK,email,1,beacon,0.0,,miss
+C00485,UK,email,2,forge,0.0,,miss
+C00485,UK,email,3,drift,0.008,,miss
+C00485,UK,email,4,ember,0.0,,miss
+C00485,UK,email,5,atlas,0.04,,miss
+C00485,UK,email,6,cobalt,0.1,,miss
+C00414,EU,email,1,beacon,0.0,,miss
+C00414,EU,email,2,forge,0.034,valid,hit
+C00015,EU,email,1,beacon,0.0,,miss
+C00015,EU,email,2,forge,0.034,valid,hit
+C00477,EU,email,1,beacon,0.024,valid,hit
+C00905,US,email,1,beacon,0.0,,miss
+C00905,US,email,2,forge,0.0,,miss
+C00905,US,email,3,drift,0.008,,miss
+C00905,US,email,4,ember,0.0,,miss
+C00905,US,email,5,atlas,0.04,,miss
+C00905,US,email,6,cobalt,0.104,valid,hit
+C00585,UK,email,1,beacon,0.0,,miss
+C00585,UK,email,2,forge,0.0,,miss
+C00585,UK,email,3,drift,0.008,,miss
+C00585,UK,email,4,ember,0.0,,miss
+C00585,UK,email,5,atlas,0.044,valid,hit
+C00588,US,email,1,beacon,0.0,,miss
+C00588,US,email,2,forge,0.034,valid,hit
+C00133,UK,email,1,beacon,0.0,,miss
+C00133,UK,email,2,forge,0.0,,miss
+C00133,UK,email,3,drift,0.012,catch_all,catch_all
+C01229,UK,email,1,beacon,0.0,,miss
+C01229,UK,email,2,forge,0.0,,miss
+C01229,UK,email,3,drift,0.008,,miss
+C01229,UK,email,4,ember,0.0,,miss
+C01229,UK,email,5,atlas,0.044,valid,hit
+C00413,EU,email,1,beacon,0.024,valid,hit
+C00922,UK,email,1,beacon,0.024,valid,hit
+C00782,US,email,1,beacon,0.024,valid,hit
+C00036,UK,email,1,beacon,0.024,valid,hit
+C00036,UK,phone,1,savanna_tel,0.0,,miss
+C00036,UK,phone,2,orbit_tel,0.0,,miss
+C00036,UK,phone,3,relay_tel,0.12,,miss
+C01059,US,email,1,beacon,0.0,,miss
+C01059,US,email,2,forge,0.034,valid,hit
+C00390,EU,email,1,beacon,0.024,catch_all,catch_all
+C00078,US,email,1,beacon,0.0,,miss
+C00078,US,email,2,forge,0.0,,miss
+C00078,US,email,3,drift,0.008,,miss
+C00078,US,email,4,ember,0.0,,miss
+C00078,US,email,5,atlas,0.04,,miss
+C00078,US,email,6,cobalt,0.1,,miss
+C00078,US,phone,1,savanna_tel,0.0,,miss
+C00078,US,phone,2,orbit_tel,0.0,,miss
+C00078,US,phone,3,relay_tel,0.12,,miss
+C00826,EU,email,1,beacon,0.0,,miss
+C00826,EU,email,2,forge,0.034,valid,hit
+C00826,EU,phone,1,savanna_tel,0.0,,miss
+C00826,EU,phone,2,orbit_tel,0.26,live,hit
+C00838,UK,email,1,beacon,0.0,,miss
+C00838,UK,email,2,forge,0.034,valid,hit
+C00581,US,email,1,beacon,0.0,,miss
+C00581,US,email,2,forge,0.0,,miss
+C00581,US,email,3,drift,0.008,,miss
+C00581,US,email,4,ember,0.0,,miss
+C00581,US,email,5,atlas,0.044,valid,hit
+C00858,EU,email,1,beacon,0.0,,miss
+C00858,EU,email,2,forge,0.034,valid,hit
+C00939,US,email,1,beacon,0.0,,miss
+C00939,US,email,2,forge,0.034,catch_all,catch_all
+C00167,EU,email,1,beacon,0.0,,miss
+C00167,EU,email,2,forge,0.034,valid,hit
+C00332,EU,email,1,beacon,0.0,,miss
+C00332,EU,email,2,forge,0.034,valid,hit
+C01110,EU,email,1,beacon,0.024,valid,hit
+C00887,US,email,1,beacon,0.0,,miss
+C00887,US,email,2,forge,0.0,,miss
+C00887,US,email,3,drift,0.008,,miss
+C00887,US,email,4,ember,0.0,,miss
+C00887,US,email,5,atlas,0.04,,miss
+C00887,US,email,6,cobalt,0.1,,miss
+C01159,EU,email,1,beacon,0.0,,miss
+C01159,EU,email,2,forge,0.0,,miss
+C01159,EU,email,3,drift,0.008,,miss
+C01159,EU,email,4,ember,0.0,,miss
+C01159,EU,email,5,atlas,0.04,,miss
+C01159,EU,email,6,cobalt,0.104,valid,hit
+C00008,EU,email,1,beacon,0.0,,miss
+C00008,EU,email,2,forge,0.0,,miss
+C00008,EU,email,3,drift,0.008,,miss
+C00008,EU,email,4,ember,0.0,,miss
+C00008,EU,email,5,atlas,0.04,,miss
+C00008,EU,email,6,cobalt,0.104,valid,hit
+C00349,UK,email,1,beacon,0.0,,miss
+C00349,UK,email,2,forge,0.0,,miss
+C00349,UK,email,3,drift,0.008,,miss
+C00349,UK,email,4,ember,0.0,,miss
+C00349,UK,email,5,atlas,0.04,,miss
+C00349,UK,email,6,cobalt,0.1,,miss
+C01160,EU,email,1,beacon,0.0,,miss
+C01160,EU,email,2,forge,0.0,,miss
+C01160,EU,email,3,drift,0.008,,miss
+C01160,EU,email,4,ember,0.0,,miss
+C01160,EU,email,5,atlas,0.04,,miss
+C01160,EU,email,6,cobalt,0.104,valid,hit
+C00597,UK,email,1,beacon,0.0,,miss
+C00597,UK,email,2,forge,0.034,valid,hit
+C00067,US,email,1,beacon,0.0,,miss
+C00067,US,email,2,forge,0.0,,miss
+C00067,US,email,3,drift,0.008,,miss
+C00067,US,email,4,ember,0.0,,miss
+C00067,US,email,5,atlas,0.044,valid,hit
+C00361,US,email,1,beacon,0.024,valid,hit
+C00965,EU,email,1,beacon,0.024,valid,hit
+C00011,UK,email,1,beacon,0.0,,miss
+C00011,UK,email,2,forge,0.034,valid,hit
+C00136,UK,email,1,beacon,0.024,catch_all,catch_all
+C00600,EU,email,1,beacon,0.024,valid,hit
+C00892,US,email,1,beacon,0.0,,miss
+C00892,US,email,2,forge,0.0,,miss
+C00892,US,email,3,drift,0.008,,miss
+C00892,US,email,4,ember,0.0,,miss
+C00892,US,email,5,atlas,0.04,,miss
+C00892,US,email,6,cobalt,0.104,valid,hit
+C01077,EU,email,1,beacon,0.0,,miss
+C01077,EU,email,2,forge,0.0,,miss
+C01077,EU,email,3,drift,0.008,,miss
+C01077,EU,email,4,ember,0.0,,miss
+C01077,EU,email,5,atlas,0.04,,miss
+C01077,EU,email,6,cobalt,0.1,,miss
+C01204,EU,email,1,beacon,0.024,valid,hit
+C00956,UK,email,1,beacon,0.0,,miss
+C00956,UK,email,2,forge,0.0,,miss
+C00956,UK,email,3,drift,0.012,valid,hit
+C00650,EU,email,1,beacon,0.024,valid,hit
