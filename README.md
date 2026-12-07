@@ -15,6 +15,13 @@ contact ─► suppression check ─► cache ─► provider 1 ─► verify �
 
 Python standard library only. Runs in about a second, with no API keys needed for the demo.
 
+**▶ [Watch the 2-minute explainer](media/explainer-16x9.mp4)**
+
+| | |
+|---|---|
+| ![One provider finds 15% of African fintech buyers, the waterfall finds 69%](media/p2-1-africa.png) | ![Ask providers one at a time, stop at the first verified hit](media/p2-2-waterfall.png) |
+| ![$172 to ask every provider vs $66 for the learned waterfall](media/p2-3-spend.png) | ![The cheapest provider per lookup is 3x more expensive per verified hit](media/p2-4-cheap-is-expensive.png) |
+
 ## Run it
 
 ```bash
