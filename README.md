@@ -65,7 +65,27 @@ What the run shows:
 3. **Prune.** Drop any provider whose cost per verified hit is more than a contact is worth (default $1.50).
 4. **Re-calibrate monthly.** Provider coverage drifts, and the attempt log tells you when.
 
-## Use real providers
+## Real provider test
+
+`wer/real.py` runs the same method against **real** email finders on **your** contact list, using only free tiers:
+
+| Provider | Free tier (Dec 2026) | Charged when |
+|---|---|---|
+| Hunter | 50 credits/month | an email is found |
+| Prospeo | 75 credits/month | a verified email is found |
+| GetProspect | 50 valid emails/month | a valid email is found |
+| ZeroBounce (independent verifier) | 100 verifications/month | any result except "unknown" |
+
+```bash
+cp .env.example .env                     # paste your keys
+cp real/contacts_template.csv real/contacts.csv   # ~60 real fintech contacts
+python -m wer.real run                   # caches every answer, never exceeds the free caps
+python -m wer.real run --mock            # dry run, no keys, no network
+```
+
+It asks every provider about every contact, verifies every answer with ZeroBounce, then replays the strategies on those real answers: best single provider, asking everyone, and a waterfall in listed and learned order. `real/` is git-ignored because it holds real names and emails. Only the aggregated `real/REPORT.md` is meant to be shared.
+
+## Use other providers
 
 `wer/providers.py` includes `HttpEmailFinder`, a template for any GET + JSON email-finder API: endpoint, params, the environment variable holding the key, and the response path. **It has not been tested against a live API.** Check your provider's docs, and swap `SimVerifier` for your verification provider. The router, optimiser and logs work the same with real providers.
 

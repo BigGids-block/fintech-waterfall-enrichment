@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+# real-test data: real people's names and emails + API keys. Never commit.
+.env
+real/*
+!real/contacts_template.csv
+!real/README.md
